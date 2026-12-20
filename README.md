@@ -1,7 +1,5 @@
 # MDL：从可判分的经验环境到经验驱动的认知学习（Phase 0A / 0B / 0C / 0D / 0D-R1 / Q1-R2.1）
 
-> **GitHub 精简仓库说明（2026-12-20 更新，含 Q1-R2.1 V1.0 第一轮快照）**：本仓库提交代码、文档、Q1-R2.1 报告、测试、结果 JSON、日志、Q1 候选/正式 5 种子 checkpoint（约 49 MB，含失败模型）与 Q2/Q3 成果；当前共 273 个文件、约 66.0 MB。**不提交生成的图像/帧数据集、`.venv/`、状态/探针缓存或完整本地 release/zip**。Q1 的经验由固定种子在内存中按需渲染，不落盘帧 PNG；模型/结果可由 README 与 `docs/q1_r2_1/` 的复现命令重建。详见 `docs/q1_r2_1/README.md`、`runs/r1/DATA-NOT-INCLUDED.md`、`runs/phase0d/DATA-NOT-INCLUDED.md`。
-
 这是一个**全新项目**，与工作区里原有项目无关。它把两份 V0.1 文档落成可以实际运行、可复现、可被隐藏真值判分的实验系统，并按评审批准进入 Phase 0C 自主表征学习。
 
 ## 当前状态（2026-12-20）
@@ -55,6 +53,7 @@
 - **Phase 0D**：[总索引](docs/phase0d/README.md) · [实验协议与实际冻结配置](docs/phase0d/EXPERIMENT-PROTOCOL.md) · [资源基准 RESOURCE-BENCHMARK](docs/phase0d/RESOURCE-BENCHMARK.md) · [在线增量基线 INCREMENTAL-BASELINE](docs/phase0d/INCREMENTAL-BASELINE.md) · [局部更新 LOCAL-UPDATE-REPORT](docs/phase0d/LOCAL-UPDATE-REPORT.md) · [惊奇度调度 SURPRISE-SCHEDULER](docs/phase0d/SURPRISE-SCHEDULER.md) · [主动探索 ACTIVE-LEARNING-REPORT](docs/phase0d/ACTIVE-LEARNING-REPORT.md) · [持续学习 CONTINUAL-LEARNING-REPORT](docs/phase0d/CONTINUAL-LEARNING-REPORT.md)。
 - **Phase 0D-R1（V2.0）**：[总索引与状态](docs/phase0d_r1/README.md) · [R1 基线/资源 BASELINE-REGISTRY](docs/phase0d_r1/BASELINE-REGISTRY.md) · [R2 可学习感知 LEARNABLE-PERCEPTION](docs/phase0d_r1/LEARNABLE-PERCEPTION.md) · [R3 交互环境 INTERACTIVE-ENVIRONMENT](docs/phase0d_r1/INTERACTIVE-ENVIRONMENT.md) · [R4 概念学习 CONCEPT-LEARNING](docs/phase0d_r1/CONCEPT-LEARNING.md) · [R5 惊奇/主动 SURPRISE-ACTIVE-LEARNING](docs/phase0d_r1/SURPRISE-ACTIVE-LEARNING.md) · [R6 经验记忆 EXPERIENCE-MEMORY](docs/phase0d_r1/EXPERIENCE-MEMORY.md)。
 - **Q1-R2.1（V1.0）**：[总索引与失败状态](docs/q1_r2_1/README.md) · [Q1 实验协议](docs/q1_r2_1/Q1-PROTOCOL.md) · [可辨识性审计](docs/q1_r2_1/IDENTIFIABILITY-AUDIT.md) · [统一 episode 经验流](docs/q1_r2_1/EXPERIENCE-STREAM.md) · [Q1-R2.1-REPORT（失败）](docs/q1_r2_1/Q1-R2.1-REPORT.md) · [Q3-CALIBRATION（OPAL）](docs/q1_r2_1/Q3-CALIBRATION.md) · [Q2-EXPERIENCE-PREP（仅准备）](docs/q1_r2_1/Q2-EXPERIENCE-PREP.md)。
+- **干净克隆验收**：[Q1-R2.1 CLEAN-CLONE-VERIFICATION](docs/q1_r2_1/CLEAN-CLONE-VERIFICATION.md)：全新克隆 Q1/Q2/Q3 测试 59 项 OK；全量 210 项 OK（skipped=6 = 5 旧 torch + 1 依赖未上传 Phase0C 生成数据的 R1 registry 测试）。
 - [独立工程评审](docs/REVIEW-spec-v0.1.md)：两份初始文档的 P0/P1 缺口、可执行建议、需项目方拍板清单（Phase 0A/0B 阶段）。
 - [工程契约与架构（v0.1）](docs/ARCHITECTURE.md)：Phase 0A/0B 的世界规则、动作语义、数据格式、切分、指标口径与隔离边界。
 - [Phase 0A/0B 实验报告](docs/PHASE0-REPORT.md)：手工特征基线的两个种子结果与敏感性观察。

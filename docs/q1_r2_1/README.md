@@ -40,6 +40,7 @@
 ## 测试与复现
 
 - 本轮新增测试：`test_q1_stream.py` 9 项、`test_q2_experience_prep.py` 40 项、`test_q3_calibration.py` 10 项；**三者独立运行均 OK**（bundled Python）。全量测试 **210 项**：bundled Python `Ran 210 tests — OK (skipped=5)`；`.venv` `Ran 210 tests — OK`（日志 `runs/q1_r2_1_all_tests_bundled.log` / `runs/q1_r2_1_all_tests_venv.log`）。Q1 的 GPU 训练/正式实验为实际运行（非单测）。
+- **GitHub 干净克隆验收**：见 [CLEAN-CLONE-VERIFICATION.md](CLEAN-CLONE-VERIFICATION.md)。代码/结果 commit `7520629`，273 文件/约 66 MB；全新克隆中 Q1/Q2/Q3 **59 项测试 OK**，全量 `unittest discover` **210 项 OK（skipped=6：5 项旧 torch + 1 项依赖未上传 Phase0C 生成数据的 R1 registry 测试）**。干净克隆测试通过不改变 Q1 失败结论。
 - Q1 GPU 实验（`.venv`，RTX 5060，torch 2.9.1+cu130）：`tools/q1_run.py validation|formal|baselines`；Q1 数据/审计/聚合可用 `.venv` 或 bundled Python。完整命令见 `Q1-R2.1-REPORT.md §9`；Q3/Q2 命令见各自报告。
 
 ## 主要缺口/诚实声明
