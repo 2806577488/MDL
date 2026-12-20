@@ -1,0 +1,73 @@
+[phase0c:eval] loading data (device=cuda)
+[phase0c:eval] evaluating model=action
+[eval] transition metrics base/val
+[eval] transition metrics interventions/val
+[eval] transition metrics base/test
+[eval] transition metrics interventions/test
+[eval] transition metrics g2_bg
+[eval] transition metrics g2_noise
+[eval] transition metrics g2_size
+[eval] transition metrics g2_rotation
+[eval] transition metrics g2_occlusion
+[eval] transition metrics g2_novel_shape
+[eval] transition metrics g2_novel_color
+[eval] rollout g2_bg
+[eval] rollout g2_noise
+[eval] rollout g2_size
+[eval] rollout g2_rotation
+[eval] rollout g2_occlusion
+[eval] rollout g2_novel_shape
+[eval] rollout g2_novel_color
+[eval] probes
+[probe] features train
+[probe] features val
+[probe] features base_test
+[probe] features g2_bg
+[probe] features g2_noise
+[probe] features g2_size
+[probe] features g2_rotation
+[probe] features g2_occlusion
+[probe] features g2_novel_shape
+[probe] features g2_novel_color
+[phase0c:eval] evaluating model=no_action
+[eval] transition metrics base/val
+[eval] transition metrics interventions/val
+[eval] transition metrics base/test
+[eval] transition metrics interventions/test
+[eval] transition metrics g2_bg
+[eval] transition metrics g2_noise
+[eval] transition metrics g2_size
+[eval] transition metrics g2_rotation
+[eval] transition metrics g2_occlusion
+[eval] transition metrics g2_novel_shape
+[eval] transition metrics g2_novel_color
+[eval] rollout g2_bg
+[eval] rollout g2_noise
+[eval] rollout g2_size
+[eval] rollout g2_rotation
+[eval] rollout g2_occlusion
+[eval] rollout g2_novel_shape
+[eval] rollout g2_novel_color
+[eval] probes
+[probe] features train
+[probe] features val
+[probe] features base_test
+[probe] features g2_bg
+[probe] features g2_noise
+[probe] features g2_size
+[probe] features g2_rotation
+[probe] features g2_occlusion
+[probe] features g2_novel_shape
+[probe] features g2_novel_color
+[phase0c:eval] E3 hand-feature probes (separate control)
+[hand-probe] train
+[hand-probe] val
+[hand-probe] base_test
+[hand-probe] g2_bg
+[hand-probe] g2_noise
+[hand-probe] g2_size
+[hand-probe] g2_rotation
+[hand-probe] g2_occlusion
+[hand-probe] g2_novel_shape
+[hand-probe] g2_novel_color
+[phase0c:eval] report: runs\phase0c\seed-20261220\reports\phase0c_report.md

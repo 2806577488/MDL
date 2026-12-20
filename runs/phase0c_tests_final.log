@@ -1,0 +1,58 @@
+test_collectors_still_work_like_documented (test_generate.GenerationTests.test_collectors_still_work_like_documented) ... ok
+test_same_seed_reproduces_identical_bytes (test_generate.GenerationTests.test_same_seed_reproduces_identical_bytes) ... ok
+test_episode_and_scene_disjoint_across_splits (test_generate.SplitAndLeakageTests.test_episode_and_scene_disjoint_across_splits) ... ok
+test_no_textual_label_leak_in_visible_tree (test_generate.SplitAndLeakageTests.test_no_textual_label_leak_in_visible_tree) ... ok
+test_replay_does_not_need_oracle (test_generate.SplitAndLeakageTests.test_replay_does_not_need_oracle) ... ok
+test_unseen_combinations_only_in_test (test_generate.SplitAndLeakageTests.test_unseen_combinations_only_in_test) ... ok
+test_visible_and_oracle_actions_are_consistent (test_generate.SplitAndLeakageTests.test_visible_and_oracle_actions_are_consistent) ... ok
+test_visible_tree_does_not_contain_truth_filenames (test_generate.SplitAndLeakageTests.test_visible_tree_does_not_contain_truth_filenames) ... ok
+test_evaluator_is_only_place_that_reads_oracle (test_isolation.IsolationTests.test_evaluator_is_only_place_that_reads_oracle) ... ok
+test_fit_concepts_signature_has_no_truth_argument (test_isolation.IsolationTests.test_fit_concepts_signature_has_no_truth_argument) ... ok
+test_learner_never_imports_oracle_or_environment_side_modules (test_isolation.IsolationTests.test_learner_never_imports_oracle_or_environment_side_modules) ... ok
+test_learner_sources_do_not_mention_oracle (test_isolation.IsolationTests.test_learner_sources_do_not_mention_oracle) ... ok
+test_attribute_clusters_recover_hidden_truth_on_test (test_learner_eval.LearnerEvaluationTests.test_attribute_clusters_recover_hidden_truth_on_test) ... ok
+test_compositional_generalisation_on_held_out_combinations (test_learner_eval.LearnerEvaluationTests.test_compositional_generalisation_on_held_out_combinations) ... ok
+test_detection_near_perfect_on_simple_world (test_learner_eval.LearnerEvaluationTests.test_detection_near_perfect_on_simple_world) ... ok
+test_fit_and_eval_do_not_mutate_visible_tree (test_learner_eval.LearnerEvaluationTests.test_fit_and_eval_do_not_mutate_visible_tree) ... ok
+test_object_continuity_holds_even_for_moving_objects (test_learner_eval.LearnerEvaluationTests.test_object_continuity_holds_even_for_moving_objects) ... ok
+test_prototypes_found_without_names (test_learner_eval.LearnerEvaluationTests.test_prototypes_found_without_names) ... ok
+test_reload_roundtrip_is_numerically_identical (test_learner_eval.LearnerEvaluationTests.test_reload_roundtrip_is_numerically_identical) ... ok
+test_report_caveats_present (test_learner_eval.LearnerEvaluationTests.test_report_caveats_present) ... ok
+test_split_integrity_and_report_schema (test_learner_eval.LearnerEvaluationTests.test_split_integrity_and_report_schema) ... ok
+test_ari_nmi_identical_and_permuted (test_metrics.ClusterMetricTests.test_ari_nmi_identical_and_permuted) ... ok
+test_ari_nmi_low_for_mixed_labels (test_metrics.ClusterMetricTests.test_ari_nmi_low_for_mixed_labels) ... ok
+test_best_label_mapping_extra_clusters (test_metrics.ClusterMetricTests.test_best_label_mapping_extra_clusters) ... ok
+test_best_label_mapping_recovers_permutation (test_metrics.ClusterMetricTests.test_best_label_mapping_recovers_permutation) ... ok
+test_rectangular_and_identity (test_metrics.HungarianTests.test_rectangular_and_identity) ... ok
+test_small_known_case (test_metrics.HungarianTests.test_small_known_case) ... ok
+test_centroid_matching_respects_gate (test_metrics.MatchingTests.test_centroid_matching_respects_gate) ... ok
+test_tracker_keeps_identity_for_smooth_motion (test_metrics.MatchingTests.test_tracker_keeps_identity_for_smooth_motion) ... ok
+test_all_suites_have_only_test_split_and_valid_files (test_phase0c_data.G2SuiteTests.test_all_suites_have_only_test_split_and_valid_files) ... ok
+test_specific_factor_holds (test_phase0c_data.G2SuiteTests.test_specific_factor_holds) ... ok
+test_groups_have_two_branches_identical_start_shared_continuation (test_phase0c_data.InterventionTests.test_groups_have_two_branches_identical_start_shared_continuation) ... ok
+test_intervention_data_improves_action_coverage (test_phase0c_data.InterventionTests.test_intervention_data_improves_action_coverage) ... ok
+test_visible_groups_match_oracle_and_actions_visible (test_phase0c_data.InterventionTests.test_visible_groups_match_oracle_and_actions_visible) ... ok
+test_v2_same_scenes_as_v1_with_holding_sensor (test_phase0c_data.Phase0CBaseTests.test_v2_same_scenes_as_v1_with_holding_sensor) ... ok
+test_world_rotation_occluder_new_shapes_backward_compatible (test_phase0c_data.Phase0CBaseTests.test_world_rotation_occluder_new_shapes_backward_compatible) ... ok
+test_forward_shapes_and_loss (test_phase0c_model.Phase0CModelTests.test_forward_shapes_and_loss) ... C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\tests\test_phase0c_model.py:40: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  self.assertTrue(float(out["next_frame"].min()) >= 0.0 and float(out["next_frame"].max()) <= 1.0)
+ok
+test_no_action_model_ignores_action_vector (test_phase0c_model.Phase0CModelTests.test_no_action_model_ignores_action_vector) ... ok
+test_tiny_train_save_load (test_phase0c_model.Phase0CModelTests.test_tiny_train_save_load) ... ok
+test_bilinear_sampling_corners_and_centre (test_phase0c_probes.ProbeTests.test_bilinear_sampling_corners_and_centre) ... ok
+test_identity_probe (test_phase0c_probes.ProbeTests.test_identity_probe) ... ok
+test_ridge_classifier_ignores_unknown_validation_labels (test_phase0c_probes.ProbeTests.test_ridge_classifier_ignores_unknown_validation_labels) ... ok
+test_ridge_classifier_separable (test_phase0c_probes.ProbeTests.test_ridge_classifier_separable) ... ok
+test_ridge_regressor_linear_r2 (test_phase0c_probes.ProbeTests.test_ridge_regressor_linear_r2) ... ok
+test_grasp_carry_release (test_physics.PhysicsTests.test_grasp_carry_release) ... ok
+test_grow_shrink_only_when_attached_and_bounded (test_physics.PhysicsTests.test_grow_shrink_only_when_attached_and_bounded) ... ok
+test_invalid_action_rejected (test_physics.PhysicsTests.test_invalid_action_rejected) ... ok
+test_move_without_grasp_only_moves_effector (test_physics.PhysicsTests.test_move_without_grasp_only_moves_effector) ... ok
+test_noop_changes_nothing (test_physics.PhysicsTests.test_noop_changes_nothing) ... ok
+test_render_is_deterministic_and_effector_not_drawn (test_physics.PhysicsTests.test_render_is_deterministic_and_effector_not_drawn) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 36.904s
+
+OK

@@ -1,0 +1,44 @@
+[phase0c:data] base v2 (same seed-20261220 scenes + holding sensor)
+[generate] train: 100/500 episodes
+[generate] train: 200/500 episodes
+[generate] train: 300/500 episodes
+[generate] train: 400/500 episodes
+[generate] train: 500/500 episodes
+[generate] train: 500 episodes, 7473 transitions, 7973 frames
+[generate] val: 100/100 episodes
+[generate] val: 100 episodes, 1518 transitions, 1618 frames
+[generate] test: 100/120 episodes
+[generate] test: 120/120 episodes
+[generate] test: 120 episodes, 1774 transitions, 1894 frames
+[phase0c:data] minimal-pair interventions
+[interventions] train: 50/300 groups
+[interventions] train: 100/300 groups
+[interventions] train: 150/300 groups
+[interventions] train: 200/300 groups
+[interventions] train: 250/300 groups
+[interventions] train: 300/300 groups
+[interventions] val: 50/60 groups
+[interventions] val: 60/60 groups
+[interventions] test: 50/100 groups
+[interventions] test: 100/100 groups
+[phase0c:data] G2 suite g2_bg
+[g2:g2_bg] 12/24 scenes
+[g2:g2_bg] 24/24 scenes
+[phase0c:data] G2 suite g2_noise
+[g2:g2_noise] 12/24 scenes
+[g2:g2_noise] 24/24 scenes
+[phase0c:data] G2 suite g2_size
+[g2:g2_size] 12/24 scenes
+[g2:g2_size] 24/24 scenes
+[phase0c:data] G2 suite g2_rotation
+[g2:g2_rotation] 12/24 scenes
+[g2:g2_rotation] 24/24 scenes
+[phase0c:data] G2 suite g2_occlusion
+[g2:g2_occlusion] 12/24 scenes
+[g2:g2_occlusion] 24/24 scenes
+[phase0c:data] G2 suite g2_novel_shape
+[g2:g2_novel_shape] 12/24 scenes
+[g2:g2_novel_shape] 24/24 scenes
+[phase0c:data] G2 suite g2_novel_color
+[g2:g2_novel_color] 12/24 scenes
+[g2:g2_novel_color] 24/24 scenes

@@ -1,0 +1,29 @@
+[run] phase 1/3: generate visible data + oracle
+[generate] train: 100/500 episodes
+[generate] train: 200/500 episodes
+[generate] train: 300/500 episodes
+[generate] train: 400/500 episodes
+[generate] train: 500/500 episodes
+[generate] train: 500 episodes, 7547 transitions, 8047 frames
+[generate] val: 100/100 episodes
+[generate] val: 100 episodes, 1489 transitions, 1589 frames
+[generate] test: 100/120 episodes
+[generate] test: 120/120 episodes
+[generate] test: 120 episodes, 1800 transitions, 1920 frames
+[run] phase 2/3: learn from visible/ only (no labels)
+[learn] perceived 100/500 training episodes
+[learn] perceived 200/500 training episodes
+[learn] perceived 300/500 training episodes
+[learn] perceived 400/500 training episodes
+[learn] perceived 500/500 training episodes
+[run] phase 3/3: oracle-side evaluation
+[evaluate] scanned train: 100/500 episodes
+[evaluate] scanned train: 200/500 episodes
+[evaluate] scanned train: 300/500 episodes
+[evaluate] scanned train: 400/500 episodes
+[evaluate] scanned train: 500/500 episodes
+[evaluate] scanned val: 100/100 episodes
+[evaluate] scanned test: 100/120 episodes
+[evaluate] scanned test: 120/120 episodes
+[evaluate] done in 22.24s
+[run] report: runs\phase0\seed-20261221\artifacts/eval_report.md

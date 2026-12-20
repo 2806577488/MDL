@@ -1,0 +1,21 @@
+[phase0c:train] model=no_action, use_action=False
+[train] device=cuda; torch=2.9.1+cu130; cuda=True (NVIDIA GeForce RTX 5060)
+[train] train transitions=10473, val transitions=2118, use_action=False
+[train] params=906,790
+[train] epoch 1/16 train_wmse=0.02060 val_wmse=0.00516 val_mse=0.00422 val_eff=0.00392 val_hold=0.3887 (10.24s) *best
+[train] epoch 2/16 train_wmse=0.00375 val_wmse=0.00322 val_mse=0.00221 val_eff=0.00110 val_hold=0.4109 (9.73s) *best
+[train] epoch 3/16 train_wmse=0.00285 val_wmse=0.00290 val_mse=0.00185 val_eff=0.00087 val_hold=0.3995 (9.64s) *best
+[train] epoch 4/16 train_wmse=0.00332 val_wmse=0.00283 val_mse=0.00174 val_eff=0.00325 val_hold=0.3857 (9.6s) *best
+[train] epoch 5/16 train_wmse=0.00252 val_wmse=0.00267 val_mse=0.00155 val_eff=0.00074 val_hold=0.3797 (9.74s) *best
+[train] epoch 6/16 train_wmse=0.00241 val_wmse=0.00260 val_mse=0.00154 val_eff=0.00103 val_hold=0.3873 (10.01s) *best
+[train] epoch 7/16 train_wmse=0.00230 val_wmse=0.00255 val_mse=0.00145 val_eff=0.00097 val_hold=0.3855 (9.73s) *best
+[train] epoch 8/16 train_wmse=0.00223 val_wmse=0.00246 val_mse=0.00139 val_eff=0.00097 val_hold=0.3711 (9.53s) *best
+[train] epoch 9/16 train_wmse=0.00217 val_wmse=0.00243 val_mse=0.00137 val_eff=0.00078 val_hold=0.3943 (9.7s) *best
+[train] epoch 10/16 train_wmse=0.00213 val_wmse=0.00240 val_mse=0.00133 val_eff=0.00075 val_hold=0.3820 (9.77s) *best
+[train] epoch 11/16 train_wmse=0.00209 val_wmse=0.00239 val_mse=0.00133 val_eff=0.00069 val_hold=0.3605 (9.65s) *best
+[train] epoch 12/16 train_wmse=0.00206 val_wmse=0.00237 val_mse=0.00133 val_eff=0.00061 val_hold=0.3394 (10.39s) *best
+[train] epoch 13/16 train_wmse=0.00203 val_wmse=0.00233 val_mse=0.00131 val_eff=0.00061 val_hold=0.3311 (10.19s) *best
+[train] epoch 14/16 train_wmse=0.00200 val_wmse=0.00230 val_mse=0.00127 val_eff=0.00078 val_hold=0.3281 (9.82s) *best
+[train] epoch 15/16 train_wmse=0.00198 val_wmse=0.00228 val_mse=0.00127 val_eff=0.00059 val_hold=0.3279 (9.64s) *best
+[train] epoch 16/16 train_wmse=0.00198 val_wmse=0.00228 val_mse=0.00127 val_eff=0.00051 val_hold=0.3281 (9.76s) *best
+[train] done; best epoch 16; saved runs\phase0c\seed-20261220\models\no_action\model.pt

@@ -1,0 +1,377 @@
+{
+  "format": "mdl-phase0-v0.1",
+  "generated_by": "mdl.evaluation.evaluate",
+  "run_dir": "runs\\phase0\\seed-20261220",
+  "model_path": "runs\\phase0\\seed-20261220\\artifacts\\model.json",
+  "elapsed_sec": 20.38,
+  "dataset": {
+    "config": {
+      "seed": 20261220,
+      "n_train": 500,
+      "n_val": 100,
+      "n_test": 120,
+      "steps_min": 12,
+      "steps_max": 18,
+      "passive_prob": 0.15,
+      "color_jitter": 8,
+      "bg_jitter": 4,
+      "place_retries": 600
+    },
+    "counts": {
+      "train": {
+        "episodes": 500,
+        "transitions": 7473,
+        "frames": 7973
+      },
+      "val": {
+        "episodes": 100,
+        "transitions": 1518,
+        "frames": 1618
+      },
+      "test": {
+        "episodes": 120,
+        "transitions": 1774,
+        "frames": 1894
+      }
+    },
+    "outcome_counts": {
+      "train": {
+        "attach": 427,
+        "blocked_at_wall": 1,
+        "carry_object": 1690,
+        "grow": 103,
+        "move_effector": 2642,
+        "noop": 2000,
+        "release": 427,
+        "shrink": 183
+      },
+      "val": {
+        "attach": 92,
+        "carry_object": 378,
+        "grow": 25,
+        "move_effector": 476,
+        "noop": 412,
+        "release": 92,
+        "shrink": 43
+      },
+      "test": {
+        "attach": 98,
+        "blocked_at_wall": 1,
+        "carry_object": 386,
+        "grow": 33,
+        "move_effector": 664,
+        "noop": 457,
+        "release": 98,
+        "shrink": 37
+      }
+    },
+    "test_unseen_objects": 151,
+    "test_unseen_episodes": 120,
+    "test_unseen_combos_present": [
+      "circle|blue",
+      "diamond|green",
+      "square|red",
+      "triangle|yellow"
+    ],
+    "test_unseen_combos_expected": [
+      "circle|blue",
+      "diamond|green",
+      "square|red",
+      "triangle|yellow"
+    ]
+  },
+  "model": {
+    "format": "mdl-concept-baseline-v0.1",
+    "n_color_prototypes": 4,
+    "n_shape_prototypes": 4,
+    "config": {
+      "color_tol": 25.0,
+      "shape_tol": 2.5,
+      "shape_src": 16,
+      "shape_grid": 8,
+      "refinement_iters": 6,
+      "perception": {
+        "fg_threshold": 25.0,
+        "min_area": 6,
+        "descriptor_size": 16
+      }
+    },
+    "training": {
+      "visible_dir": "runs\\phase0\\seed-20261220\\visible",
+      "split": "train",
+      "n_training_frames": 7973,
+      "n_detections": 16941,
+      "elapsed_sec": 13.37
+    },
+    "diagnostics": {
+      "color": {
+        "leader_clusters": 4,
+        "final_clusters": 4,
+        "counts": [
+          4217,
+          4427,
+          4146,
+          4151
+        ],
+        "n_observations": 16941,
+        "max_radius": 13.625988006591797
+      },
+      "shape": {
+        "leader_clusters": 5,
+        "final_clusters": 4,
+        "counts": [
+          4422,
+          4223,
+          4324,
+          3972
+        ],
+        "n_observations": 16941,
+        "max_radius": 2.5369935035705566
+      },
+      "n_training_frames": 7973
+    }
+  },
+  "cluster_to_label": {
+    "color": {
+      "0": "green",
+      "1": "red",
+      "2": "yellow",
+      "3": "blue"
+    },
+    "shape": {
+      "0": "triangle",
+      "1": "diamond",
+      "2": "square",
+      "3": "circle"
+    }
+  },
+  "detection": {
+    "train": {
+      "frames": 7973,
+      "truth_objects": 16941,
+      "detections": 16941,
+      "matched": 16941,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "val": {
+      "frames": 1618,
+      "truth_objects": 3674,
+      "detections": 3674,
+      "matched": 3674,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "test": {
+      "frames": 1894,
+      "truth_objects": 3947,
+      "detections": 3947,
+      "matched": 3947,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "concept": {
+    "color": {
+      "n_prototypes": 4,
+      "cluster_to_label": {
+        "0": "green",
+        "1": "red",
+        "2": "yellow",
+        "3": "blue"
+      },
+      "by_split": {
+        "train": {
+          "n_matched_detections": 16941,
+          "accuracy": 1.0,
+          "ari": 1.0,
+          "nmi": 1.0,
+          "mean_distance_to_prototype": 8.0938,
+          "within_novelty_tolerance": 1.0
+        },
+        "val": {
+          "n_matched_detections": 3674,
+          "accuracy": 1.0,
+          "ari": 1.0,
+          "nmi": 1.0,
+          "mean_distance_to_prototype": 8.0785,
+          "within_novelty_tolerance": 1.0
+        },
+        "test": {
+          "n_matched_detections": 3947,
+          "accuracy": 1.0,
+          "ari": 1.0,
+          "nmi": 1.0,
+          "mean_distance_to_prototype": 8.4614,
+          "within_novelty_tolerance": 1.0
+        }
+      }
+    },
+    "shape": {
+      "n_prototypes": 4,
+      "cluster_to_label": {
+        "0": "triangle",
+        "1": "diamond",
+        "2": "square",
+        "3": "circle"
+      },
+      "by_split": {
+        "train": {
+          "n_matched_detections": 16941,
+          "accuracy": 1.0,
+          "ari": 1.0,
+          "nmi": 1.0,
+          "mean_distance_to_prototype": 0.6115,
+          "within_novelty_tolerance": 0.9992
+        },
+        "val": {
+          "n_matched_detections": 3674,
+          "accuracy": 1.0,
+          "ari": 1.0,
+          "nmi": 1.0,
+          "mean_distance_to_prototype": 0.6519,
+          "within_novelty_tolerance": 1.0
+        },
+        "test": {
+          "n_matched_detections": 3947,
+          "accuracy": 1.0,
+          "ari": 1.0,
+          "nmi": 1.0,
+          "mean_distance_to_prototype": 0.5916,
+          "within_novelty_tolerance": 0.9985
+        }
+      }
+    }
+  },
+  "object_level": {
+    "train": {
+      "n_objects": 1061,
+      "color_accuracy": 1.0,
+      "shape_accuracy": 1.0,
+      "both_accuracy": 1.0
+    },
+    "val": {
+      "n_objects": 227,
+      "color_accuracy": 1.0,
+      "shape_accuracy": 1.0,
+      "both_accuracy": 1.0
+    },
+    "test": {
+      "overall": {
+        "n_objects": 250,
+        "color_accuracy": 1.0,
+        "shape_accuracy": 1.0,
+        "both_accuracy": 1.0
+      },
+      "unseen_combo": {
+        "n_objects": 151,
+        "color_accuracy": 1.0,
+        "shape_accuracy": 1.0,
+        "both_accuracy": 1.0
+      },
+      "seen_combo": {
+        "n_objects": 99,
+        "color_accuracy": 1.0,
+        "shape_accuracy": 1.0,
+        "both_accuracy": 1.0
+      },
+      "by_initial_radius": {
+        "5": {
+          "n_objects": 86,
+          "color_accuracy": 1.0,
+          "shape_accuracy": 1.0,
+          "both_accuracy": 1.0
+        },
+        "7": {
+          "n_objects": 81,
+          "color_accuracy": 1.0,
+          "shape_accuracy": 1.0,
+          "both_accuracy": 1.0
+        },
+        "9": {
+          "n_objects": 83,
+          "color_accuracy": 1.0,
+          "shape_accuracy": 1.0,
+          "both_accuracy": 1.0
+        }
+      },
+      "by_background": {
+        "dark": {
+          "n_objects": 71,
+          "color_accuracy": 1.0,
+          "shape_accuracy": 1.0,
+          "both_accuracy": 1.0
+        },
+        "light": {
+          "n_objects": 79,
+          "color_accuracy": 1.0,
+          "shape_accuracy": 1.0,
+          "both_accuracy": 1.0
+        },
+        "slate": {
+          "n_objects": 100,
+          "color_accuracy": 1.0,
+          "shape_accuracy": 1.0,
+          "both_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "continuity": {
+    "note": "object_frame_pairs counts truth objects present in consecutive frames. correct requires a matched detection in both frames AND the same predicted track id.",
+    "by_split": {
+      "train": {
+        "object_frame_pairs": 15880,
+        "correct": 15880,
+        "id_switch": 0,
+        "unmatched": 0,
+        "continuity_accuracy": 1.0
+      },
+      "val": {
+        "object_frame_pairs": 3447,
+        "correct": 3447,
+        "id_switch": 0,
+        "unmatched": 0,
+        "continuity_accuracy": 1.0
+      },
+      "test": {
+        "object_frame_pairs": 3697,
+        "correct": 3697,
+        "id_switch": 0,
+        "unmatched": 0,
+        "continuity_accuracy": 1.0
+      }
+    },
+    "moving_objects": {
+      "train": {
+        "object_frame_pairs": 1690,
+        "correct": 1690,
+        "id_switch": 0,
+        "unmatched": 0,
+        "continuity_accuracy": 1.0
+      },
+      "val": {
+        "object_frame_pairs": 378,
+        "correct": 378,
+        "id_switch": 0,
+        "unmatched": 0,
+        "continuity_accuracy": 1.0
+      },
+      "test": {
+        "object_frame_pairs": 386,
+        "correct": 386,
+        "id_switch": 0,
+        "unmatched": 0,
+        "continuity_accuracy": 1.0
+      }
+    }
+  },
+  "caveats": [
+    "This is a hand-designed perception + prototype-clustering baseline, not a neural or autonomous concept-formation model.",
+    "The perceptual axes (median RGB as colour, normalized silhouette as shape) were chosen by the engineer; the model did not discover that colour and shape are separable dimensions.",
+    "Colour and shape are statistically independent by construction in the generator, so held-out combination performance mainly checks that the two feature channels were kept separate.",
+    "No language, relations, events, dynamics prediction or causal learning is evaluated here.",
+    "Oracle isolation in this prototype is logical (separate directories and imports, trainer only receives visible/), not OS-level permission isolation.",
+    "Test accuracy is measured against hidden truth; the model only ever saw visible/ data."
+  ]
+}

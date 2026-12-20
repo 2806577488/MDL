@@ -1,0 +1,175 @@
+{
+  "P1": {
+    "action_mse_changed": 0.0702,
+    "copy_mse_changed": 0.170309,
+    "ratio_action_over_copy": 0.4121919569723268,
+    "pass": true
+  },
+  "P2": {
+    "interventions_action_mse_changed": 0.080729,
+    "interventions_no_action_mse_changed": 0.083178,
+    "ratio_action_over_no_action": 0.9705571184688259,
+    "pass_single_step_vs_no_action": false,
+    "mean_counterfactual_cosine_action": 0.09278,
+    "counterfactual_action": {
+      "horizon_1": {
+        "n": 46,
+        "cos": 0.0718,
+        "frac_pred_diff": 0.087
+      },
+      "horizon_2": {
+        "n": 90,
+        "cos": 0.1225,
+        "frac_pred_diff": 0.5444
+      },
+      "horizon_3": {
+        "n": 98,
+        "cos": 0.1132,
+        "frac_pred_diff": 0.602
+      },
+      "horizon_4": {
+        "n": 96,
+        "cos": 0.0843,
+        "frac_pred_diff": 0.5938
+      },
+      "horizon_5": {
+        "n": 96,
+        "cos": 0.0721,
+        "frac_pred_diff": 0.5938
+      }
+    },
+    "mean_counterfactual_cosine_no_action": 0.0,
+    "counterfactual_no_action": {
+      "horizon_1": {
+        "n": 46,
+        "cos": 0.0,
+        "frac_pred_diff": 0.0
+      },
+      "horizon_2": {
+        "n": 90,
+        "cos": 0.0,
+        "frac_pred_diff": 0.0
+      },
+      "horizon_3": {
+        "n": 98,
+        "cos": 0.0,
+        "frac_pred_diff": 0.0
+      },
+      "horizon_4": {
+        "n": 96,
+        "cos": 0.0,
+        "frac_pred_diff": 0.0
+      },
+      "horizon_5": {
+        "n": 96,
+        "cos": 0.0,
+        "frac_pred_diff": 0.0
+      }
+    },
+    "pass_counterfactual_cosine": false,
+    "pass": false
+  },
+  "P3": {
+    "color_acc": 1.0,
+    "shape_acc": 0.2848,
+    "both_acc": 0.2848,
+    "unseen_combo_both_acc": 0.0564,
+    "unseen_combo_color_acc": 1.0,
+    "unseen_combo_shape_acc": 0.0564,
+    "leave_one_color_out_shape_acc": {
+      "blue": 0.2415,
+      "green": 0.2119,
+      "red": 0.094,
+      "yellow": 0.1959
+    },
+    "leave_one_shape_out_color_acc": {
+      "circle": 1.0,
+      "diamond": 1.0,
+      "square": 1.0,
+      "triangle": 1.0
+    },
+    "identity_top1": 0.9986,
+    "identity_moving_top1": 0.9896,
+    "checks": {
+      "color_acc>=0.90": true,
+      "shape_acc>=0.90": false,
+      "both_acc>=0.80": false,
+      "unseen_combo_both>=0.70": false,
+      "leave_one_color_out_shape_mean>=0.70": false,
+      "leave_one_shape_out_color_mean>=0.70": true,
+      "identity_top1>=0.90": true
+    },
+    "pass": false
+  },
+  "diagnostics": {
+    "all_pixel_mse": {
+      "base_action": 0.000982,
+      "base_copy": 0.000374,
+      "base_no_action": 0.001027
+    },
+    "rollout_base_action_changed_mse": {
+      "horizon_1": 0.0,
+      "horizon_2": 0.0,
+      "horizon_3": 0.065841,
+      "horizon_4": 0.082896,
+      "horizon_5": 0.091007
+    },
+    "rollout_base_action_all_mse": {
+      "horizon_1": 0.000696,
+      "horizon_2": 0.001006,
+      "horizon_3": 0.001589,
+      "horizon_4": 0.002316,
+      "horizon_5": 0.003186
+    },
+    "g2_changed_mse_action_vs_copy": {
+      "g2_bg": {
+        "action": 0.06529,
+        "copy": 0.112037,
+        "no_action": 0.079165,
+        "holding_acc": 1.0
+      },
+      "g2_noise": {
+        "action": 0.002064,
+        "copy": 0.002645,
+        "no_action": 0.002124,
+        "holding_acc": 1.0
+      },
+      "g2_size": {
+        "action": 0.079144,
+        "copy": 0.196171,
+        "no_action": 0.080515,
+        "holding_acc": 1.0
+      },
+      "g2_rotation": {
+        "action": 0.074067,
+        "copy": 0.190438,
+        "no_action": 0.074462,
+        "holding_acc": 1.0
+      },
+      "g2_occlusion": {
+        "action": 0.08088,
+        "copy": 0.199791,
+        "no_action": 0.082598,
+        "holding_acc": 1.0
+      },
+      "g2_novel_shape": {
+        "action": 0.082515,
+        "copy": 0.200079,
+        "no_action": 0.084273,
+        "holding_acc": 1.0
+      },
+      "g2_novel_color": {
+        "action": 0.079475,
+        "copy": 0.176868,
+        "no_action": 0.080754,
+        "holding_acc": 1.0
+      }
+    }
+  },
+  "verdict": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "all_three_pass": false
+  }
+}

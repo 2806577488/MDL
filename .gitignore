@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+runs/_*
+.venv/
+runs/phase0c/_*/
+
+# Generated datasets are intentionally not committed in this slim GitHub repo.
+runs/phase0c/seed-*/data/
+runs/phase0/*/visible/
+runs/phase0/*/oracle/
