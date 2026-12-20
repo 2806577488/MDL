@@ -1,0 +1,113 @@
+
+===== seed 101 =====
+stream 1200 {'stage1': 600, 'novel_combo': 750, 'new_values': 1050, 'slight_variation': 1200} missing 0
+  step   30 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step   60 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  120 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  240 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  450 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  600 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  750 novel_combo      protos=[2, 2] comp=4 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  900 new_values       protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0}
+  step 1050 new_values       protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0}
+  step 1200 slight_variation protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} variation=100.0%
+  generation: n=1200 mean_ms=0.09901 total_ms=118.8068 p95=0.1549
+  data_loading: n=1200 mean_ms=0.0003 total_ms=0.3615 p95=0.0006
+  inference_perception_assignment: n=1200 mean_ms=0.58774 total_ms=705.2858 p95=1.11814
+  learning_update: n=1200 mean_ms=0.04655 total_ms=55.8625 p95=0.08641
+  evaluation: n=10 mean_ms=3.25531 total_ms=32.5531 p95=5.39384
+  loop_wall_ms 913.938 stats {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 23197, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256}
+  memory {'before': {'available': True, 'working_set_bytes': 37031936, 'peak_working_set_bytes': 39940096}, 'after': {'available': True, 'working_set_bytes': 42831872, 'peak_working_set_bytes': 42831872}}
+  --- local vs full ---
+  step  600 stage1
+    local: protos=[2, 2] comp=3 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 600, 'updates': 600, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 3, 'color_created': 2, 'shape_created': 2, 'color_updated': 598, 'shape_updated': 598, 'new_combinations': 3, 'scalar_writes': 13111, 'structure_writes': 1203, 'state_bytes': 4915792, 'replay_entries': 256}
+    full_refit: protos=[2, 2] comp=3 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 600, 'updates': 600, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 3, 'scalar_writes': 81939, 'structure_writes': 4193, 'state_bytes': 4984376, 'replay_entries': 256}
+  step  750 novel_combo
+    local: protos=[2, 2] comp=4 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 750, 'updates': 750, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 4, 'color_created': 2, 'shape_created': 2, 'color_updated': 748, 'shape_updated': 748, 'new_combinations': 4, 'scalar_writes': 13562, 'structure_writes': 1504, 'state_bytes': 4915800, 'replay_entries': 256}
+    full_refit: protos=[2, 2] comp=4 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 750, 'updates': 750, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 4, 'scalar_writes': 102639, 'structure_writes': 5393, 'state_bytes': 4984376, 'replay_entries': 256}
+  step 1050 new_values
+    local: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1050, 'updates': 1050, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1047, 'shape_updated': 1047, 'new_combinations': 9, 'scalar_writes': 20564, 'structure_writes': 2109, 'state_bytes': 4916124, 'replay_entries': 256}
+    full_refit: protos=[3, 3] comp=5 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1050, 'updates': 1050, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 5, 'scalar_writes': 165315, 'structure_writes': 9254, 'state_bytes': 4984660, 'replay_entries': 256}
+  step 1200 slight_variation
+    local: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 23197, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256} var=100.0%
+    full_refit: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'scalar_writes': 198012, 'structure_writes': 11567, 'state_bytes': 4984660, 'replay_entries': 256} var=100.0%
+  lvf timings {'local_learning_update': {'n': 1200, 'total_ms': 63.2342, 'mean_ms': 0.0527, 'median_ms': 0.04475, 'p95_ms': 0.09362, 'min_ms': 0.028, 'max_ms': 0.3832}, 'full_refit_update': {'n': 1200, 'total_ms': 9252.4652, 'mean_ms': 7.71039, 'median_ms': 6.73845, 'p95_ms': 16.90178, 'min_ms': 0.0608, 'max_ms': 19.7374}, 'loop_wall_ms': 10293.863, 'evaluation': {'n': 4, 'total_ms': 35.3642, 'mean_ms': 8.84105, 'median_ms': 8.68565, 'p95_ms': 13.23552, 'min_ms': 4.3603, 'max_ms': 13.6326}}
+  lvf stats {'local': {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 23197, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256}, 'full_refit': {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'scalar_writes': 198012, 'structure_writes': 11567, 'state_bytes': 4984660, 'replay_entries': 256}}
+  resume {'seed': 101, 'split_at': 600, 'uninterrupted_state_hash': 'a47e4bc7791de0fc5144144da02b0470024b8c9473bc4eeede0644ff13d9f919', 'resumed_state_hash': 'a47e4bc7791de0fc5144144da02b0470024b8c9473bc4eeede0644ff13d9f919', 'hashes_equal': True, 'state_file_bytes': 4930237, 'replay_entries_after_resume': 256}
+  replay {'index': 120, 'frames_byte_identical': True, 'frame_sha256': '18551eadbc4e33046e2b9533d0152e96e74d49012a9ee81a7210c860ab0168f3', 'truth_equal': True}
+
+===== seed 202 =====
+stream 1200 {'stage1': 600, 'novel_combo': 750, 'new_values': 1050, 'slight_variation': 1200} missing 0
+  step   30 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step   60 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  120 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  240 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  450 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  600 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  750 novel_combo      protos=[2, 2] comp=4 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  900 new_values       protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0}
+  step 1050 new_values       protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0}
+  step 1200 slight_variation protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} variation=100.0%
+  generation: n=1200 mean_ms=0.10405 total_ms=124.857 p95=0.15742
+  data_loading: n=1200 mean_ms=0.00033 total_ms=0.3935 p95=0.0007
+  inference_perception_assignment: n=1200 mean_ms=0.61142 total_ms=733.701 p95=1.09195
+  learning_update: n=1200 mean_ms=0.04916 total_ms=58.9908 p95=0.08761
+  evaluation: n=10 mean_ms=3.33268 total_ms=33.3268 p95=7.75684
+  loop_wall_ms 952.353 stats {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 22781, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256}
+  memory {'before': {'available': True, 'working_set_bytes': 37277696, 'peak_working_set_bytes': 40185856}, 'after': {'available': True, 'working_set_bytes': 42995712, 'peak_working_set_bytes': 42995712}}
+  --- local vs full ---
+  step  600 stage1
+    local: protos=[2, 2] comp=3 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 600, 'updates': 600, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 3, 'color_created': 2, 'shape_created': 2, 'color_updated': 598, 'shape_updated': 598, 'new_combinations': 3, 'scalar_writes': 12757, 'structure_writes': 1203, 'state_bytes': 4915792, 'replay_entries': 256}
+    full_refit: protos=[2, 2] comp=3 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 600, 'updates': 600, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 3, 'scalar_writes': 82198, 'structure_writes': 4200, 'state_bytes': 4984376, 'replay_entries': 256}
+  step  750 novel_combo
+    local: protos=[2, 2] comp=4 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 750, 'updates': 750, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 4, 'color_created': 2, 'shape_created': 2, 'color_updated': 748, 'shape_updated': 748, 'new_combinations': 4, 'scalar_writes': 13208, 'structure_writes': 1504, 'state_bytes': 4915800, 'replay_entries': 256}
+    full_refit: protos=[2, 2] comp=4 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 750, 'updates': 750, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 4, 'scalar_writes': 102964, 'structure_writes': 5403, 'state_bytes': 4984376, 'replay_entries': 256}
+  step 1050 new_values
+    local: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1050, 'updates': 1050, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1047, 'shape_updated': 1047, 'new_combinations': 9, 'scalar_writes': 19898, 'structure_writes': 2109, 'state_bytes': 4916124, 'replay_entries': 256}
+    full_refit: protos=[3, 3] comp=5 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1050, 'updates': 1050, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 5, 'scalar_writes': 165301, 'structure_writes': 9244, 'state_bytes': 4984660, 'replay_entries': 256}
+  step 1200 slight_variation
+    local: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 22781, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256} var=100.0%
+    full_refit: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'scalar_writes': 196793, 'structure_writes': 11486, 'state_bytes': 4984660, 'replay_entries': 256} var=100.0%
+  lvf timings {'local_learning_update': {'n': 1200, 'total_ms': 69.3016, 'mean_ms': 0.05775, 'median_ms': 0.0475, 'p95_ms': 0.09903, 'min_ms': 0.0279, 'max_ms': 0.2998}, 'full_refit_update': {'n': 1200, 'total_ms': 10016.8666, 'mean_ms': 8.34739, 'median_ms': 7.22255, 'p95_ms': 16.94774, 'min_ms': 0.071, 'max_ms': 20.7103}, 'loop_wall_ms': 11135.032, 'evaluation': {'n': 4, 'total_ms': 34.9157, 'mean_ms': 8.72893, 'median_ms': 8.8713, 'p95_ms': 11.87786, 'min_ms': 5.2001, 'max_ms': 11.973}}
+  lvf stats {'local': {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 22781, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256}, 'full_refit': {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'scalar_writes': 196793, 'structure_writes': 11486, 'state_bytes': 4984660, 'replay_entries': 256}}
+  resume {'seed': 202, 'split_at': 600, 'uninterrupted_state_hash': '03d6636533876b7e238090dd023cca598311372fb59bcd06f8cd5ae2f45486ac', 'resumed_state_hash': '03d6636533876b7e238090dd023cca598311372fb59bcd06f8cd5ae2f45486ac', 'hashes_equal': True, 'state_file_bytes': 4930237, 'replay_entries_after_resume': 256}
+  replay {'index': 120, 'frames_byte_identical': True, 'frame_sha256': '60fb45cdb5c47ca8c2c10e47b07a3bc04ff8561088ae0f1344d3bbddd847ec86', 'truth_equal': True}
+
+===== seed 303 =====
+stream 1200 {'stage1': 600, 'novel_combo': 750, 'new_values': 1050, 'slight_variation': 1200} missing 0
+  step   30 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step   60 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  120 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  240 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  450 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  600 stage1           protos=[2, 2] comp=3 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  750 novel_combo      protos=[2, 2] comp=4 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0}
+  step  900 new_values       protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0}
+  step 1050 new_values       protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0}
+  step 1200 slight_variation protos=[3, 3] comp=9 acc C/S/B=100.0%/100.0%/100.0% subsets={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} variation=100.0%
+  generation: n=1200 mean_ms=0.0924 total_ms=110.8764 p95=0.14452
+  data_loading: n=1200 mean_ms=0.00031 total_ms=0.3689 p95=0.0005
+  inference_perception_assignment: n=1200 mean_ms=0.5352 total_ms=642.2385 p95=1.0352
+  learning_update: n=1200 mean_ms=0.0406 total_ms=48.7183 p95=0.07591
+  evaluation: n=10 mean_ms=3.64241 total_ms=36.4241 p95=9.79328
+  loop_wall_ms 839.57 stats {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 23375, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256}
+  memory {'before': {'available': True, 'working_set_bytes': 37089280, 'peak_working_set_bytes': 40132608}, 'after': {'available': True, 'working_set_bytes': 42967040, 'peak_working_set_bytes': 42967040}}
+  --- local vs full ---
+  step  600 stage1
+    local: protos=[2, 2] comp=3 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 600, 'updates': 600, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 3, 'color_created': 2, 'shape_created': 2, 'color_updated': 598, 'shape_updated': 598, 'new_combinations': 3, 'scalar_writes': 13185, 'structure_writes': 1203, 'state_bytes': 4915792, 'replay_entries': 256}
+    full_refit: protos=[2, 3] comp=5 C/S/B=100.0%/70.0%/70.0% subs={'all': 0.7, 'stage1_seen': 0.6, 'unseen_combo': 1.0} stats={'experiences': 600, 'updates': 600, 'color_prototypes': 2, 'shape_prototypes': 3, 'composition_cells': 5, 'scalar_writes': 82329, 'structure_writes': 4205, 'state_bytes': 4984640, 'replay_entries': 256}
+  step  750 novel_combo
+    local: protos=[2, 2] comp=4 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 750, 'updates': 750, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 4, 'color_created': 2, 'shape_created': 2, 'color_updated': 748, 'shape_updated': 748, 'new_combinations': 4, 'scalar_writes': 13636, 'structure_writes': 1504, 'state_bytes': 4915800, 'replay_entries': 256}
+    full_refit: protos=[2, 2] comp=4 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage1_seen': 1.0, 'unseen_combo': 1.0} stats={'experiences': 750, 'updates': 750, 'color_prototypes': 2, 'shape_prototypes': 2, 'composition_cells': 4, 'scalar_writes': 103029, 'structure_writes': 5405, 'state_bytes': 4984376, 'replay_entries': 256}
+  step 1050 new_values
+    local: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1050, 'updates': 1050, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1047, 'shape_updated': 1047, 'new_combinations': 9, 'scalar_writes': 20752, 'structure_writes': 2109, 'state_bytes': 4916124, 'replay_entries': 256}
+    full_refit: protos=[3, 3] comp=5 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1050, 'updates': 1050, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 5, 'scalar_writes': 165768, 'structure_writes': 9266, 'state_bytes': 4984660, 'replay_entries': 256}
+  step 1200 slight_variation
+    local: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 23375, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256} var=100.0%
+    full_refit: protos=[3, 3] comp=9 C/S/B=100.0%/100.0%/100.0% subs={'all': 1.0, 'stage2_old_seen': 1.0, 'unseen_combo': 1.0, 'new_values': 1.0} stats={'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'scalar_writes': 197251, 'structure_writes': 11499, 'state_bytes': 4984660, 'replay_entries': 256} var=100.0%
+  lvf timings {'local_learning_update': {'n': 1200, 'total_ms': 58.6243, 'mean_ms': 0.04885, 'median_ms': 0.0416, 'p95_ms': 0.08881, 'min_ms': 0.0277, 'max_ms': 0.3566}, 'full_refit_update': {'n': 1200, 'total_ms': 8833.9328, 'mean_ms': 7.36161, 'median_ms': 6.5758, 'p95_ms': 15.83542, 'min_ms': 0.058, 'max_ms': 19.2926}, 'loop_wall_ms': 9812.535, 'evaluation': {'n': 4, 'total_ms': 31.8654, 'mean_ms': 7.96635, 'median_ms': 7.12735, 'p95_ms': 13.31859, 'min_ms': 3.7876, 'max_ms': 13.8231}}
+  lvf stats {'local': {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'color_created': 3, 'shape_created': 3, 'color_updated': 1197, 'shape_updated': 1197, 'new_combinations': 9, 'scalar_writes': 23375, 'structure_writes': 2409, 'state_bytes': 4916124, 'replay_entries': 256}, 'full_refit': {'experiences': 1200, 'updates': 1200, 'color_prototypes': 3, 'shape_prototypes': 3, 'composition_cells': 9, 'scalar_writes': 197251, 'structure_writes': 11499, 'state_bytes': 4984660, 'replay_entries': 256}}
+  resume {'seed': 303, 'split_at': 600, 'uninterrupted_state_hash': '4fa1c34af264846bc0784f8faea1957f0c4c120efc7648377af7f9e70a3f8ce2', 'resumed_state_hash': '4fa1c34af264846bc0784f8faea1957f0c4c120efc7648377af7f9e70a3f8ce2', 'hashes_equal': True, 'state_file_bytes': 4930237, 'replay_entries_after_resume': 256}
+  replay {'index': 120, 'frames_byte_identical': True, 'frame_sha256': 'b4fa3ccd7f836ab8cc5e44de95b8ec893e09a2b179060c6f6da38c7563d108c2', 'truth_equal': True}
+
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\phase0d\summary.json

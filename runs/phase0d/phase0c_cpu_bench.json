@@ -1,0 +1,48 @@
+{
+  "format": "mdl-phase0d-v0.1",
+  "kind": "phase0c_cpu_microbenchmark",
+  "model": "runs\\phase0c\\seed-20261220\\models\\action\\model.pt",
+  "device": "cpu",
+  "cuda_visible_devices": "",
+  "gpu_used": false,
+  "torch": "2.9.1+cu130",
+  "torch_num_threads": 1,
+  "params": 906790,
+  "state_dict_bytes": 3627160,
+  "model_file_bytes": 3638784,
+  "cpu_inference_batch1_ms": {
+    "n": 20,
+    "mean": 20.063,
+    "median": 18.264,
+    "min": 14.897,
+    "max": 30.494
+  },
+  "cpu_training_step_batch8_ms": [
+    536.4137,
+    428.9419
+  ],
+  "memory": {
+    "before_model_load": {
+      "available": true,
+      "working_set_bytes": 528736256,
+      "peak_working_set_bytes": 530608128
+    },
+    "after_benchmark": {
+      "available": true,
+      "working_set_bytes": 713588736,
+      "peak_working_set_bytes": 783945728
+    }
+  },
+  "historical_gpu_training": {
+    "device": "cuda",
+    "torch": "2.9.1+cu130",
+    "params": 906790,
+    "elapsed_sec": 156.44,
+    "epochs": 16,
+    "batch_size": 64,
+    "train_examples": 167568,
+    "optimizer_steps": 2624,
+    "source": "runs/phase0c/seed-20261220/models/action/train_summary.json (+ train logs)"
+  },
+  "note": "CPU-only inference/evaluation path is the existing Phase0C model with --device cpu. Full Phase0C training was not re-run on CPU; historical GPU training cost is reported separately and is not same-budget as Phase 0D online learners."
+}

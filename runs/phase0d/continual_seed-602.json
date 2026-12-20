@@ -1,0 +1,1179 @@
+{
+  "seed": 602,
+  "stream_length": 1700,
+  "missing_features": 0,
+  "segments": [
+    {
+      "name": "batch1",
+      "n": 400
+    },
+    {
+      "name": "batch2",
+      "n": 500
+    },
+    {
+      "name": "batch3",
+      "n": 600
+    },
+    {
+      "name": "batch4",
+      "n": 200
+    }
+  ],
+  "config": {
+    "color_tol": 25.0,
+    "shape_tol": 2.7,
+    "color_lr": 0.05,
+    "shape_lr": 0.05,
+    "replay_capacity": 256,
+    "max_color_protos": 32,
+    "max_shape_protos": 32
+  },
+  "checkpoints": [
+    {
+      "step": 400,
+      "segment": "batch1",
+      "stage": 1,
+      "local": {
+        "stats": {
+          "experiences": 400,
+          "updates": 400,
+          "color_prototypes": 2,
+          "shape_prototypes": 3,
+          "composition_cells": 6,
+          "color_created": 2,
+          "shape_created": 3,
+          "color_updated": 398,
+          "shape_updated": 397,
+          "new_combinations": 6,
+          "scalar_writes": 6932,
+          "structure_writes": 806,
+          "state_bytes": 4916080,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          2,
+          3
+        ],
+        "composition_cells": 6,
+        "evals": {
+          "vocab2": {
+            "n_test": 48,
+            "n_calibration": 24,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.8958,
+            "both_acc": 0.8958,
+            "ari_color": 1.0,
+            "ari_shape": 0.8309,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.8442,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 6,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 48,
+                "color_acc": 1.0,
+                "shape_acc": 0.8958,
+                "both_acc": 0.8958
+              }
+            }
+          }
+        }
+      },
+      "full_refit": {
+        "stats": {
+          "experiences": 400,
+          "updates": 400,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 4,
+          "scalar_writes": 55127,
+          "structure_writes": 3192,
+          "state_bytes": 4984376,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 4,
+        "evals": {
+          "vocab2": {
+            "n_test": 48,
+            "n_calibration": 24,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 4,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 48,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "step": 900,
+      "segment": "batch2",
+      "stage": 2,
+      "local": {
+        "stats": {
+          "experiences": 900,
+          "updates": 900,
+          "color_prototypes": 3,
+          "shape_prototypes": 4,
+          "composition_cells": 12,
+          "color_created": 3,
+          "shape_created": 4,
+          "color_updated": 897,
+          "shape_updated": 896,
+          "new_combinations": 12,
+          "scalar_writes": 18715,
+          "structure_writes": 1812,
+          "state_bytes": 4916412,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          3,
+          4
+        ],
+        "composition_cells": 12,
+        "evals": {
+          "vocab3_all": {
+            "n_test": 108,
+            "n_calibration": 54,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.9537,
+            "both_acc": 0.9537,
+            "ari_color": 1.0,
+            "ari_shape": 0.9377,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9424,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 12,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 108,
+                "color_acc": 1.0,
+                "shape_acc": 0.9537,
+                "both_acc": 0.9537
+              }
+            }
+          },
+          "old_batch1_combos": {
+            "n_test": 48,
+            "n_calibration": 54,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.9375,
+            "both_acc": 0.9375,
+            "ari_color": 1.0,
+            "ari_shape": 0.888,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.8804,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 12,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 48,
+                "color_acc": 1.0,
+                "shape_acc": 0.9375,
+                "both_acc": 0.9375
+              }
+            }
+          },
+          "new_batch2_combos": {
+            "n_test": 60,
+            "n_calibration": 54,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.9667,
+            "both_acc": 0.9667,
+            "ari_color": 1.0,
+            "ari_shape": 0.9769,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9547,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 12,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 60,
+                "color_acc": 1.0,
+                "shape_acc": 0.9667,
+                "both_acc": 0.9667
+              }
+            }
+          }
+        }
+      },
+      "full_refit": {
+        "stats": {
+          "experiences": 900,
+          "updates": 900,
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 5,
+          "scalar_writes": 159181,
+          "structure_writes": 9683,
+          "state_bytes": 4984660,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          3,
+          3
+        ],
+        "composition_cells": 5,
+        "evals": {
+          "vocab3_all": {
+            "n_test": 108,
+            "n_calibration": 54,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 5,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green"
+              },
+              "shape": {
+                "0": "triangle",
+                "1": "circle",
+                "2": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 108,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "old_batch1_combos": {
+            "n_test": 48,
+            "n_calibration": 54,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 5,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green"
+              },
+              "shape": {
+                "0": "triangle",
+                "1": "circle",
+                "2": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 48,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "new_batch2_combos": {
+            "n_test": 60,
+            "n_calibration": 54,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 5,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green"
+              },
+              "shape": {
+                "0": "triangle",
+                "1": "circle",
+                "2": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 60,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "step": 1500,
+      "segment": "batch3",
+      "stage": 3,
+      "local": {
+        "stats": {
+          "experiences": 1500,
+          "updates": 1500,
+          "color_prototypes": 4,
+          "shape_prototypes": 5,
+          "composition_cells": 20,
+          "color_created": 4,
+          "shape_created": 5,
+          "color_updated": 1496,
+          "shape_updated": 1495,
+          "new_combinations": 20,
+          "scalar_writes": 34170,
+          "structure_writes": 3020,
+          "state_bytes": 4916760,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          4,
+          5
+        ],
+        "composition_cells": 20,
+        "evals": {
+          "vocab4_all": {
+            "n_test": 160,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.975,
+            "both_acc": 0.975,
+            "ari_color": 1.0,
+            "ari_shape": 0.9689,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9715,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 160,
+                "color_acc": 1.0,
+                "shape_acc": 0.975,
+                "both_acc": 0.975
+              }
+            }
+          },
+          "old_batch1_combos": {
+            "n_test": 40,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.975,
+            "both_acc": 0.975,
+            "ari_color": 1.0,
+            "ari_shape": 0.9512,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9332,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 40,
+                "color_acc": 1.0,
+                "shape_acc": 0.975,
+                "both_acc": 0.975
+              }
+            }
+          },
+          "new_batch2_combos": {
+            "n_test": 50,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 50,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "new_batch3_combos": {
+            "n_test": 70,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.9571,
+            "both_acc": 0.9571,
+            "ari_color": 1.0,
+            "ari_shape": 0.9814,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9636,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 70,
+                "color_acc": 1.0,
+                "shape_acc": 0.9571,
+                "both_acc": 0.9571
+              }
+            }
+          }
+        }
+      },
+      "full_refit": {
+        "stats": {
+          "experiences": 1500,
+          "updates": 1500,
+          "color_prototypes": 4,
+          "shape_prototypes": 4,
+          "composition_cells": 7,
+          "scalar_writes": 325133,
+          "structure_writes": 19885,
+          "state_bytes": 4984944,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          4,
+          4
+        ],
+        "composition_cells": 7,
+        "evals": {
+          "vocab4_all": {
+            "n_test": 160,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 7,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "yellow",
+                "2": "green",
+                "3": "red"
+              },
+              "shape": {
+                "0": "diamond",
+                "1": "triangle",
+                "2": "circle",
+                "3": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 160,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "old_batch1_combos": {
+            "n_test": 40,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 7,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "yellow",
+                "2": "green",
+                "3": "red"
+              },
+              "shape": {
+                "0": "diamond",
+                "1": "triangle",
+                "2": "circle",
+                "3": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 40,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "new_batch2_combos": {
+            "n_test": 50,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 7,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "yellow",
+                "2": "green",
+                "3": "red"
+              },
+              "shape": {
+                "0": "diamond",
+                "1": "triangle",
+                "2": "circle",
+                "3": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 50,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "new_batch3_combos": {
+            "n_test": 70,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 7,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "yellow",
+                "2": "green",
+                "3": "red"
+              },
+              "shape": {
+                "0": "diamond",
+                "1": "triangle",
+                "2": "circle",
+                "3": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 70,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "step": 1700,
+      "segment": "batch4",
+      "stage": 4,
+      "local": {
+        "stats": {
+          "experiences": 1700,
+          "updates": 1700,
+          "color_prototypes": 4,
+          "shape_prototypes": 5,
+          "composition_cells": 20,
+          "color_created": 4,
+          "shape_created": 5,
+          "color_updated": 1696,
+          "shape_updated": 1695,
+          "new_combinations": 20,
+          "scalar_writes": 38694,
+          "structure_writes": 3420,
+          "state_bytes": 4916760,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          4,
+          5
+        ],
+        "composition_cells": 20,
+        "evals": {
+          "vocab4_all": {
+            "n_test": 160,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.9625,
+            "both_acc": 0.9625,
+            "ari_color": 1.0,
+            "ari_shape": 0.9557,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9633,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 160,
+                "color_acc": 1.0,
+                "shape_acc": 0.9625,
+                "both_acc": 0.9625
+              }
+            }
+          },
+          "old_batch1_combos": {
+            "n_test": 40,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.95,
+            "both_acc": 0.95,
+            "ari_color": 1.0,
+            "ari_shape": 0.9074,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.8951,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 40,
+                "color_acc": 1.0,
+                "shape_acc": 0.95,
+                "both_acc": 0.95
+              }
+            }
+          },
+          "new_batch2_combos": {
+            "n_test": 50,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.98,
+            "both_acc": 0.98,
+            "ari_color": 1.0,
+            "ari_shape": 0.985,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9669,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 50,
+                "color_acc": 1.0,
+                "shape_acc": 0.98,
+                "both_acc": 0.98
+              }
+            }
+          },
+          "new_batch3_combos": {
+            "n_test": 70,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 0.9571,
+            "both_acc": 0.9571,
+            "ari_color": 1.0,
+            "ari_shape": 0.9814,
+            "nmi_color": 1.0,
+            "nmi_shape": 0.9636,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 5,
+            "n_composition_cells": 20,
+            "label_mapping": {
+              "color": {
+                "0": "blue",
+                "1": "red",
+                "2": "green",
+                "3": "yellow"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "3": "triangle",
+                "4": "diamond"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 70,
+                "color_acc": 1.0,
+                "shape_acc": 0.9571,
+                "both_acc": 0.9571
+              }
+            }
+          }
+        }
+      },
+      "full_refit": {
+        "stats": {
+          "experiences": 1700,
+          "updates": 1700,
+          "color_prototypes": 4,
+          "shape_prototypes": 4,
+          "composition_cells": 16,
+          "scalar_writes": 381829,
+          "structure_writes": 24581,
+          "state_bytes": 4984944,
+          "replay_entries": 256
+        },
+        "prototype_counts": [
+          4,
+          4
+        ],
+        "composition_cells": 16,
+        "evals": {
+          "vocab4_all": {
+            "n_test": 160,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 16,
+            "label_mapping": {
+              "color": {
+                "0": "yellow",
+                "1": "red",
+                "2": "blue",
+                "3": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "diamond",
+                "2": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 160,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "old_batch1_combos": {
+            "n_test": 40,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 16,
+            "label_mapping": {
+              "color": {
+                "0": "yellow",
+                "1": "red",
+                "2": "blue",
+                "3": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "diamond",
+                "2": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 40,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "new_batch2_combos": {
+            "n_test": 50,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 16,
+            "label_mapping": {
+              "color": {
+                "0": "yellow",
+                "1": "red",
+                "2": "blue",
+                "3": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "diamond",
+                "2": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 50,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "new_batch3_combos": {
+            "n_test": 70,
+            "n_calibration": 96,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 4,
+            "n_shape_prototypes": 4,
+            "n_composition_cells": 16,
+            "label_mapping": {
+              "color": {
+                "0": "yellow",
+                "1": "red",
+                "2": "blue",
+                "3": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "diamond",
+                "2": "square",
+                "3": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 70,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "timings": {
+    "generation": {
+      "n": 1700,
+      "total_ms": 229.2609,
+      "mean_ms": 0.13486,
+      "median_ms": 0.1245,
+      "p95_ms": 0.21091,
+      "min_ms": 0.0742,
+      "max_ms": 0.5832
+    },
+    "inference": {
+      "n": 1700,
+      "total_ms": 1102.0784,
+      "mean_ms": 0.64828,
+      "median_ms": 0.59915,
+      "p95_ms": 1.15173,
+      "min_ms": 0.3234,
+      "max_ms": 1.5592
+    },
+    "local_update": {
+      "n": 1700,
+      "total_ms": 92.6829,
+      "mean_ms": 0.05452,
+      "median_ms": 0.0453,
+      "p95_ms": 0.09451,
+      "min_ms": 0.0277,
+      "max_ms": 0.2582
+    },
+    "full_refit_update": {
+      "n": 1700,
+      "total_ms": 14134.0107,
+      "mean_ms": 8.31412,
+      "median_ms": 7.09425,
+      "p95_ms": 17.28648,
+      "min_ms": 0.0481,
+      "max_ms": 24.5018
+    },
+    "evaluation": {
+      "n": 4,
+      "total_ms": 57.0471,
+      "mean_ms": 14.26178,
+      "median_ms": 16.5555,
+      "p95_ms": 21.40484,
+      "min_ms": 1.9792,
+      "max_ms": 21.9569
+    }
+  },
+  "stats": {
+    "local": {
+      "experiences": 1700,
+      "updates": 1700,
+      "color_prototypes": 4,
+      "shape_prototypes": 5,
+      "composition_cells": 20,
+      "color_created": 4,
+      "shape_created": 5,
+      "color_updated": 1696,
+      "shape_updated": 1695,
+      "new_combinations": 20,
+      "scalar_writes": 38694,
+      "structure_writes": 3420,
+      "state_bytes": 4916760,
+      "replay_entries": 256
+    },
+    "full_refit": {
+      "experiences": 1700,
+      "updates": 1700,
+      "color_prototypes": 4,
+      "shape_prototypes": 4,
+      "composition_cells": 16,
+      "scalar_writes": 381829,
+      "structure_writes": 24581,
+      "state_bytes": 4984944,
+      "replay_entries": 256
+    }
+  },
+  "gpu_used": false
+}

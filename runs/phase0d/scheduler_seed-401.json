@@ -1,0 +1,692 @@
+{
+  "seed": 401,
+  "warmup": {
+    "n": 300,
+    "eval": {
+      "always": {
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "color_acc": 1.0,
+        "shape_acc": 1.0,
+        "both_acc": 1.0
+      },
+      "fixed": {
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "color_acc": 1.0,
+        "shape_acc": 1.0,
+        "both_acc": 1.0
+      },
+      "multi_indicator": {
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "color_acc": 1.0,
+        "shape_acc": 1.0,
+        "both_acc": 1.0
+      }
+    }
+  },
+  "scheduled": {
+    "n": 1200,
+    "missing_features": 0,
+    "event_plan_counts": {
+      "known": 768,
+      "slight": 136,
+      "noise": 68,
+      "novel_combo": 74,
+      "novel_color": 82,
+      "novel_shape": 72
+    },
+    "schedule_seed": 401
+  },
+  "config": {
+    "opal": {
+      "color_tol": 25.0,
+      "shape_tol": 2.7,
+      "color_lr": 0.05,
+      "shape_lr": 0.05,
+      "replay_capacity": 256,
+      "max_color_protos": 32,
+      "max_shape_protos": 32
+    },
+    "scheduler": {
+      "fixed_threshold": 0.8,
+      "known_threshold": 0.8,
+      "confirm_count": 3,
+      "confirm_window": 30,
+      "pending_match_tol": 0.5
+    }
+  },
+  "policies": {
+    "always": {
+      "records": {
+        "by_event": {
+          "known": {
+            "n": 768,
+            "triggered": 768,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.3952
+          },
+          "slight": {
+            "n": 136,
+            "triggered": 136,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.492
+          },
+          "noise": {
+            "n": 68,
+            "triggered": 68,
+            "new_proto_events": 28,
+            "created_color": 28,
+            "created_shape": 0,
+            "mean_novelty": 1.001
+          },
+          "novel_combo": {
+            "n": 74,
+            "triggered": 74,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.3268
+          },
+          "novel_color": {
+            "n": 82,
+            "triggered": 82,
+            "new_proto_events": 1,
+            "created_color": 1,
+            "created_shape": 0,
+            "mean_novelty": 0.4461
+          },
+          "novel_shape": {
+            "n": 72,
+            "triggered": 72,
+            "new_proto_events": 1,
+            "created_color": 0,
+            "created_shape": 1,
+            "mean_novelty": 0.3859
+          }
+        },
+        "kind_counts": {
+          "always_update": 1200
+        }
+      },
+      "final_eval": {
+        "stage2": {
+          "n_test": 180,
+          "n_calibration": 72,
+          "n_missing_features": 0,
+          "color_acc": 0.9944,
+          "shape_acc": 1.0,
+          "both_acc": 0.9944,
+          "ari_color": 0.9917,
+          "ari_shape": 1.0,
+          "nmi_color": 0.9873,
+          "nmi_shape": 1.0,
+          "n_color_prototypes": 31,
+          "n_shape_prototypes": 3,
+          "n_composition_cells": 44,
+          "label_mapping": {
+            "color": {
+              "0": "blue",
+              "1": "red",
+              "5": "green"
+            },
+            "shape": {
+              "0": "circle",
+              "1": "square",
+              "2": "triangle"
+            }
+          },
+          "subsets": {
+            "all": {
+              "n": 180,
+              "color_acc": 0.9944,
+              "shape_acc": 1.0,
+              "both_acc": 0.9944
+            },
+            "stage2_old_seen": {
+              "n": 60,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "unseen_combo": {
+              "n": 20,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "new_values": {
+              "n": 100,
+              "color_acc": 0.99,
+              "shape_acc": 1.0,
+              "both_acc": 0.99
+            }
+          }
+        },
+        "variation": {
+          "n_test": 120,
+          "n_calibration": 72,
+          "n_missing_features": 0,
+          "color_acc": 0.9,
+          "shape_acc": 1.0,
+          "both_acc": 0.9,
+          "ari_color": 0.8145,
+          "ari_shape": 1.0,
+          "nmi_color": 0.7752,
+          "nmi_shape": 1.0,
+          "n_color_prototypes": 31,
+          "n_shape_prototypes": 3,
+          "n_composition_cells": 44,
+          "label_mapping": {
+            "color": {
+              "0": "blue",
+              "1": "red",
+              "5": "green"
+            },
+            "shape": {
+              "0": "circle",
+              "1": "square",
+              "2": "triangle"
+            }
+          },
+          "subsets": {
+            "all": {
+              "n": 120,
+              "color_acc": 0.9,
+              "shape_acc": 1.0,
+              "both_acc": 0.9
+            },
+            "unseen_combo": {
+              "n": 30,
+              "color_acc": 0.9333,
+              "shape_acc": 1.0,
+              "both_acc": 0.9333
+            }
+          }
+        },
+        "stats": {
+          "experiences": 1500,
+          "updates": 1500,
+          "color_prototypes": 31,
+          "shape_prototypes": 3,
+          "composition_cells": 44,
+          "color_created": 31,
+          "shape_created": 3,
+          "color_updated": 1469,
+          "shape_updated": 1497,
+          "new_combinations": 44,
+          "scalar_writes": 32441,
+          "structure_writes": 3044,
+          "state_bytes": 4916964,
+          "replay_entries": 256,
+          "policy": "always",
+          "observations": 1200,
+          "triggered": 1200,
+          "trigger_counts": {
+            "other": 1200
+          },
+          "kind_counts": {
+            "always_update": 1200
+          },
+          "pending_remaining": 0
+        }
+      },
+      "update_timing": {
+        "n": 1200,
+        "total_ms": 75.1772,
+        "mean_ms": 0.06265,
+        "median_ms": 0.0478,
+        "p95_ms": 0.11421,
+        "min_ms": 0.038,
+        "max_ms": 1.3709
+      },
+      "total_update_ms": 75.177
+    },
+    "fixed": {
+      "records": {
+        "by_event": {
+          "known": {
+            "n": 768,
+            "triggered": 1,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.4006
+          },
+          "slight": {
+            "n": 136,
+            "triggered": 6,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.4955
+          },
+          "noise": {
+            "n": 68,
+            "triggered": 44,
+            "new_proto_events": 27,
+            "created_color": 27,
+            "created_shape": 0,
+            "mean_novelty": 0.9992
+          },
+          "novel_combo": {
+            "n": 74,
+            "triggered": 1,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.3211
+          },
+          "novel_color": {
+            "n": 82,
+            "triggered": 2,
+            "new_proto_events": 1,
+            "created_color": 1,
+            "created_shape": 0,
+            "mean_novelty": 0.5359
+          },
+          "novel_shape": {
+            "n": 72,
+            "triggered": 2,
+            "new_proto_events": 1,
+            "created_color": 0,
+            "created_shape": 1,
+            "mean_novelty": 0.4707
+          }
+        },
+        "kind_counts": {
+          "fixed_comp_trigger": 11,
+          "none": 1144,
+          "fixed_novelty_trigger": 45
+        }
+      },
+      "final_eval": {
+        "stage2": {
+          "n_test": 180,
+          "n_calibration": 72,
+          "n_missing_features": 0,
+          "color_acc": 1.0,
+          "shape_acc": 1.0,
+          "both_acc": 1.0,
+          "ari_color": 1.0,
+          "ari_shape": 1.0,
+          "nmi_color": 1.0,
+          "nmi_shape": 1.0,
+          "n_color_prototypes": 30,
+          "n_shape_prototypes": 3,
+          "n_composition_cells": 42,
+          "label_mapping": {
+            "color": {
+              "0": "blue",
+              "1": "red",
+              "5": "green"
+            },
+            "shape": {
+              "0": "circle",
+              "1": "square",
+              "2": "triangle"
+            }
+          },
+          "subsets": {
+            "all": {
+              "n": 180,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "stage2_old_seen": {
+              "n": 60,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "unseen_combo": {
+              "n": 20,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "new_values": {
+              "n": 100,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            }
+          }
+        },
+        "variation": {
+          "n_test": 120,
+          "n_calibration": 72,
+          "n_missing_features": 0,
+          "color_acc": 0.925,
+          "shape_acc": 1.0,
+          "both_acc": 0.925,
+          "ari_color": 0.857,
+          "ari_shape": 1.0,
+          "nmi_color": 0.8084,
+          "nmi_shape": 1.0,
+          "n_color_prototypes": 30,
+          "n_shape_prototypes": 3,
+          "n_composition_cells": 42,
+          "label_mapping": {
+            "color": {
+              "0": "blue",
+              "1": "red",
+              "5": "green"
+            },
+            "shape": {
+              "0": "circle",
+              "1": "square",
+              "2": "triangle"
+            }
+          },
+          "subsets": {
+            "all": {
+              "n": 120,
+              "color_acc": 0.925,
+              "shape_acc": 1.0,
+              "both_acc": 0.925
+            },
+            "unseen_combo": {
+              "n": 30,
+              "color_acc": 0.9333,
+              "shape_acc": 1.0,
+              "both_acc": 0.9333
+            }
+          }
+        },
+        "stats": {
+          "experiences": 356,
+          "updates": 356,
+          "color_prototypes": 30,
+          "shape_prototypes": 3,
+          "composition_cells": 42,
+          "color_created": 30,
+          "shape_created": 3,
+          "color_updated": 326,
+          "shape_updated": 353,
+          "new_combinations": 42,
+          "scalar_writes": 7673,
+          "structure_writes": 754,
+          "state_bytes": 4916928,
+          "replay_entries": 256,
+          "policy": "fixed",
+          "observations": 1200,
+          "triggered": 56,
+          "trigger_counts": {
+            "composition": 11,
+            "novelty": 45
+          },
+          "kind_counts": {
+            "fixed_comp_trigger": 11,
+            "none": 1144,
+            "fixed_novelty_trigger": 45
+          },
+          "pending_remaining": 0
+        }
+      },
+      "update_timing": {
+        "n": 1200,
+        "total_ms": 24.9768,
+        "mean_ms": 0.02081,
+        "median_ms": 0.0141,
+        "p95_ms": 0.0407,
+        "min_ms": 0.0116,
+        "max_ms": 0.353
+      },
+      "total_update_ms": 24.977
+    },
+    "multi_indicator": {
+      "records": {
+        "by_event": {
+          "known": {
+            "n": 768,
+            "triggered": 0,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.4052
+          },
+          "slight": {
+            "n": 136,
+            "triggered": 6,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.5048
+          },
+          "noise": {
+            "n": 68,
+            "triggered": 6,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 1.7048
+          },
+          "novel_combo": {
+            "n": 74,
+            "triggered": 1,
+            "new_proto_events": 0,
+            "created_color": 0,
+            "created_shape": 0,
+            "mean_novelty": 0.3242
+          },
+          "novel_color": {
+            "n": 82,
+            "triggered": 2,
+            "new_proto_events": 1,
+            "created_color": 1,
+            "created_shape": 0,
+            "mean_novelty": 0.8773
+          },
+          "novel_shape": {
+            "n": 72,
+            "triggered": 2,
+            "new_proto_events": 1,
+            "created_color": 0,
+            "created_shape": 1,
+            "mean_novelty": 0.5274
+          }
+        },
+        "kind_counts": {
+          "multi_composition": 3,
+          "skipped_familiar": 1115,
+          "multi_pending_new": 66,
+          "multi_local_variation": 12,
+          "multi_pending_repeat": 2,
+          "multi_new_concept": 2
+        }
+      },
+      "final_eval": {
+        "stage2": {
+          "n_test": 180,
+          "n_calibration": 72,
+          "n_missing_features": 0,
+          "color_acc": 1.0,
+          "shape_acc": 1.0,
+          "both_acc": 1.0,
+          "ari_color": 1.0,
+          "ari_shape": 1.0,
+          "nmi_color": 1.0,
+          "nmi_shape": 1.0,
+          "n_color_prototypes": 3,
+          "n_shape_prototypes": 3,
+          "n_composition_cells": 8,
+          "label_mapping": {
+            "color": {
+              "0": "blue",
+              "1": "red",
+              "2": "green"
+            },
+            "shape": {
+              "0": "circle",
+              "1": "square",
+              "2": "triangle"
+            }
+          },
+          "subsets": {
+            "all": {
+              "n": 180,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "stage2_old_seen": {
+              "n": 60,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "unseen_combo": {
+              "n": 20,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "new_values": {
+              "n": 100,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            }
+          }
+        },
+        "variation": {
+          "n_test": 120,
+          "n_calibration": 72,
+          "n_missing_features": 0,
+          "color_acc": 1.0,
+          "shape_acc": 1.0,
+          "both_acc": 1.0,
+          "ari_color": 1.0,
+          "ari_shape": 1.0,
+          "nmi_color": 1.0,
+          "nmi_shape": 1.0,
+          "n_color_prototypes": 3,
+          "n_shape_prototypes": 3,
+          "n_composition_cells": 8,
+          "label_mapping": {
+            "color": {
+              "0": "blue",
+              "1": "red",
+              "2": "green"
+            },
+            "shape": {
+              "0": "circle",
+              "1": "square",
+              "2": "triangle"
+            }
+          },
+          "subsets": {
+            "all": {
+              "n": 120,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            },
+            "unseen_combo": {
+              "n": 30,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0
+            }
+          }
+        },
+        "stats": {
+          "experiences": 317,
+          "updates": 317,
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 8,
+          "color_created": 3,
+          "shape_created": 3,
+          "color_updated": 314,
+          "shape_updated": 314,
+          "new_combinations": 8,
+          "scalar_writes": 6922,
+          "structure_writes": 642,
+          "state_bytes": 4916116,
+          "replay_entries": 256,
+          "policy": "multi_indicator",
+          "observations": 1200,
+          "triggered": 17,
+          "trigger_counts": {
+            "composition": 3,
+            "variation": 12,
+            "confirmed_anomaly": 2
+          },
+          "kind_counts": {
+            "multi_composition": 3,
+            "skipped_familiar": 1115,
+            "multi_pending_new": 66,
+            "multi_local_variation": 12,
+            "multi_pending_repeat": 2,
+            "multi_new_concept": 2
+          },
+          "pending_remaining": 6
+        }
+      },
+      "update_timing": {
+        "n": 1200,
+        "total_ms": 24.3069,
+        "mean_ms": 0.02026,
+        "median_ms": 0.0136,
+        "p95_ms": 0.0404,
+        "min_ms": 0.0121,
+        "max_ms": 0.2002
+      },
+      "total_update_ms": 24.307
+    }
+  },
+  "shared_timing": {
+    "generation": {
+      "n": 1200,
+      "total_ms": 201.0121,
+      "mean_ms": 0.16751,
+      "median_ms": 0.08135,
+      "p95_ms": 0.35031,
+      "min_ms": 0.0664,
+      "max_ms": 37.9695
+    },
+    "inference": {
+      "n": 1200,
+      "total_ms": 655.8037,
+      "mean_ms": 0.5465,
+      "median_ms": 0.5025,
+      "p95_ms": 1.04079,
+      "min_ms": 0.2923,
+      "max_ms": 1.6182
+    },
+    "evaluation_total_ms": 18.672
+  },
+  "memory": {
+    "available": true,
+    "working_set_bytes": 61849600,
+    "peak_working_set_bytes": 61849600
+  },
+  "protocol": {
+    "policies": [
+      "always",
+      "fixed",
+      "multi_indicator"
+    ],
+    "warmup_steps": 300,
+    "scheduled_steps": 1200,
+    "weights": "known .60 / slight .12 / noise .08 / novel_combo .06 / novel_color .07 / novel_shape .07",
+    "gpu_used": false
+  }
+}

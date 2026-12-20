@@ -1,0 +1,6 @@
+[continual:local] seed=601 protos=(4, 4) comp=16 acc C/S/B=1.0/1.0/1.0
+[continual:full_refit] seed=601 protos=(4, 4) comp=16 acc C/S/B=1.0/1.0/1.0
+[continual:local] seed=602 protos=(4, 5) comp=20 acc C/S/B=1.0/0.9625/0.9625
+[continual:full_refit] seed=602 protos=(4, 4) comp=16 acc C/S/B=1.0/1.0/1.0
+[continual:local] seed=603 protos=(4, 4) comp=16 acc C/S/B=1.0/1.0/1.0
+[continual:full_refit] seed=603 protos=(4, 4) comp=16 acc C/S/B=1.0/1.0/1.0

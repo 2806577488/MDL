@@ -1,0 +1,9 @@
+[sched:always] seed=401 triggered=1200 protos=31/3 acc C/S/B=0.9944/1.0/0.9944 update_ms=75.177
+[sched:fixed] seed=401 triggered=56 protos=30/3 acc C/S/B=1.0/1.0/1.0 update_ms=24.977
+[sched:multi_indicator] seed=401 triggered=17 protos=3/3 acc C/S/B=1.0/1.0/1.0 update_ms=24.307
+[sched:always] seed=402 triggered=1200 protos=32/3 acc C/S/B=1.0/1.0/1.0 update_ms=70.35
+[sched:fixed] seed=402 triggered=70 protos=32/3 acc C/S/B=1.0/1.0/1.0 update_ms=23.652
+[sched:multi_indicator] seed=402 triggered=16 protos=3/3 acc C/S/B=1.0/1.0/1.0 update_ms=24.085
+[sched:always] seed=403 triggered=1200 protos=32/3 acc C/S/B=1.0/1.0/1.0 update_ms=75.029
+[sched:fixed] seed=403 triggered=81 protos=32/3 acc C/S/B=1.0/1.0/1.0 update_ms=26.172
+[sched:multi_indicator] seed=403 triggered=17 protos=3/3 acc C/S/B=1.0/1.0/1.0 update_ms=28.116

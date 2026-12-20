@@ -1,0 +1,1732 @@
+{
+  "format": "mdl-phase0d-v0.1",
+  "seed": 101,
+  "config": {
+    "color_tol": 25.0,
+    "shape_tol": 2.7,
+    "color_lr": 0.05,
+    "shape_lr": 0.05,
+    "replay_capacity": 256,
+    "max_color_protos": 32,
+    "max_shape_protos": 32
+  },
+  "protocol": {
+    "check_steps": [
+      30,
+      60,
+      120,
+      240,
+      450,
+      600,
+      750,
+      900,
+      1050,
+      1200
+    ],
+    "stage_check_steps": [
+      600,
+      750,
+      1050,
+      1200
+    ],
+    "resume_split": 600,
+    "stream": "staged single-object stream: stage1 600 / novel_combo 150 / new_values 300 / slight_variation 150",
+    "eval_probe_seeds": "mdl.phase0d.eval.POOL_SEEDS",
+    "gpu_used": false
+  },
+  "incremental": {
+    "seed": 101,
+    "learner": "OPAL_local",
+    "config": {
+      "color_tol": 25.0,
+      "shape_tol": 2.7,
+      "color_lr": 0.05,
+      "shape_lr": 0.05,
+      "replay_capacity": 256,
+      "max_color_protos": 32,
+      "max_shape_protos": 32
+    },
+    "stream_length": 1200,
+    "segment_ends": {
+      "stage1": 600,
+      "novel_combo": 750,
+      "new_values": 1050,
+      "slight_variation": 1200
+    },
+    "missing_features": 0,
+    "checkpoints": [
+      {
+        "step": 30,
+        "segment": "stage1",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 3,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "stats": {
+          "experiences": 30,
+          "updates": 30,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 28,
+          "shape_updated": 28,
+          "new_combinations": 3,
+          "scalar_writes": 761,
+          "structure_writes": 63,
+          "state_bytes": 576592,
+          "replay_entries": 30
+        }
+      },
+      {
+        "step": 60,
+        "segment": "stage1",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 3,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "stats": {
+          "experiences": 60,
+          "updates": 60,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 58,
+          "shape_updated": 58,
+          "new_combinations": 3,
+          "scalar_writes": 1411,
+          "structure_writes": 123,
+          "state_bytes": 1152592,
+          "replay_entries": 60
+        }
+      },
+      {
+        "step": 120,
+        "segment": "stage1",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 3,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "stats": {
+          "experiences": 120,
+          "updates": 120,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 118,
+          "shape_updated": 118,
+          "new_combinations": 3,
+          "scalar_writes": 2655,
+          "structure_writes": 243,
+          "state_bytes": 2304592,
+          "replay_entries": 120
+        }
+      },
+      {
+        "step": 240,
+        "segment": "stage1",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 3,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "stats": {
+          "experiences": 240,
+          "updates": 240,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 238,
+          "shape_updated": 238,
+          "new_combinations": 3,
+          "scalar_writes": 5227,
+          "structure_writes": 483,
+          "state_bytes": 4608592,
+          "replay_entries": 240
+        }
+      },
+      {
+        "step": 450,
+        "segment": "stage1",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 3,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "stats": {
+          "experiences": 450,
+          "updates": 450,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 448,
+          "shape_updated": 448,
+          "new_combinations": 3,
+          "scalar_writes": 10001,
+          "structure_writes": 903,
+          "state_bytes": 4915792,
+          "replay_entries": 256
+        }
+      },
+      {
+        "step": 600,
+        "segment": "stage1",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 3,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 3,
+        "stats": {
+          "experiences": 600,
+          "updates": 600,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 598,
+          "shape_updated": 598,
+          "new_combinations": 3,
+          "scalar_writes": 13111,
+          "structure_writes": 1203,
+          "state_bytes": 4915792,
+          "replay_entries": 256
+        }
+      },
+      {
+        "step": 750,
+        "segment": "novel_combo",
+        "evals": {
+          "stage1": {
+            "n_test": 120,
+            "n_calibration": 32,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 2,
+            "n_shape_prototypes": 2,
+            "n_composition_cells": 4,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage1_seen": {
+                "n": 90,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          2,
+          2
+        ],
+        "composition_cells": 4,
+        "stats": {
+          "experiences": 750,
+          "updates": 750,
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 4,
+          "color_created": 2,
+          "shape_created": 2,
+          "color_updated": 748,
+          "shape_updated": 748,
+          "new_combinations": 4,
+          "scalar_writes": 13562,
+          "structure_writes": 1504,
+          "state_bytes": 4915800,
+          "replay_entries": 256
+        }
+      },
+      {
+        "step": 900,
+        "segment": "new_values",
+        "evals": {
+          "stage2": {
+            "n_test": 180,
+            "n_calibration": 72,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 9,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "2": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 180,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage2_old_seen": {
+                "n": 60,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 20,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "new_values": {
+                "n": 100,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          3,
+          3
+        ],
+        "composition_cells": 9,
+        "stats": {
+          "experiences": 900,
+          "updates": 900,
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 9,
+          "color_created": 3,
+          "shape_created": 3,
+          "color_updated": 897,
+          "shape_updated": 897,
+          "new_combinations": 9,
+          "scalar_writes": 17112,
+          "structure_writes": 1809,
+          "state_bytes": 4916124,
+          "replay_entries": 256
+        }
+      },
+      {
+        "step": 1050,
+        "segment": "new_values",
+        "evals": {
+          "stage2": {
+            "n_test": 180,
+            "n_calibration": 72,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 9,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "2": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 180,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage2_old_seen": {
+                "n": 60,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 20,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "new_values": {
+                "n": 100,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          3,
+          3
+        ],
+        "composition_cells": 9,
+        "stats": {
+          "experiences": 1050,
+          "updates": 1050,
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 9,
+          "color_created": 3,
+          "shape_created": 3,
+          "color_updated": 1047,
+          "shape_updated": 1047,
+          "new_combinations": 9,
+          "scalar_writes": 20564,
+          "structure_writes": 2109,
+          "state_bytes": 4916124,
+          "replay_entries": 256
+        }
+      },
+      {
+        "step": 1200,
+        "segment": "slight_variation",
+        "evals": {
+          "stage2": {
+            "n_test": 180,
+            "n_calibration": 72,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 9,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "2": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 180,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "stage2_old_seen": {
+                "n": 60,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 20,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "new_values": {
+                "n": 100,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          },
+          "variation": {
+            "n_test": 120,
+            "n_calibration": 72,
+            "n_missing_features": 0,
+            "color_acc": 1.0,
+            "shape_acc": 1.0,
+            "both_acc": 1.0,
+            "ari_color": 1.0,
+            "ari_shape": 1.0,
+            "nmi_color": 1.0,
+            "nmi_shape": 1.0,
+            "n_color_prototypes": 3,
+            "n_shape_prototypes": 3,
+            "n_composition_cells": 9,
+            "label_mapping": {
+              "color": {
+                "0": "red",
+                "1": "blue",
+                "2": "green"
+              },
+              "shape": {
+                "0": "circle",
+                "1": "square",
+                "2": "triangle"
+              }
+            },
+            "subsets": {
+              "all": {
+                "n": 120,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              },
+              "unseen_combo": {
+                "n": 30,
+                "color_acc": 1.0,
+                "shape_acc": 1.0,
+                "both_acc": 1.0
+              }
+            }
+          }
+        },
+        "prototype_counts": [
+          3,
+          3
+        ],
+        "composition_cells": 9,
+        "stats": {
+          "experiences": 1200,
+          "updates": 1200,
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 9,
+          "color_created": 3,
+          "shape_created": 3,
+          "color_updated": 1197,
+          "shape_updated": 1197,
+          "new_combinations": 9,
+          "scalar_writes": 23197,
+          "structure_writes": 2409,
+          "state_bytes": 4916124,
+          "replay_entries": 256
+        }
+      }
+    ],
+    "timings": {
+      "generation": {
+        "n": 1200,
+        "total_ms": 118.8068,
+        "mean_ms": 0.09901,
+        "median_ms": 0.0843,
+        "p95_ms": 0.1549,
+        "min_ms": 0.07,
+        "max_ms": 0.3229
+      },
+      "data_loading": {
+        "n": 1200,
+        "total_ms": 0.3615,
+        "mean_ms": 0.0003,
+        "median_ms": 0.0002,
+        "p95_ms": 0.0006,
+        "min_ms": 0.0001,
+        "max_ms": 0.0025
+      },
+      "inference_perception_assignment": {
+        "n": 1200,
+        "total_ms": 705.2858,
+        "mean_ms": 0.58774,
+        "median_ms": 0.54455,
+        "p95_ms": 1.11814,
+        "min_ms": 0.2689,
+        "max_ms": 1.9256
+      },
+      "learning_update": {
+        "n": 1200,
+        "total_ms": 55.8625,
+        "mean_ms": 0.04655,
+        "median_ms": 0.0346,
+        "p95_ms": 0.08641,
+        "min_ms": 0.0265,
+        "max_ms": 0.2732
+      },
+      "evaluation": {
+        "n": 10,
+        "total_ms": 32.5531,
+        "mean_ms": 3.25531,
+        "median_ms": 2.8437,
+        "p95_ms": 5.39384,
+        "min_ms": 1.9092,
+        "max_ms": 5.4919
+      },
+      "loop_wall_ms": 913.938
+    },
+    "stats": {
+      "experiences": 1200,
+      "updates": 1200,
+      "color_prototypes": 3,
+      "shape_prototypes": 3,
+      "composition_cells": 9,
+      "color_created": 3,
+      "shape_created": 3,
+      "color_updated": 1197,
+      "shape_updated": 1197,
+      "new_combinations": 9,
+      "scalar_writes": 23197,
+      "structure_writes": 2409,
+      "state_bytes": 4916124,
+      "replay_entries": 256
+    },
+    "state_hash": "a47e4bc7791de0fc5144144da02b0470024b8c9473bc4eeede0644ff13d9f919",
+    "memory": {
+      "before": {
+        "available": true,
+        "working_set_bytes": 37031936,
+        "peak_working_set_bytes": 39940096
+      },
+      "after": {
+        "available": true,
+        "working_set_bytes": 42831872,
+        "peak_working_set_bytes": 42831872
+      }
+    }
+  },
+  "local_vs_full": {
+    "seed": 101,
+    "stream_length": 1200,
+    "missing_features": 0,
+    "config": {
+      "color_tol": 25.0,
+      "shape_tol": 2.7,
+      "color_lr": 0.05,
+      "shape_lr": 0.05,
+      "replay_capacity": 256,
+      "max_color_protos": 32,
+      "max_shape_protos": 32
+    },
+    "checkpoints": [
+      {
+        "step": 600,
+        "segment": "stage1",
+        "local": {
+          "stats": {
+            "experiences": 600,
+            "updates": 600,
+            "color_prototypes": 2,
+            "shape_prototypes": 2,
+            "composition_cells": 3,
+            "color_created": 2,
+            "shape_created": 2,
+            "color_updated": 598,
+            "shape_updated": 598,
+            "new_combinations": 3,
+            "scalar_writes": 13111,
+            "structure_writes": 1203,
+            "state_bytes": 4915792,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            2,
+            2
+          ],
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "evals": {
+            "stage1": {
+              "n_test": 120,
+              "n_calibration": 32,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 2,
+              "n_shape_prototypes": 2,
+              "n_composition_cells": 3,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "blue"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 120,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage1_seen": {
+                  "n": 90,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 30,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        },
+        "full_refit": {
+          "stats": {
+            "experiences": 600,
+            "updates": 600,
+            "color_prototypes": 2,
+            "shape_prototypes": 2,
+            "composition_cells": 3,
+            "scalar_writes": 81939,
+            "structure_writes": 4193,
+            "state_bytes": 4984376,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            2,
+            2
+          ],
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 3,
+          "evals": {
+            "stage1": {
+              "n_test": 120,
+              "n_calibration": 32,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 2,
+              "n_shape_prototypes": 2,
+              "n_composition_cells": 3,
+              "label_mapping": {
+                "color": {
+                  "0": "blue",
+                  "1": "red"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 120,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage1_seen": {
+                  "n": 90,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 30,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "step": 750,
+        "segment": "novel_combo",
+        "local": {
+          "stats": {
+            "experiences": 750,
+            "updates": 750,
+            "color_prototypes": 2,
+            "shape_prototypes": 2,
+            "composition_cells": 4,
+            "color_created": 2,
+            "shape_created": 2,
+            "color_updated": 748,
+            "shape_updated": 748,
+            "new_combinations": 4,
+            "scalar_writes": 13562,
+            "structure_writes": 1504,
+            "state_bytes": 4915800,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            2,
+            2
+          ],
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 4,
+          "evals": {
+            "stage1": {
+              "n_test": 120,
+              "n_calibration": 32,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 2,
+              "n_shape_prototypes": 2,
+              "n_composition_cells": 4,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "blue"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 120,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage1_seen": {
+                  "n": 90,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 30,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        },
+        "full_refit": {
+          "stats": {
+            "experiences": 750,
+            "updates": 750,
+            "color_prototypes": 2,
+            "shape_prototypes": 2,
+            "composition_cells": 4,
+            "scalar_writes": 102639,
+            "structure_writes": 5393,
+            "state_bytes": 4984376,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            2,
+            2
+          ],
+          "color_prototypes": 2,
+          "shape_prototypes": 2,
+          "composition_cells": 4,
+          "evals": {
+            "stage1": {
+              "n_test": 120,
+              "n_calibration": 32,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 2,
+              "n_shape_prototypes": 2,
+              "n_composition_cells": 4,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "blue"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 120,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage1_seen": {
+                  "n": 90,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 30,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "step": 1050,
+        "segment": "new_values",
+        "local": {
+          "stats": {
+            "experiences": 1050,
+            "updates": 1050,
+            "color_prototypes": 3,
+            "shape_prototypes": 3,
+            "composition_cells": 9,
+            "color_created": 3,
+            "shape_created": 3,
+            "color_updated": 1047,
+            "shape_updated": 1047,
+            "new_combinations": 9,
+            "scalar_writes": 20564,
+            "structure_writes": 2109,
+            "state_bytes": 4916124,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            3,
+            3
+          ],
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 9,
+          "evals": {
+            "stage2": {
+              "n_test": 180,
+              "n_calibration": 72,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 3,
+              "n_shape_prototypes": 3,
+              "n_composition_cells": 9,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "blue",
+                  "2": "green"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square",
+                  "2": "triangle"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 180,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage2_old_seen": {
+                  "n": 60,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 20,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "new_values": {
+                  "n": 100,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        },
+        "full_refit": {
+          "stats": {
+            "experiences": 1050,
+            "updates": 1050,
+            "color_prototypes": 3,
+            "shape_prototypes": 3,
+            "composition_cells": 5,
+            "scalar_writes": 165315,
+            "structure_writes": 9254,
+            "state_bytes": 4984660,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            3,
+            3
+          ],
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 5,
+          "evals": {
+            "stage2": {
+              "n_test": 180,
+              "n_calibration": 72,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 3,
+              "n_shape_prototypes": 3,
+              "n_composition_cells": 5,
+              "label_mapping": {
+                "color": {
+                  "0": "green",
+                  "1": "red",
+                  "2": "blue"
+                },
+                "shape": {
+                  "0": "triangle",
+                  "1": "circle",
+                  "2": "square"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 180,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage2_old_seen": {
+                  "n": 60,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 20,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "new_values": {
+                  "n": 100,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "step": 1200,
+        "segment": "slight_variation",
+        "local": {
+          "stats": {
+            "experiences": 1200,
+            "updates": 1200,
+            "color_prototypes": 3,
+            "shape_prototypes": 3,
+            "composition_cells": 9,
+            "color_created": 3,
+            "shape_created": 3,
+            "color_updated": 1197,
+            "shape_updated": 1197,
+            "new_combinations": 9,
+            "scalar_writes": 23197,
+            "structure_writes": 2409,
+            "state_bytes": 4916124,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            3,
+            3
+          ],
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 9,
+          "evals": {
+            "stage2": {
+              "n_test": 180,
+              "n_calibration": 72,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 3,
+              "n_shape_prototypes": 3,
+              "n_composition_cells": 9,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "blue",
+                  "2": "green"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square",
+                  "2": "triangle"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 180,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage2_old_seen": {
+                  "n": 60,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 20,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "new_values": {
+                  "n": 100,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            },
+            "variation": {
+              "n_test": 120,
+              "n_calibration": 72,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 3,
+              "n_shape_prototypes": 3,
+              "n_composition_cells": 9,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "blue",
+                  "2": "green"
+                },
+                "shape": {
+                  "0": "circle",
+                  "1": "square",
+                  "2": "triangle"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 120,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 30,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        },
+        "full_refit": {
+          "stats": {
+            "experiences": 1200,
+            "updates": 1200,
+            "color_prototypes": 3,
+            "shape_prototypes": 3,
+            "composition_cells": 9,
+            "scalar_writes": 198012,
+            "structure_writes": 11567,
+            "state_bytes": 4984660,
+            "replay_entries": 256
+          },
+          "prototype_counts": [
+            3,
+            3
+          ],
+          "color_prototypes": 3,
+          "shape_prototypes": 3,
+          "composition_cells": 9,
+          "evals": {
+            "stage2": {
+              "n_test": 180,
+              "n_calibration": 72,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 3,
+              "n_shape_prototypes": 3,
+              "n_composition_cells": 9,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "green",
+                  "2": "blue"
+                },
+                "shape": {
+                  "0": "triangle",
+                  "1": "square",
+                  "2": "circle"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 180,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "stage2_old_seen": {
+                  "n": 60,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 20,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "new_values": {
+                  "n": 100,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            },
+            "variation": {
+              "n_test": 120,
+              "n_calibration": 72,
+              "n_missing_features": 0,
+              "color_acc": 1.0,
+              "shape_acc": 1.0,
+              "both_acc": 1.0,
+              "ari_color": 1.0,
+              "ari_shape": 1.0,
+              "nmi_color": 1.0,
+              "nmi_shape": 1.0,
+              "n_color_prototypes": 3,
+              "n_shape_prototypes": 3,
+              "n_composition_cells": 9,
+              "label_mapping": {
+                "color": {
+                  "0": "red",
+                  "1": "green",
+                  "2": "blue"
+                },
+                "shape": {
+                  "0": "triangle",
+                  "1": "square",
+                  "2": "circle"
+                }
+              },
+              "subsets": {
+                "all": {
+                  "n": 120,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                },
+                "unseen_combo": {
+                  "n": 30,
+                  "color_acc": 1.0,
+                  "shape_acc": 1.0,
+                  "both_acc": 1.0
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "timings": {
+      "generation": {
+        "n": 1200,
+        "total_ms": 157.3612,
+        "mean_ms": 0.13113,
+        "median_ms": 0.12335,
+        "p95_ms": 0.2037,
+        "min_ms": 0.0773,
+        "max_ms": 0.3576
+      },
+      "inference_perception": {
+        "n": 1200,
+        "total_ms": 781.8585,
+        "mean_ms": 0.65155,
+        "median_ms": 0.60605,
+        "p95_ms": 1.16734,
+        "min_ms": 0.3062,
+        "max_ms": 2.7594
+      },
+      "local_learning_update": {
+        "n": 1200,
+        "total_ms": 63.2342,
+        "mean_ms": 0.0527,
+        "median_ms": 0.04475,
+        "p95_ms": 0.09362,
+        "min_ms": 0.028,
+        "max_ms": 0.3832
+      },
+      "full_refit_update": {
+        "n": 1200,
+        "total_ms": 9252.4652,
+        "mean_ms": 7.71039,
+        "median_ms": 6.73845,
+        "p95_ms": 16.90178,
+        "min_ms": 0.0608,
+        "max_ms": 19.7374
+      },
+      "evaluation": {
+        "n": 4,
+        "total_ms": 35.3642,
+        "mean_ms": 8.84105,
+        "median_ms": 8.68565,
+        "p95_ms": 13.23552,
+        "min_ms": 4.3603,
+        "max_ms": 13.6326
+      },
+      "loop_wall_ms": 10293.863
+    },
+    "stats": {
+      "local": {
+        "experiences": 1200,
+        "updates": 1200,
+        "color_prototypes": 3,
+        "shape_prototypes": 3,
+        "composition_cells": 9,
+        "color_created": 3,
+        "shape_created": 3,
+        "color_updated": 1197,
+        "shape_updated": 1197,
+        "new_combinations": 9,
+        "scalar_writes": 23197,
+        "structure_writes": 2409,
+        "state_bytes": 4916124,
+        "replay_entries": 256
+      },
+      "full_refit": {
+        "experiences": 1200,
+        "updates": 1200,
+        "color_prototypes": 3,
+        "shape_prototypes": 3,
+        "composition_cells": 9,
+        "scalar_writes": 198012,
+        "structure_writes": 11567,
+        "state_bytes": 4984660,
+        "replay_entries": 256
+      }
+    },
+    "state_hashes": {
+      "local": "a47e4bc7791de0fc5144144da02b0470024b8c9473bc4eeede0644ff13d9f919",
+      "full_refit": null
+    },
+    "memory": {
+      "before": {
+        "available": true,
+        "working_set_bytes": 37945344,
+        "peak_working_set_bytes": 42893312
+      },
+      "after": {
+        "available": true,
+        "working_set_bytes": 48689152,
+        "peak_working_set_bytes": 48689152
+      }
+    }
+  },
+  "resume": {
+    "seed": 101,
+    "split_at": 600,
+    "uninterrupted_state_hash": "a47e4bc7791de0fc5144144da02b0470024b8c9473bc4eeede0644ff13d9f919",
+    "resumed_state_hash": "a47e4bc7791de0fc5144144da02b0470024b8c9473bc4eeede0644ff13d9f919",
+    "hashes_equal": true,
+    "state_file_bytes": 4930237,
+    "replay_entries_after_resume": 256
+  },
+  "replay": {
+    "index": 120,
+    "frames_byte_identical": true,
+    "frame_sha256": "18551eadbc4e33046e2b9533d0152e96e74d49012a9ee81a7210c860ab0168f3",
+    "truth_equal": true
+  }
+}

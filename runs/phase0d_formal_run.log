@@ -1,0 +1,39 @@
+[phase0d] launch: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-next-primary-runtime\dependencies\python\python.exe -m mdl.phase0d run --seed 101 --out runs\phase0d\seed-101
+[phase0d] running seed 101 -> runs\phase0d\seed-101
+[phase0d] step   30 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step   60 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  120 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  240 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  450 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  600 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  750 (novel_combo     ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  900 (new_values      ) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step 1050 (new_values      ) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step 1200 (slight_variation) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] resume hash equal: True; replay identical: True
+[phase0d] launch: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-next-primary-runtime\dependencies\python\python.exe -m mdl.phase0d run --seed 202 --out runs\phase0d\seed-202
+[phase0d] running seed 202 -> runs\phase0d\seed-202
+[phase0d] step   30 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step   60 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  120 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  240 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  450 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  600 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  750 (novel_combo     ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  900 (new_values      ) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step 1050 (new_values      ) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step 1200 (slight_variation) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] resume hash equal: True; replay identical: True
+[phase0d] launch: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-next-primary-runtime\dependencies\python\python.exe -m mdl.phase0d run --seed 303 --out runs\phase0d\seed-303
+[phase0d] running seed 303 -> runs\phase0d\seed-303
+[phase0d] step   30 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step   60 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  120 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  240 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  450 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  600 (stage1          ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  750 (novel_combo     ) protos=(2, 2) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step  900 (new_values      ) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step 1050 (new_values      ) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] step 1200 (slight_variation) protos=(3, 3) all colour/shape/both=1.0/1.0/1.0
+[phase0d] resume hash equal: True; replay identical: True

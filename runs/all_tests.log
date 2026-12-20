@@ -1,0 +1,123 @@
+python.exe : test_collectors_still_work_like_documented (test_generate.GenerationTests.test_collectors_still_work_like_
+documented) ... ok
+所在位置 行:1 字符: 108
++ ... ding]::UTF8;& 'C:\Users\Administrator\.dsh\dsh-runtimes\dsh-next-prim ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_collectors...umented) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_same_seed_reproduces_identical_bytes (test_generate.GenerationTests.test_same_seed_reproduces_identical_bytes) ...
+ ok
+test_episode_and_scene_disjoint_across_splits (test_generate.SplitAndLeakageTests.test_episode_and_scene_disjoint_acros
+s_splits) ... ok
+test_no_textual_label_leak_in_visible_tree (test_generate.SplitAndLeakageTests.test_no_textual_label_leak_in_visible_tr
+ee) ... ok
+test_replay_does_not_need_oracle (test_generate.SplitAndLeakageTests.test_replay_does_not_need_oracle) ... ok
+test_unseen_combinations_only_in_test (test_generate.SplitAndLeakageTests.test_unseen_combinations_only_in_test) ... ok
+test_visible_and_oracle_actions_are_consistent (test_generate.SplitAndLeakageTests.test_visible_and_oracle_actions_are_
+consistent) ... ok
+test_visible_tree_does_not_contain_truth_filenames (test_generate.SplitAndLeakageTests.test_visible_tree_does_not_conta
+in_truth_filenames) ... ok
+test_evaluator_is_only_place_that_reads_oracle (test_isolation.IsolationTests.test_evaluator_is_only_place_that_reads_o
+racle) ... ok
+test_fit_concepts_signature_has_no_truth_argument (test_isolation.IsolationTests.test_fit_concepts_signature_has_no_tru
+th_argument) ... ok
+test_learner_never_imports_oracle_or_environment_side_modules (test_isolation.IsolationTests.test_learner_never_imports
+_oracle_or_environment_side_modules) ... ok
+test_learner_sources_do_not_mention_oracle (test_isolation.IsolationTests.test_learner_sources_do_not_mention_oracle) .
+.. ok
+test_attribute_clusters_recover_hidden_truth_on_test (test_learner_eval.LearnerEvaluationTests.test_attribute_clusters_
+recover_hidden_truth_on_test) ... ok
+test_compositional_generalisation_on_held_out_combinations (test_learner_eval.LearnerEvaluationTests.test_compositional
+_generalisation_on_held_out_combinations) ... ok
+test_detection_near_perfect_on_simple_world (test_learner_eval.LearnerEvaluationTests.test_detection_near_perfect_on_si
+mple_world) ... ok
+test_fit_and_eval_do_not_mutate_visible_tree (test_learner_eval.LearnerEvaluationTests.test_fit_and_eval_do_not_mutate_
+visible_tree) ... ok
+test_object_continuity_holds_even_for_moving_objects (test_learner_eval.LearnerEvaluationTests.test_object_continuity_h
+olds_even_for_moving_objects) ... ok
+test_prototypes_found_without_names (test_learner_eval.LearnerEvaluationTests.test_prototypes_found_without_names) ... 
+ok
+test_reload_roundtrip_is_numerically_identical (test_learner_eval.LearnerEvaluationTests.test_reload_roundtrip_is_numer
+ically_identical) ... ok
+test_report_caveats_present (test_learner_eval.LearnerEvaluationTests.test_report_caveats_present) ... ok
+test_split_integrity_and_report_schema (test_learner_eval.LearnerEvaluationTests.test_split_integrity_and_report_schema
+) ... ok
+test_ari_nmi_identical_and_permuted (test_metrics.ClusterMetricTests.test_ari_nmi_identical_and_permuted) ... ok
+test_ari_nmi_low_for_mixed_labels (test_metrics.ClusterMetricTests.test_ari_nmi_low_for_mixed_labels) ... ok
+test_best_label_mapping_extra_clusters (test_metrics.ClusterMetricTests.test_best_label_mapping_extra_clusters) ... ok
+test_best_label_mapping_recovers_permutation (test_metrics.ClusterMetricTests.test_best_label_mapping_recovers_permutat
+ion) ... ok
+test_rectangular_and_identity (test_metrics.HungarianTests.test_rectangular_and_identity) ... ok
+test_small_known_case (test_metrics.HungarianTests.test_small_known_case) ... ok
+test_centroid_matching_respects_gate (test_metrics.MatchingTests.test_centroid_matching_respects_gate) ... ok
+test_tracker_keeps_identity_for_smooth_motion (test_metrics.MatchingTests.test_tracker_keeps_identity_for_smooth_motion
+) ... ok
+test_all_suites_have_only_test_split_and_valid_files (test_phase0c_data.G2SuiteTests.test_all_suites_have_only_test_spl
+it_and_valid_files) ... ok
+test_specific_factor_holds (test_phase0c_data.G2SuiteTests.test_specific_factor_holds) ... ok
+test_groups_have_two_branches_identical_start_shared_continuation (test_phase0c_data.InterventionTests.test_groups_have
+_two_branches_identical_start_shared_continuation) ... ok
+test_intervention_data_improves_action_coverage (test_phase0c_data.InterventionTests.test_intervention_data_improves_ac
+tion_coverage) ... ok
+test_visible_groups_match_oracle_and_actions_visible (test_phase0c_data.InterventionTests.test_visible_groups_match_ora
+cle_and_actions_visible) ... ok
+test_v2_same_scenes_as_v1_with_holding_sensor (test_phase0c_data.Phase0CBaseTests.test_v2_same_scenes_as_v1_with_holdin
+g_sensor) ... ok
+test_world_rotation_occluder_new_shapes_backward_compatible (test_phase0c_data.Phase0CBaseTests.test_world_rotation_occ
+luder_new_shapes_backward_compatible) ... ok
+test_forward_shapes_and_loss (test_phase0c_model.Phase0CModelTests.test_forward_shapes_and_loss) ... skipped 'torch is 
+required for Phase 0C model tests'
+test_no_action_model_ignores_action_vector (test_phase0c_model.Phase0CModelTests.test_no_action_model_ignores_action_ve
+ctor) ... skipped 'torch is required for Phase 0C model tests'
+test_tiny_train_save_load (test_phase0c_model.Phase0CModelTests.test_tiny_train_save_load) ... skipped 'torch is requir
+ed for Phase 0C model tests'
+test_bilinear_sampling_corners_and_centre (test_phase0c_probes.ProbeTests.test_bilinear_sampling_corners_and_centre) ..
+. ok
+test_identity_probe (test_phase0c_probes.ProbeTests.test_identity_probe) ... ok
+test_ridge_classifier_ignores_unknown_validation_labels (test_phase0c_probes.ProbeTests.test_ridge_classifier_ignores_u
+nknown_validation_labels) ... ok
+test_ridge_classifier_separable (test_phase0c_probes.ProbeTests.test_ridge_classifier_separable) ... ok
+test_ridge_regressor_linear_r2 (test_phase0c_probes.ProbeTests.test_ridge_regressor_linear_r2) ... ok
+test_active_exploration_prototype (test_phase0d.ContinualAndActiveTests.test_active_exploration_prototype) ... ok
+test_continual_segments_and_pools (test_phase0d.ContinualAndActiveTests.test_continual_segments_and_pools) ... ok
+test_bench_helpers (test_phase0d.FeatureAndEvalTests.test_bench_helpers) ... ok
+test_clone_snapshot_independent (test_phase0d.FeatureAndEvalTests.test_clone_snapshot_independent) ... ok
+test_full_refit_writes_more_structures_than_local (test_phase0d.FeatureAndEvalTests.test_full_refit_writes_more_structu
+res_than_local) ... ok
+test_local_update_touches_only_the_relevant_rows (test_phase0d.FeatureAndEvalTests.test_local_update_touches_only_the_r
+elevant_rows) ... ok
+test_opal_learns_stage_stream_and_generalises_to_heldout_combo (test_phase0d.FeatureAndEvalTests.test_opal_learns_stage
+_stream_and_generalises_to_heldout_combo) ... ok
+test_single_object_feature_extraction_and_pools (test_phase0d.FeatureAndEvalTests.test_single_object_feature_extraction
+_and_pools) ... ok
+test_state_save_load_resume_exact (test_phase0d.FeatureAndEvalTests.test_state_save_load_resume_exact) ... ok
+test_incremental_runner_returns_expected_schema (test_phase0d.FormalRunnerSmokeTests.test_incremental_runner_returns_ex
+pected_schema) ... ok
+test_local_vs_full_runner_same_stage_ends (test_phase0d.FormalRunnerSmokeTests.test_local_vs_full_runner_same_stage_end
+s) ... ok
+test_fixed_threshold_creates_on_first_novel_outlier (test_phase0d.SchedulerTests.test_fixed_threshold_creates_on_first_
+novel_outlier) ... ok
+test_multi_indicator_requires_repeated_confirmation (test_phase0d.SchedulerTests.test_multi_indicator_requires_repeated
+_confirmation) ... ok
+test_scheduler_seed_protocol_and_noise_rejection (test_phase0d.SchedulerTests.test_scheduler_seed_protocol_and_noise_re
+jection) ... ok
+test_replay_check_helper (test_phase0d.StreamTests.test_replay_check_helper) ... ok
+test_stage_boundaries_use_expected_combinations_and_nuisance (test_phase0d.StreamTests.test_stage_boundaries_use_expect
+ed_combinations_and_nuisance) ... ok
+test_stream_is_index_addressable_and_replayable (test_phase0d.StreamTests.test_stream_is_index_addressable_and_replayab
+le) ... ok
+test_grasp_carry_release (test_physics.PhysicsTests.test_grasp_carry_release) ... ok
+test_grow_shrink_only_when_attached_and_bounded (test_physics.PhysicsTests.test_grow_shrink_only_when_attached_and_boun
+ded) ... ok
+test_invalid_action_rejected (test_physics.PhysicsTests.test_invalid_action_rejected) ... ok
+test_move_without_grasp_only_moves_effector (test_physics.PhysicsTests.test_move_without_grasp_only_moves_effector) ...
+ ok
+test_noop_changes_nothing (test_physics.PhysicsTests.test_noop_changes_nothing) ... ok
+test_render_is_deterministic_and_effector_not_drawn (test_physics.PhysicsTests.test_render_is_deterministic_and_effecto
+r_not_drawn) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 37.093s
+
+OK (skipped=3)
