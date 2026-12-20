@@ -226,6 +226,7 @@ class ExperienceSchemaTests(unittest.TestCase):
         with self.assertRaises(reg.ExperienceValidationError):
             reg.UnifiedExperience.from_visible_transition(_visible_row(next_observation=""))
 
+    @unittest.skipUnless(REAL_TEST_TRANSITIONS.is_file(), "generated Phase 0C visible data not included in the slim GitHub snapshot")
     def test_real_phase0c_visible_row_roundtrips(self):
         with REAL_TEST_TRANSITIONS.open("r", encoding="utf-8") as f:
             row = json.loads(f.readline())
@@ -738,12 +739,20 @@ class BenchmarkToolHelperTests(unittest.TestCase):
         self.assertEqual(hist["action"]["params"], 906790)
         self.assertEqual(hist["action"]["batch_size"], 64)
         self.assertEqual(hist["action"]["seed"], 0)
-        self.assertEqual(hist["dataset"]["base_train"], 7473)
-        self.assertEqual(hist["dataset"]["interventions_train"], 3000)
-        self.assertEqual(hist["derived"]["train_transitions"], 10473)
-        self.assertEqual(hist["derived"]["val_transitions"], 2118)
-        self.assertEqual(hist["derived"]["examples_presented"], 167568)
-        self.assertEqual(hist["derived"]["optimizer_steps"], 2624)
+        # Dataset counts require the generated Phase 0C visible transitions, which are
+        # intentionally not committed to the slim GitHub snapshot.  Assert them only
+        # when the local/generated data exists; the historical train summary checks
+        # above still run everywhere.
+        dataset_present = (
+            ROOT / "runs/phase0c/seed-20261220/data/base/visible/train/transitions.jsonl"
+        ).is_file()
+        if dataset_present:
+            self.assertEqual(hist["dataset"]["base_train"], 7473)
+            self.assertEqual(hist["dataset"]["interventions_train"], 3000)
+            self.assertEqual(hist["derived"]["train_transitions"], 10473)
+            self.assertEqual(hist["derived"]["val_transitions"], 2118)
+            self.assertEqual(hist["derived"]["examples_presented"], 167568)
+            self.assertEqual(hist["derived"]["optimizer_steps"], 2624)
         self.assertEqual(hist["no_action"]["elapsed_sec"], 160.39)
         self.assertEqual(hist["gpu_name_from_train_log"], "NVIDIA GeForce RTX 5060")
         prev = rb.collect_previous_cpu_reference(ROOT)
