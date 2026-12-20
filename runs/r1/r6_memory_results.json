@@ -1,0 +1,87 @@
+{
+  "format": "mdl-phase0d-r1-r6-v0.1",
+  "case": "OPAL continual seed602 shape over-segmentation",
+  "stream_length": 1700,
+  "learner": "mdl.phase0d.opal.OnlinePrototypeLearner(OpalConfig())",
+  "memory": {
+    "records": 1700,
+    "anchor_frames": 48,
+    "anchor_bytes": 921600,
+    "max_anchor_frames": 48,
+    "concepts_indexed": 9,
+    "tags": {
+      "merge_evidence": 70
+    },
+    "records_jsonl_bytes": 727042,
+    "anchors_npz_bytes": 3254,
+    "raw_recovery_ok": 1700,
+    "raw_recovery_fail": 0,
+    "loaded_records": 1700,
+    "loaded_anchor_frames": 48,
+    "reload_ok": true,
+    "reload_raw_sample_ok": true,
+    "tags_after": {
+      "merge_evidence": 70
+    }
+  },
+  "before": {
+    "shape_prototypes": 5,
+    "colour_prototypes": 4,
+    "composition_cells": 20,
+    "color_acc": 1.0,
+    "shape_acc": 0.9625,
+    "both_acc": 0.9625
+  },
+  "evidence": {
+    "pairs": [
+      0,
+      2
+    ],
+    "centroid_distance": 1.4318,
+    "counts": [
+      406,
+      437,
+      36,
+      444,
+      377
+    ],
+    "per_prototype_recall": {
+      "0": {
+        "recalled": 24,
+        "centroid_norm": 6.818,
+        "member_count": 406
+      },
+      "2": {
+        "recalled": 24,
+        "centroid_norm": 6.8195,
+        "member_count": 36
+      }
+    },
+    "evidence_centroid_distance": 1.1531
+  },
+  "merge": {
+    "kept": 0,
+    "merged": 2,
+    "distance": 1.4318,
+    "shape_tol": 2.7,
+    "counts": [
+      406,
+      36
+    ],
+    "thresholds": {
+      "distance_lt": 2.025,
+      "minority_lt_fraction": 0.25
+    },
+    "evidence_centroid_distance": 1.1531,
+    "after_counts": 442
+  },
+  "after": {
+    "shape_prototypes": 4,
+    "composition_cells": 16,
+    "color_acc": 1.0,
+    "shape_acc": 1.0,
+    "both_acc": 1.0
+  },
+  "elapsed_sec": 1.8,
+  "note": "Mechanism validation on OPAL hand-crafted features; the R2 learned representation still fails shape concept formation (see CONCEPT-LEARNING.md)."
+}

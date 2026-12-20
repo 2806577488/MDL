@@ -1,0 +1,3 @@
+gray_rec0 time 18.6 loss 0.91 base C/S/B 0.2604 0.3021 0.0833 pos S 0.2917 size S 0.2083 rot S 0.2292 bg S 0.3333 rank 4.54
+gray_rec0.5_cov0.05 time 18.4 loss 0.675 base C/S/B 0.3021 0.2604 0.0729 pos S 0.3438 size S 0.2812 rot S 0.1979 bg S 0.2604 rank 12.247
+gray_action0.5 time 26.8 loss 1.465 base C/S/B 0.2708 0.2396 0.0833 pos S 0.2917 size S 0.2396 rot S 0.2396 bg S 0.2604 rank 11.538

@@ -1,6 +1,6 @@
-# MDL：从可判分的经验环境到低资源持续学习（Phase 0A / 0B / 0C / 0D）
+# MDL：从可判分的经验环境到经验驱动的认知学习（Phase 0A / 0B / 0C / 0D / 0D-R1）
 
-> **GitHub 精简仓库说明（2026-12-20 更新，含 Phase 0D 第一轮快照）**：本仓库提交代码、文档、六份 Phase 0D 报告、测试、结果 JSON、日志以及 Phase 0C 精简快照（两个模型 checkpoint 与 0A/0B 评估报告）；当前共 126 个文件、约 8.3 MB。**不提交生成的图像/帧数据集、状态 pickle（如 `runs/phase0d/seed-*/state_at_600.pkl`）、`.venv/` 或完整本地 release/zip**。Phase 0D 的每条经验由固定种子在内存中按需生成，不落盘图像；状态 pickle 可由 README 的命令重建。详见 `runs/phase0d/DATA-NOT-INCLUDED.md`、`runs/phase0c/seed-20261220/DATA-NOT-INCLUDED.md` 与 `runs/phase0/README.md`。
+> **GitHub 精简仓库说明（2026-12-20 更新，含 Phase 0D-R1 V2.0 第一轮快照）**：本仓库提交代码、文档、Phase 0D/0D-R1 报告、测试、结果 JSON、日志、4 个 R1 感知 checkpoint（约 8.8 MB）与 R6 记忆记录（约 0.73 MB）；当前共 190 个文件、约 18.5 MB。**不提交生成的图像/帧数据集、`.venv/`、探针嵌入缓存 `runs/r1/r2_probe_embeddings*.npz`、状态 pickle 或完整本地 release/zip**。Phase 0D/0D-R1 的证据由固定种子按需在内存中生成，不落盘图像；模型/结果可由 README 命令重建。详见 `runs/r1/DATA-NOT-INCLUDED.md`、`runs/phase0d/DATA-NOT-INCLUDED.md`、`runs/phase0c/seed-20261220/DATA-NOT-INCLUDED.md` 与 `runs/phase0/README.md`。
 
 这是一个**全新项目**，与工作区里原有项目无关。它把两份 V0.1 文档落成可以实际运行、可复现、可被隐藏真值判分的实验系统，并按评审批准进入 Phase 0C 自主表征学习。
 
@@ -23,6 +23,19 @@
 - **0D 共享 Phase 0B 手工无标签对象感知前端**（不是原始像素端到端学习，Phase 0C 才是原始像素基线）；**尚未完成**：Phase 0C CNN 在 0D 同流/同输入的重训三方对照、小型在线梯度神经网络候选、感知可靠性检测、置信度驱动的原型拆分/合并、按需回放纠错、世界动作空间中的主动探索。阈值仍手调（`shape_tol=2.7` 在 4 形状下不稳）。
 - 完整文档：[Phase 0D 总索引](docs/phase0d/README.md) · [协议与冻结配置](docs/phase0d/EXPERIMENT-PROTOCOL.md)。结果 JSON 在 `runs/phase0d/`；已推送 GitHub 公开仓库：https://github.com/2806577488/MDL （精简快照：不提交状态 pickle、生成帧/数据与本地环境）。
 
+### Phase 0D-R1（V2.0）第一轮（2026-12-20；原始像素可学习感知/交互环境/概念/惊奇/记忆）
+
+- **保留全部 0A/0B/0C/0D 代码、结果、报告与失败案例**；新增 `mdl/r1/` 与 `docs/phase0d_r1/`。**本轮不是全部成功，核心目标 R2/R4 有明确失败：**
+  - **R2 可学习感知（部分成功/核心失败）**：自监督原始像素编码器（686,557 参数；时间一致性 + 动作结果预测 + 空间重构辅助；RTX 5060 GPU 800 步/30 s）学到了可线性读出的**颜色**（base 93.75%，raw 16×16 为 73.75%；Phase 0C 全局特征同探针 100%），但**形状只有 18.12%（≈随机；Phase 0C 40.62%）**，OOD AUROC 0.477（失败）。用新背景经验继续自监督更新 160 步后新背景颜色 53.75→93.13%，旧 base 93.75→91.25%——经验适应部分有效、形状仍失败。**不自称已形成可复用形状概念。**
+  - **R4 概念形成（在 R2 表示上失败）**：`ConceptLearner`（pending 确认/EMA/边界 shadow split/merge/provenance）3 正式 seeds 均触到 48/48 原型上限，只发生 create，base both 7.5/8.13/3.75%；调参最好 13.13%。诊断：颜色虽线性可读，但嵌入余弦几何被 nuisance 主导（同色/异色距离中位数 0.83/0.87），形状信息基本缺失——“线性探针可读 ≠ 可无监督形成概念”。
+  - **R3 交互环境（已实现/测试）**：在现有 2D 世界上新增 push/rotate/背景/遮挡/出现消失/成对干预；100 集×8 步中 666 成功 / 134 真实失败（16.75%），16/16 组合覆盖，50 项测试通过，固定种子逐字节复现；当前经验生成/验证仅单对象，主动策略未在学习中实现。
+  - **R5 惊奇-主动（机制级，未与 R2/R4 闭环）**：OPAL 流上分离记录 novelty/uncertainty/margin/composition/pending-history 与 A–E 决策：noise novelty≈1.7 vs known≈0.4，noise 进 D pending、0 个噪声伪原型，3 seeds 保持 3/3 原型；预测误差/信息价值未融合；主动探测沿用前轮 0D-5 证据（1.83 vs 固定 2.69 vs 随机 3.12 动作、成功率 100/100/91%，抽象属性探测）。
+  - **R6 经验记忆（已实现/测试；单案例机制验证有效）**：1700 条经验 provenance + 48 anchor 原帧；**1700/1700** 原始帧经 anchor 或确定性再生成校验恢复；在旧 OPAL seed602 真实过分割上，召回 24+24 条经验证据，合并距离 1.43 的重复形状原型，vocab4 both **96.25%→100%**（形状 5→4、组合 20→16）。**未接入 R2/R4 概念链，阈值看过该案例。**
+  - **R1 基线/资源（已实现/实测）**：统一经验接口、baseline registry A/B/C、配置哈希/实验记录、CPU+GPU 资源基准。RTX 5060：Phase 0C CNN 906,790 参数，CPU 单条 22.53 ms vs CUDA 单条 2.03 ms、CUDA batch16 每例 0.258 ms；峰值 VRAM allocated 154.4 MiB / reserved 274.0 MiB；OPAL CPU 更新 0.0371 ms/条、感知 0.576 ms/条；历史 0C 训练 GPU 156.44 s。统一评估入口目前只是计划解析器（未自动跨基线重跑）。
+- **核心未完成**：形状/未知表示；属性因子化与组合概念；在可学习表示上的概念形成与记忆纠错闭环；预测误差/预期信息价值/真实世界动作主动探索；多训练种子与置信区间；多对象接触/遮挡经验学习。**不要把颜色成功、背景适应或旧 OPAL 记忆纠错当作 R2/R4 整体成功。**
+- **测试**：新增 R1 单测 84 项（R3 环境 50、R1 核心 12、registry/资源 22）；全量 **151 项**在 bundled Python 下 OK（skipped=5，为旧 torch 测试），在 `.venv` 下 151 项全部 OK。R2 GPU 训练/R4 实验为实际运行，但不是单测。
+- 完整文档：[Phase 0D-R1 总索引](docs/phase0d_r1/README.md)（六份任务报告链接、状态与失败分析）。结果在 `runs/r1/`；**本轮 R1 未修改旧 0A/0B/0C/0D 报告/结果**。
+
 完整细节见 [Phase 0C 任务书](docs/PHASE0C-TASKBOOK.md)（判据在正式训练前冻结）与 [Phase 0C 第一轮实验报告](docs/PHASE0C-REPORT.md)（含逐项通过/失败与失败分析）。
 
 ## 文档地图
@@ -31,6 +44,7 @@
 - [Phase 0C 第一轮实验报告](docs/PHASE0C-REPORT.md)：实测数字、预注册判据核算、失败分析、状态分级。
 - [Phase 0C 自动逐项报告](runs/phase0c/seed-20261220/reports/phase0c_report.md) · [JSON](runs/phase0c/seed-20261220/reports/phase0c_report.json) · [判据核算 JSON](runs/phase0c/seed-20261220/reports/phase0c_analysis.json)。
 - **Phase 0D**：[总索引](docs/phase0d/README.md) · [实验协议与实际冻结配置](docs/phase0d/EXPERIMENT-PROTOCOL.md) · [资源基准 RESOURCE-BENCHMARK](docs/phase0d/RESOURCE-BENCHMARK.md) · [在线增量基线 INCREMENTAL-BASELINE](docs/phase0d/INCREMENTAL-BASELINE.md) · [局部更新 LOCAL-UPDATE-REPORT](docs/phase0d/LOCAL-UPDATE-REPORT.md) · [惊奇度调度 SURPRISE-SCHEDULER](docs/phase0d/SURPRISE-SCHEDULER.md) · [主动探索 ACTIVE-LEARNING-REPORT](docs/phase0d/ACTIVE-LEARNING-REPORT.md) · [持续学习 CONTINUAL-LEARNING-REPORT](docs/phase0d/CONTINUAL-LEARNING-REPORT.md)。
+- **Phase 0D-R1（V2.0）**：[总索引与状态](docs/phase0d_r1/README.md) · [R1 基线/资源 BASELINE-REGISTRY](docs/phase0d_r1/BASELINE-REGISTRY.md) · [R2 可学习感知 LEARNABLE-PERCEPTION](docs/phase0d_r1/LEARNABLE-PERCEPTION.md) · [R3 交互环境 INTERACTIVE-ENVIRONMENT](docs/phase0d_r1/INTERACTIVE-ENVIRONMENT.md) · [R4 概念学习 CONCEPT-LEARNING](docs/phase0d_r1/CONCEPT-LEARNING.md) · [R5 惊奇/主动 SURPRISE-ACTIVE-LEARNING](docs/phase0d_r1/SURPRISE-ACTIVE-LEARNING.md) · [R6 经验记忆 EXPERIENCE-MEMORY](docs/phase0d_r1/EXPERIENCE-MEMORY.md)。
 - [独立工程评审](docs/REVIEW-spec-v0.1.md)：两份初始文档的 P0/P1 缺口、可执行建议、需项目方拍板清单（Phase 0A/0B 阶段）。
 - [工程契约与架构（v0.1）](docs/ARCHITECTURE.md)：Phase 0A/0B 的世界规则、动作语义、数据格式、切分、指标口径与隔离边界。
 - [Phase 0A/0B 实验报告](docs/PHASE0-REPORT.md)：手工特征基线的两个种子结果与敏感性观察。

@@ -1,0 +1,449 @@
+{
+  "format": "mdl-phase0d-r1-r5-v0.1",
+  "kind": "separated_surprise_signals_on_OPAL",
+  "seeds": [
+    401,
+    402,
+    403
+  ],
+  "runs": {
+    "401": {
+      "seed": 401,
+      "warmup_prototype_counts": [
+        3,
+        3
+      ],
+      "final_prototype_counts": [
+        3,
+        3
+      ],
+      "final_stats": {
+        "experiences": 317,
+        "updates": 317,
+        "color_prototypes": 3,
+        "shape_prototypes": 3,
+        "composition_cells": 8,
+        "color_created": 3,
+        "shape_created": 3,
+        "color_updated": 314,
+        "shape_updated": 314,
+        "new_combinations": 8,
+        "scalar_writes": 6922,
+        "structure_writes": 642,
+        "state_bytes": 4916116,
+        "replay_entries": 256,
+        "policy": "multi_indicator",
+        "observations": 1200,
+        "triggered": 17,
+        "trigger_counts": {
+          "composition": 3,
+          "variation": 12,
+          "confirmed_anomaly": 2
+        },
+        "kind_counts": {
+          "multi_composition": 3,
+          "skipped_familiar": 1115,
+          "multi_pending_new": 66,
+          "multi_local_variation": 12,
+          "multi_pending_repeat": 2,
+          "multi_new_concept": 2
+        },
+        "pending_remaining": 6
+      },
+      "monitor": {
+        "n_observations": 1200,
+        "seeds": [
+          401
+        ],
+        "by_event": {
+          "known": {
+            "n": 768,
+            "decisions": {
+              "A_known": 768
+            },
+            "triggered": 0,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.4052,
+            "novelty_median": 0.409,
+            "uncertainty_mean": 0.1002,
+            "history_pending_mean": 1.6094,
+            "history_high_novelty_mean": 0.0595
+          },
+          "noise": {
+            "n": 68,
+            "decisions": {
+              "D_unknown_pending": 58,
+              "B_normal_variation": 6,
+              "A_known": 4
+            },
+            "triggered": 6,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 1.7049,
+            "novelty_median": 1.8092,
+            "uncertainty_mean": 0.0923,
+            "history_pending_mean": 1.8382,
+            "history_high_novelty_mean": 0.0696
+          },
+          "novel_color": {
+            "n": 82,
+            "decisions": {
+              "D_unknown_pending": 6,
+              "E_persistent_anomaly_confirmed": 1,
+              "A_known": 74,
+              "C_new_combination": 1
+            },
+            "triggered": 2,
+            "new_color_protos": 1,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.8773,
+            "novelty_median": 0.4332,
+            "uncertainty_mean": 0.0595,
+            "history_pending_mean": 1.378,
+            "history_high_novelty_mean": 0.0503
+          },
+          "novel_combo": {
+            "n": 74,
+            "decisions": {
+              "C_new_combination": 1,
+              "A_known": 73
+            },
+            "triggered": 1,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.3242,
+            "novelty_median": 0.3333,
+            "uncertainty_mean": 0.0,
+            "history_pending_mean": 1.6486,
+            "history_high_novelty_mean": 0.0568
+          },
+          "novel_shape": {
+            "n": 72,
+            "decisions": {
+              "D_unknown_pending": 4,
+              "E_persistent_anomaly_confirmed": 1,
+              "A_known": 66,
+              "C_new_combination": 1
+            },
+            "triggered": 2,
+            "new_color_protos": 0,
+            "new_shape_protos": 1,
+            "novelty_mean": 0.5274,
+            "novelty_median": 0.4452,
+            "uncertainty_mean": 0.0555,
+            "history_pending_mean": 1.6806,
+            "history_high_novelty_mean": 0.0579
+          },
+          "slight": {
+            "n": 136,
+            "decisions": {
+              "A_known": 130,
+              "B_normal_variation": 6
+            },
+            "triggered": 6,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.5048,
+            "novelty_median": 0.4953,
+            "uncertainty_mean": 0.0908,
+            "history_pending_mean": 1.6691,
+            "history_high_novelty_mean": 0.056
+          }
+        }
+      }
+    },
+    "402": {
+      "seed": 402,
+      "warmup_prototype_counts": [
+        3,
+        3
+      ],
+      "final_prototype_counts": [
+        3,
+        3
+      ],
+      "final_stats": {
+        "experiences": 316,
+        "updates": 316,
+        "color_prototypes": 3,
+        "shape_prototypes": 3,
+        "composition_cells": 8,
+        "color_created": 3,
+        "shape_created": 3,
+        "color_updated": 313,
+        "shape_updated": 313,
+        "new_combinations": 8,
+        "scalar_writes": 7124,
+        "structure_writes": 640,
+        "state_bytes": 4916116,
+        "replay_entries": 256,
+        "policy": "multi_indicator",
+        "observations": 1200,
+        "triggered": 16,
+        "trigger_counts": {
+          "composition": 3,
+          "variation": 11,
+          "confirmed_anomaly": 2
+        },
+        "kind_counts": {
+          "skipped_familiar": 1089,
+          "multi_pending_new": 90,
+          "multi_composition": 3,
+          "multi_pending_repeat": 5,
+          "multi_local_variation": 11,
+          "multi_new_concept": 2
+        },
+        "pending_remaining": 3
+      },
+      "monitor": {
+        "n_observations": 1200,
+        "seeds": [
+          402
+        ],
+        "by_event": {
+          "known": {
+            "n": 747,
+            "decisions": {
+              "A_known": 747
+            },
+            "triggered": 0,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.3948,
+            "novelty_median": 0.3894,
+            "uncertainty_mean": 0.1092,
+            "history_pending_mean": 2.332,
+            "history_high_novelty_mean": 0.083
+          },
+          "noise": {
+            "n": 87,
+            "decisions": {
+              "D_unknown_pending": 82,
+              "B_normal_variation": 4,
+              "A_known": 1
+            },
+            "triggered": 4,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 1.7545,
+            "novelty_median": 1.7748,
+            "uncertainty_mean": 0.1152,
+            "history_pending_mean": 2.046,
+            "history_high_novelty_mean": 0.0709
+          },
+          "novel_color": {
+            "n": 81,
+            "decisions": {
+              "D_unknown_pending": 9,
+              "E_persistent_anomaly_confirmed": 1,
+              "A_known": 70,
+              "C_new_combination": 1
+            },
+            "triggered": 2,
+            "new_color_protos": 1,
+            "new_shape_protos": 0,
+            "novelty_mean": 1.0797,
+            "novelty_median": 0.427,
+            "uncertainty_mean": 0.1022,
+            "history_pending_mean": 2.3457,
+            "history_high_novelty_mean": 0.0858
+          },
+          "novel_combo": {
+            "n": 56,
+            "decisions": {
+              "C_new_combination": 1,
+              "A_known": 55
+            },
+            "triggered": 1,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.3327,
+            "novelty_median": 0.3268,
+            "uncertainty_mean": 0.0,
+            "history_pending_mean": 2.2857,
+            "history_high_novelty_mean": 0.089
+          },
+          "novel_shape": {
+            "n": 86,
+            "decisions": {
+              "D_unknown_pending": 4,
+              "E_persistent_anomaly_confirmed": 1,
+              "A_known": 80,
+              "C_new_combination": 1
+            },
+            "triggered": 2,
+            "new_color_protos": 0,
+            "new_shape_protos": 1,
+            "novelty_mean": 0.4388,
+            "novelty_median": 0.3858,
+            "uncertainty_mean": 0.0395,
+            "history_pending_mean": 2.314,
+            "history_high_novelty_mean": 0.0826
+          },
+          "slight": {
+            "n": 143,
+            "decisions": {
+              "A_known": 136,
+              "B_normal_variation": 7
+            },
+            "triggered": 7,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.5312,
+            "novelty_median": 0.531,
+            "uncertainty_mean": 0.094,
+            "history_pending_mean": 2.2657,
+            "history_high_novelty_mean": 0.0784
+          }
+        }
+      }
+    },
+    "403": {
+      "seed": 403,
+      "warmup_prototype_counts": [
+        3,
+        3
+      ],
+      "final_prototype_counts": [
+        3,
+        3
+      ],
+      "final_stats": {
+        "experiences": 317,
+        "updates": 317,
+        "color_prototypes": 3,
+        "shape_prototypes": 3,
+        "composition_cells": 8,
+        "color_created": 3,
+        "shape_created": 3,
+        "color_updated": 314,
+        "shape_updated": 314,
+        "new_combinations": 8,
+        "scalar_writes": 6938,
+        "structure_writes": 642,
+        "state_bytes": 4916116,
+        "replay_entries": 256,
+        "policy": "multi_indicator",
+        "observations": 1200,
+        "triggered": 17,
+        "trigger_counts": {
+          "composition": 3,
+          "confirmed_anomaly": 2,
+          "variation": 12
+        },
+        "kind_counts": {
+          "skipped_familiar": 1063,
+          "multi_pending_new": 115,
+          "multi_composition": 3,
+          "multi_pending_repeat": 5,
+          "multi_new_concept": 2,
+          "multi_local_variation": 12
+        },
+        "pending_remaining": 2
+      },
+      "monitor": {
+        "n_observations": 1200,
+        "seeds": [
+          403
+        ],
+        "by_event": {
+          "known": {
+            "n": 700,
+            "decisions": {
+              "A_known": 700
+            },
+            "triggered": 0,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.3946,
+            "novelty_median": 0.3897,
+            "uncertainty_mean": 0.0905,
+            "history_pending_mean": 2.9143,
+            "history_high_novelty_mean": 0.0995
+          },
+          "noise": {
+            "n": 112,
+            "decisions": {
+              "D_unknown_pending": 101,
+              "B_normal_variation": 7,
+              "A_known": 4
+            },
+            "triggered": 7,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 1.6933,
+            "novelty_median": 1.7778,
+            "uncertainty_mean": 0.084,
+            "history_pending_mean": 2.9464,
+            "history_high_novelty_mean": 0.1053
+          },
+          "novel_color": {
+            "n": 93,
+            "decisions": {
+              "D_unknown_pending": 11,
+              "E_persistent_anomaly_confirmed": 1,
+              "A_known": 80,
+              "C_new_combination": 1
+            },
+            "triggered": 2,
+            "new_color_protos": 1,
+            "new_shape_protos": 0,
+            "novelty_mean": 1.0886,
+            "novelty_median": 0.4041,
+            "uncertainty_mean": 0.049,
+            "history_pending_mean": 3.172,
+            "history_high_novelty_mean": 0.1126
+          },
+          "novel_combo": {
+            "n": 65,
+            "decisions": {
+              "C_new_combination": 1,
+              "A_known": 64
+            },
+            "triggered": 1,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.3478,
+            "novelty_median": 0.3482,
+            "uncertainty_mean": 0.0,
+            "history_pending_mean": 2.8,
+            "history_high_novelty_mean": 0.1038
+          },
+          "novel_shape": {
+            "n": 93,
+            "decisions": {
+              "D_unknown_pending": 8,
+              "E_persistent_anomaly_confirmed": 1,
+              "C_new_combination": 1,
+              "A_known": 83
+            },
+            "triggered": 2,
+            "new_color_protos": 0,
+            "new_shape_protos": 1,
+            "novelty_mean": 0.5138,
+            "novelty_median": 0.3994,
+            "uncertainty_mean": 0.07,
+            "history_pending_mean": 2.914,
+            "history_high_novelty_mean": 0.1082
+          },
+          "slight": {
+            "n": 137,
+            "decisions": {
+              "A_known": 132,
+              "B_normal_variation": 5
+            },
+            "triggered": 5,
+            "new_color_protos": 0,
+            "new_shape_protos": 0,
+            "novelty_mean": 0.5176,
+            "novelty_median": 0.5254,
+            "uncertainty_mean": 0.112,
+            "history_pending_mean": 3.1825,
+            "history_high_novelty_mean": 0.1138
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,832 @@
+{
+  "format": "mdl-phase0d-r1-r2-tuning-v0.1",
+  "probe_seed_offset": 50000,
+  "results": {
+    "v2_baseline": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.0,
+        "rec_weight": 0.0,
+        "focal_gamma": 0.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 15.2512,
+        "sec_per_step_mean": 0.01906,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.13821,
+        "loss_last": 0.31297,
+        "loss_mean_last20": 0.31825,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.8879,
+        "embedding_std_last20": 1.0483,
+        "params": 494336,
+        "peak_vram_allocated_bytes": 187441152,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.8438,
+            "both_acc": 0.8438,
+            "combo_centroid_acc": 0.5
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.9688,
+            "shape_acc": 0.2812,
+            "both_acc": 0.2604,
+            "combo_centroid_acc": 0.2604
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.8333,
+            "shape_acc": 0.3229,
+            "both_acc": 0.2292,
+            "combo_centroid_acc": 0.1458
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.9167,
+            "shape_acc": 0.2604,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.2083
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 0.9271,
+            "shape_acc": 0.3021,
+            "both_acc": 0.2917,
+            "combo_centroid_acc": 0.2188
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.4583,
+            "shape_acc": 0.2708,
+            "both_acc": 0.0833,
+            "combo_centroid_acc": 0.0938
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.8854,
+            "shape_acc": 0.2604,
+            "both_acc": 0.2292,
+            "combo_centroid_acc": 0.1771
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.8646,
+            "shape_acc": 0.2708,
+            "both_acc": 0.2292,
+            "combo_centroid_acc": 0.125
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 1.0464,
+          "effective_rank_probe_fit": 15.563
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.5693,
+          "mean_maxcos_novel": 0.578,
+          "auroc_known_vs_novel": 0.4801
+        }
+      },
+      "elapsed_sec": 18.52
+    },
+    "v2_recon_0.5": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.0,
+        "rec_weight": 0.5,
+        "focal_gamma": 0.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 16.8724,
+        "sec_per_step_mean": 0.02109,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.19817,
+        "loss_last": 0.31314,
+        "loss_mean_last20": 0.32024,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.8863,
+        "embedding_std_last20": 1.0502,
+        "params": 668755,
+        "peak_vram_allocated_bytes": 259130880,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.7604,
+            "both_acc": 0.7604,
+            "combo_centroid_acc": 0.5
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.9688,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.2396
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.8438,
+            "shape_acc": 0.3229,
+            "both_acc": 0.2604,
+            "combo_centroid_acc": 0.1042
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.9167,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.2188
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 0.9271,
+            "shape_acc": 0.2917,
+            "both_acc": 0.2708,
+            "combo_centroid_acc": 0.1979
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.5938,
+            "shape_acc": 0.25,
+            "both_acc": 0.1354,
+            "combo_centroid_acc": 0.1042
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.8333,
+            "shape_acc": 0.2396,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.1875
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.8333,
+            "shape_acc": 0.2812,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.0833
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 1.0425,
+          "effective_rank_probe_fit": 15.535
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.575,
+          "mean_maxcos_novel": 0.5817,
+          "auroc_known_vs_novel": 0.4816
+        }
+      },
+      "elapsed_sec": 17.42
+    },
+    "v2_recon_1.0": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.0,
+        "rec_weight": 1.0,
+        "focal_gamma": 0.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 17.6912,
+        "sec_per_step_mean": 0.02211,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.25812,
+        "loss_last": 0.33416,
+        "loss_mean_last20": 0.32261,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.8871,
+        "embedding_std_last20": 1.0512,
+        "params": 668755,
+        "peak_vram_allocated_bytes": 260530688,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.8125,
+            "both_acc": 0.8125,
+            "combo_centroid_acc": 0.4583
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.9271,
+            "shape_acc": 0.2396,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.2396
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.8438,
+            "shape_acc": 0.2708,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.0938
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.8646,
+            "shape_acc": 0.2083,
+            "both_acc": 0.1875,
+            "combo_centroid_acc": 0.1875
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 0.9167,
+            "shape_acc": 0.2812,
+            "both_acc": 0.2812,
+            "combo_centroid_acc": 0.1979
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.5521,
+            "shape_acc": 0.2292,
+            "both_acc": 0.125,
+            "combo_centroid_acc": 0.1042
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.8229,
+            "shape_acc": 0.2604,
+            "both_acc": 0.2396,
+            "combo_centroid_acc": 0.1667
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.7917,
+            "shape_acc": 0.2708,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.1042
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 1.0427,
+          "effective_rank_probe_fit": 15.73
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.5651,
+          "mean_maxcos_novel": 0.5867,
+          "auroc_known_vs_novel": 0.4444
+        }
+      },
+      "elapsed_sec": 18.1
+    },
+    "v2_recon_1.5": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.0,
+        "rec_weight": 1.5,
+        "focal_gamma": 0.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 16.5135,
+        "sec_per_step_mean": 0.02064,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.31807,
+        "loss_last": 0.31983,
+        "loss_mean_last20": 0.32703,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.8859,
+        "embedding_std_last20": 1.0475,
+        "params": 668755,
+        "peak_vram_allocated_bytes": 260530688,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.8125,
+            "both_acc": 0.8125,
+            "combo_centroid_acc": 0.4792
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.9688,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.2396
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.8125,
+            "shape_acc": 0.3646,
+            "both_acc": 0.2708,
+            "combo_centroid_acc": 0.0938
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.9375,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.1979
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 0.9688,
+            "shape_acc": 0.3125,
+            "both_acc": 0.3021,
+            "combo_centroid_acc": 0.1771
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.6042,
+            "shape_acc": 0.2812,
+            "both_acc": 0.1771,
+            "combo_centroid_acc": 0.125
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.9062,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.1562
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.8438,
+            "shape_acc": 0.2292,
+            "both_acc": 0.1667,
+            "combo_centroid_acc": 0.1354
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 1.0442,
+          "effective_rank_probe_fit": 15.645
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.5633,
+          "mean_maxcos_novel": 0.5973,
+          "auroc_known_vs_novel": 0.4362
+        }
+      },
+      "elapsed_sec": 17.02
+    },
+    "v2_recon_1.0_cov_0.05": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.05,
+        "rec_weight": 1.0,
+        "focal_gamma": 0.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 18.0125,
+        "sec_per_step_mean": 0.02251,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.26037,
+        "loss_last": 0.36144,
+        "loss_mean_last20": 0.3716,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.8859,
+        "embedding_std_last20": 0.5803,
+        "params": 668755,
+        "peak_vram_allocated_bytes": 260596736,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.8958,
+            "both_acc": 0.8958,
+            "combo_centroid_acc": 0.6042
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.9792,
+            "shape_acc": 0.2396,
+            "both_acc": 0.2396,
+            "combo_centroid_acc": 0.3125
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.8021,
+            "shape_acc": 0.2812,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.1354
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.9479,
+            "shape_acc": 0.1667,
+            "both_acc": 0.1667,
+            "combo_centroid_acc": 0.2292
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 0.9479,
+            "shape_acc": 0.25,
+            "both_acc": 0.2292,
+            "combo_centroid_acc": 0.1667
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.6771,
+            "shape_acc": 0.1979,
+            "both_acc": 0.1146,
+            "combo_centroid_acc": 0.1979
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.8958,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2083,
+            "combo_centroid_acc": 0.2292
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.8542,
+            "shape_acc": 0.2292,
+            "both_acc": 0.1875,
+            "combo_centroid_acc": 0.1667
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.576,
+          "effective_rank_probe_fit": 21.764
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.8438,
+          "mean_maxcos_novel": 0.8569,
+          "auroc_known_vs_novel": 0.44
+        }
+      },
+      "elapsed_sec": 18.54
+    },
+    "v2_recon_1.0_focal2": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.0,
+        "rec_weight": 1.0,
+        "focal_gamma": 2.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 20.2329,
+        "sec_per_step_mean": 0.02529,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.26296,
+        "loss_last": 0.81146,
+        "loss_mean_last20": 0.80752,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.8691,
+        "embedding_std_last20": 1.0048,
+        "params": 668755,
+        "peak_vram_allocated_bytes": 260537856,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 0.9896,
+            "shape_acc": 0.6771,
+            "both_acc": 0.6667,
+            "combo_centroid_acc": 0.4062
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.8854,
+            "shape_acc": 0.3229,
+            "both_acc": 0.2917,
+            "combo_centroid_acc": 0.2188
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.6458,
+            "shape_acc": 0.25,
+            "both_acc": 0.1562,
+            "combo_centroid_acc": 0.0938
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.7604,
+            "shape_acc": 0.1771,
+            "both_acc": 0.1667,
+            "combo_centroid_acc": 0.1354
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 0.8646,
+            "shape_acc": 0.2708,
+            "both_acc": 0.2396,
+            "combo_centroid_acc": 0.1562
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.5833,
+            "shape_acc": 0.2083,
+            "both_acc": 0.1042,
+            "combo_centroid_acc": 0.1458
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.7812,
+            "shape_acc": 0.2604,
+            "both_acc": 0.1979,
+            "combo_centroid_acc": 0.1458
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.6875,
+            "shape_acc": 0.2188,
+            "both_acc": 0.1667,
+            "combo_centroid_acc": 0.125
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 1.028,
+          "effective_rank_probe_fit": 9.14
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.6445,
+          "mean_maxcos_novel": 0.629,
+          "auroc_known_vs_novel": 0.5241
+        }
+      },
+      "elapsed_sec": 20.81
+    },
+    "v2_recon_1.0_cov_0.02_focal2": {
+      "config": {
+        "channels": [
+          32,
+          64,
+          96,
+          128
+        ],
+        "embed_dim": 64,
+        "proj_dim": 64,
+        "hidden_dim": 256,
+        "temperature": 0.15,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "steps": 800,
+        "max_gap": 3,
+        "var_weight": 0.05,
+        "cov_weight": 0.02,
+        "rec_weight": 1.0,
+        "focal_gamma": 2.0,
+        "seed": 1000
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 800,
+        "elapsed_sec": 18.9215,
+        "sec_per_step_mean": 0.02365,
+        "pairs_available": 5393,
+        "episodes": 300,
+        "frames_seen_bank": 2700,
+        "batch_size": 64,
+        "lr": 0.001,
+        "loss_first": 4.26387,
+        "loss_last": 0.84319,
+        "loss_mean_last20": 0.82477,
+        "nce_acc_first": 0.2734,
+        "nce_acc_last20": 0.875,
+        "embedding_std_last20": 0.6244,
+        "params": 668755,
+        "peak_vram_allocated_bytes": 260603904,
+        "torch": "2.9.1+cu130",
+        "seed": 1000
+      },
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.7917,
+            "both_acc": 0.7917,
+            "combo_centroid_acc": 0.5208
+          },
+          "base": {
+            "n": 96,
+            "color_acc": 0.9479,
+            "shape_acc": 0.2708,
+            "both_acc": 0.2604,
+            "combo_centroid_acc": 0.2396
+          },
+          "position": {
+            "n": 96,
+            "color_acc": 0.7604,
+            "shape_acc": 0.3021,
+            "both_acc": 0.25,
+            "combo_centroid_acc": 0.1458
+          },
+          "size": {
+            "n": 96,
+            "color_acc": 0.9479,
+            "shape_acc": 0.25,
+            "both_acc": 0.25,
+            "combo_centroid_acc": 0.2396
+          },
+          "rotation": {
+            "n": 96,
+            "color_acc": 1.0,
+            "shape_acc": 0.2604,
+            "both_acc": 0.2604,
+            "combo_centroid_acc": 0.2292
+          },
+          "background": {
+            "n": 96,
+            "color_acc": 0.7083,
+            "shape_acc": 0.2604,
+            "both_acc": 0.1771,
+            "combo_centroid_acc": 0.125
+          },
+          "noise": {
+            "n": 96,
+            "color_acc": 0.9375,
+            "shape_acc": 0.2292,
+            "both_acc": 0.2188,
+            "combo_centroid_acc": 0.1979
+          },
+          "occlusion": {
+            "n": 96,
+            "color_acc": 0.8958,
+            "shape_acc": 0.2604,
+            "both_acc": 0.2292,
+            "combo_centroid_acc": 0.1354
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.6202,
+          "effective_rank_probe_fit": 14.717
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.8295,
+          "mean_maxcos_novel": 0.8423,
+          "auroc_known_vs_novel": 0.4361
+        }
+      },
+      "elapsed_sec": 19.52
+    }
+  }
+}

@@ -1,0 +1,3 @@
+[r4] seed=9400 adaptive: protos=48 expected16 base=0.0938 background=0.0375 events={'create': 48}
+[r4] seed=9400 immediate_no_merge: protos=48 expected16 base=0.0625 background=0.0187 events={'create': 48}
+[r4] wrote runs\r1\r4_tuning.json

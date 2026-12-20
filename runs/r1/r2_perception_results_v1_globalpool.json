@@ -1,0 +1,915 @@
+{
+  "format": "mdl-phase0d-r1-r2-v0.1",
+  "environment": {
+    "torch": "2.9.1+cu130",
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "gpu_total_memory_mb": 8150.6,
+    "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+    "cpu_count": 16,
+    "python": "3.12.14"
+  },
+  "encoder_config": {
+    "channels": [
+      32,
+      64,
+      96,
+      128
+    ],
+    "embed_dim": 64,
+    "proj_dim": 64,
+    "hidden_dim": 256,
+    "temperature": 0.15,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "steps": 800,
+    "max_gap": 3,
+    "var_weight": 0.05,
+    "seed": 1000
+  },
+  "bank": {
+    "n_episodes": 300,
+    "generation_sec": 0.342,
+    "summary": {
+      "n_episodes": 300,
+      "n_transitions": 2400,
+      "n_frames": 2700,
+      "n_initial_frames": 300,
+      "action_counts": {
+        "noop": 132,
+        "left": 164,
+        "right": 187,
+        "up": 180,
+        "down": 177,
+        "grasp": 485,
+        "grow": 259,
+        "shrink": 246,
+        "push": 289,
+        "rotate": 281
+      },
+      "action_probs": {
+        "noop": 0.055,
+        "left": 0.06833333333333333,
+        "right": 0.07791666666666666,
+        "up": 0.075,
+        "down": 0.07375,
+        "grasp": 0.20208333333333334,
+        "grow": 0.10791666666666666,
+        "shrink": 0.1025,
+        "push": 0.12041666666666667,
+        "rotate": 0.11708333333333333
+      },
+      "n_success": 1992,
+      "n_failure": 408,
+      "success_rate": 0.83,
+      "failure_rate": 0.17,
+      "outcome_counts": {
+        "released": 154,
+        "moved": 813,
+        "attached": 192,
+        "rotated": 238,
+        "grown": 237,
+        "shrunk": 226,
+        "missed": 232,
+        "noop": 132,
+        "no_object_held": 43,
+        "busy_holding": 80,
+        "blocked": 53
+      },
+      "failure_outcome_counts": {
+        "missed": 232,
+        "no_object_held": 43,
+        "busy_holding": 80,
+        "blocked": 53
+      },
+      "outcome_by_action": {
+        "grasp": {
+          "released": 154,
+          "attached": 192,
+          "missed": 139
+        },
+        "up": {
+          "moved": 180
+        },
+        "down": {
+          "moved": 177
+        },
+        "right": {
+          "moved": 187
+        },
+        "rotate": {
+          "rotated": 238,
+          "no_object_held": 43
+        },
+        "grow": {
+          "grown": 237,
+          "blocked": 22
+        },
+        "shrink": {
+          "shrunk": 226,
+          "blocked": 20
+        },
+        "left": {
+          "moved": 164
+        },
+        "push": {
+          "moved": 105,
+          "missed": 93,
+          "busy_holding": 80,
+          "blocked": 11
+        },
+        "noop": {
+          "noop": 132
+        }
+      },
+      "external_background_changes": {
+        "total": 1277,
+        "episodes_with_change": 300,
+        "episode_change_rate": 1.0,
+        "by_before_step": {
+          "1": 191,
+          "2": 197,
+          "3": 176,
+          "5": 183,
+          "4": 180,
+          "6": 167,
+          "7": 183
+        },
+        "transition_counts": {
+          "slate->light": 248,
+          "light->dark": 201,
+          "dark->light": 188,
+          "light->slate": 229,
+          "slate->dark": 199,
+          "dark->slate": 212
+        }
+      },
+      "backgrounds_observed": {
+        "name_counts_over_observations": {
+          "slate": 944,
+          "light": 923,
+          "dark": 833
+        },
+        "rgb_counts_over_observations": {
+          "92,96,110": 944,
+          "236,234,226": 923,
+          "24,26,32": 833
+        },
+        "unique_rgb": [
+          [
+            24,
+            26,
+            32
+          ],
+          [
+            92,
+            96,
+            110
+          ],
+          [
+            236,
+            234,
+            226
+          ]
+        ],
+        "initial_name_counts": {
+          "slate": 108,
+          "light": 99,
+          "dark": 93
+        },
+        "initial_rgb_counts": {
+          "92,96,110": 108,
+          "236,234,226": 99,
+          "24,26,32": 93
+        }
+      },
+      "oracle": {
+        "basis": "initial_truth.objects per episode (oracle-only; never learner input)",
+        "color_counts": {
+          "red": 81,
+          "blue": 65,
+          "green": 67,
+          "yellow": 87
+        },
+        "shape_counts": {
+          "circle": 76,
+          "square": 70,
+          "triangle": 78,
+          "diamond": 76
+        },
+        "radius_counts": {
+          "7.0": 122,
+          "5.0": 91,
+          "9.0": 87
+        },
+        "angle_counts": {
+          "30.0": 154,
+          "0.0": 146
+        },
+        "combo_counts": {
+          "circle|red": 26,
+          "circle|blue": 15,
+          "circle|green": 20,
+          "circle|yellow": 15,
+          "square|red": 20,
+          "square|blue": 16,
+          "square|green": 11,
+          "square|yellow": 23,
+          "triangle|red": 16,
+          "triangle|blue": 20,
+          "triangle|green": 18,
+          "triangle|yellow": 24,
+          "diamond|red": 19,
+          "diamond|blue": 14,
+          "diamond|green": 18,
+          "diamond|yellow": 25
+        },
+        "combos_covered": 16,
+        "n_combos": 16,
+        "combos_missing": [],
+        "initial_attached_count": 154,
+        "initial_attached_rate": 0.5133333333333333,
+        "object_count_by_episode": {
+          "1": 300
+        },
+        "coverage_complete": {
+          "colors": true,
+          "shapes": true,
+          "radii": true,
+          "angles": true,
+          "combos": true,
+          "standard_backgrounds": true
+        }
+      },
+      "checks": {
+        "lengths_ok": true,
+        "holding_sensor_consistent": true,
+        "background_pixels_consistent": true,
+        "all_ok": true
+      }
+    }
+  },
+  "train": {
+    "device": "cuda",
+    "steps": 800,
+    "elapsed_sec": 16.7639,
+    "sec_per_step_mean": 0.02095,
+    "pairs_available": 5393,
+    "episodes": 300,
+    "frames_seen_bank": 2700,
+    "batch_size": 64,
+    "lr": 0.001,
+    "loss_first": 4.21156,
+    "loss_last": 0.81836,
+    "loss_mean_last20": 0.90716,
+    "nce_acc_first": 0.2188,
+    "nce_acc_last20": 0.7855,
+    "embedding_std_last20": 0.9589,
+    "params": 396032,
+    "peak_vram_allocated_bytes": 184131584,
+    "torch": "2.9.1+cu130",
+    "seed": 1000
+  },
+  "representations": {
+    "r1_experience_encoder": {
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.3937,
+            "both_acc": 0.3937,
+            "combo_centroid_acc": 0.375
+          },
+          "base": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.2313,
+            "both_acc": 0.2313,
+            "combo_centroid_acc": 0.25
+          },
+          "position": {
+            "n": 160,
+            "color_acc": 0.8938,
+            "shape_acc": 0.275,
+            "both_acc": 0.2375,
+            "combo_centroid_acc": 0.1437
+          },
+          "size": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.2562,
+            "both_acc": 0.2562,
+            "combo_centroid_acc": 0.2938
+          },
+          "rotation": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.2375,
+            "both_acc": 0.2375,
+            "combo_centroid_acc": 0.2687
+          },
+          "background": {
+            "n": 160,
+            "color_acc": 0.7125,
+            "shape_acc": 0.2437,
+            "both_acc": 0.1625,
+            "combo_centroid_acc": 0.1812
+          },
+          "noise": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.2812,
+            "both_acc": 0.2812,
+            "combo_centroid_acc": 0.225
+          },
+          "occlusion": {
+            "n": 160,
+            "color_acc": 0.9,
+            "shape_acc": 0.2625,
+            "both_acc": 0.2313,
+            "combo_centroid_acc": 0.2125
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.9835,
+          "effective_rank_probe_fit": 4.023
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.8509,
+          "mean_maxcos_novel": 0.8234,
+          "auroc_known_vs_novel": 0.6042
+        }
+      }
+    },
+    "raw_pixel_16x16": {
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.9938,
+            "both_acc": 0.9938,
+            "combo_centroid_acc": 0.5938
+          },
+          "base": {
+            "n": 160,
+            "color_acc": 0.7375,
+            "shape_acc": 0.2375,
+            "both_acc": 0.2062,
+            "combo_centroid_acc": 0.1313
+          },
+          "position": {
+            "n": 160,
+            "color_acc": 0.3563,
+            "shape_acc": 0.2188,
+            "both_acc": 0.0688,
+            "combo_centroid_acc": 0.075
+          },
+          "size": {
+            "n": 160,
+            "color_acc": 0.675,
+            "shape_acc": 0.2625,
+            "both_acc": 0.1562,
+            "combo_centroid_acc": 0.125
+          },
+          "rotation": {
+            "n": 160,
+            "color_acc": 0.65,
+            "shape_acc": 0.2625,
+            "both_acc": 0.1625,
+            "combo_centroid_acc": 0.0938
+          },
+          "background": {
+            "n": 160,
+            "color_acc": 0.3812,
+            "shape_acc": 0.275,
+            "both_acc": 0.0813,
+            "combo_centroid_acc": 0.075
+          },
+          "noise": {
+            "n": 160,
+            "color_acc": 0.6687,
+            "shape_acc": 0.3125,
+            "both_acc": 0.175,
+            "combo_centroid_acc": 0.1187
+          },
+          "occlusion": {
+            "n": 160,
+            "color_acc": 0.5625,
+            "shape_acc": 0.2687,
+            "both_acc": 0.1562,
+            "combo_centroid_acc": 0.0813
+          }
+        },
+        "embedding_stats": {
+          "dim": 768,
+          "mean_dim_std": 0.3212,
+          "effective_rank_probe_fit": 40.187
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.9631,
+          "mean_maxcos_novel": 0.9559,
+          "auroc_known_vs_novel": 0.5325
+        }
+      }
+    },
+    "phase0c_globalpool_hz": {
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.85,
+            "both_acc": 0.85,
+            "combo_centroid_acc": 0.1187
+          },
+          "base": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.4062,
+            "both_acc": 0.4062,
+            "combo_centroid_acc": 0.0813
+          },
+          "position": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.325,
+            "both_acc": 0.3187,
+            "combo_centroid_acc": 0.0563
+          },
+          "size": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.4,
+            "both_acc": 0.4,
+            "combo_centroid_acc": 0.075
+          },
+          "rotation": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.3187,
+            "both_acc": 0.3187,
+            "combo_centroid_acc": 0.0563
+          },
+          "background": {
+            "n": 160,
+            "color_acc": 0.2625,
+            "shape_acc": 0.2687,
+            "both_acc": 0.0563,
+            "combo_centroid_acc": 0.1
+          },
+          "noise": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.3563,
+            "both_acc": 0.3563,
+            "combo_centroid_acc": 0.0563
+          },
+          "occlusion": {
+            "n": 160,
+            "color_acc": 0.9,
+            "shape_acc": 0.2687,
+            "both_acc": 0.2375,
+            "combo_centroid_acc": 0.0688
+          }
+        },
+        "embedding_stats": {
+          "dim": 192,
+          "mean_dim_std": 0.2119,
+          "effective_rank_probe_fit": 2.173
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.9286,
+          "mean_maxcos_novel": 0.9248,
+          "auroc_known_vs_novel": 0.5149
+        }
+      }
+    }
+  },
+  "adaptation": {
+    "shift": {
+      "backgrounds": [
+        [
+          22,
+          86,
+          92
+        ],
+        [
+          196,
+          176,
+          132
+        ],
+        [
+          92,
+          34,
+          82
+        ]
+      ],
+      "n_episodes": 120,
+      "generation_sec": 0.194,
+      "summary": {
+        "n_episodes": 120,
+        "n_transitions": 960,
+        "n_frames": 1080,
+        "n_initial_frames": 120,
+        "action_counts": {
+          "noop": 53,
+          "left": 78,
+          "right": 77,
+          "up": 75,
+          "down": 70,
+          "grasp": 204,
+          "grow": 86,
+          "shrink": 80,
+          "push": 140,
+          "rotate": 97
+        },
+        "action_probs": {
+          "noop": 0.05520833333333333,
+          "left": 0.08125,
+          "right": 0.08020833333333334,
+          "up": 0.078125,
+          "down": 0.07291666666666667,
+          "grasp": 0.2125,
+          "grow": 0.08958333333333333,
+          "shrink": 0.08333333333333333,
+          "push": 0.14583333333333334,
+          "rotate": 0.10104166666666667
+        },
+        "n_success": 761,
+        "n_failure": 199,
+        "success_rate": 0.7927083333333333,
+        "failure_rate": 0.20729166666666668,
+        "outcome_counts": {
+          "attached": 71,
+          "noop": 53,
+          "moved": 345,
+          "grown": 74,
+          "busy_holding": 46,
+          "released": 59,
+          "missed": 115,
+          "rotated": 80,
+          "shrunk": 79,
+          "no_object_held": 17,
+          "blocked": 21
+        },
+        "failure_outcome_counts": {
+          "busy_holding": 46,
+          "missed": 115,
+          "no_object_held": 17,
+          "blocked": 21
+        },
+        "outcome_by_action": {
+          "grasp": {
+            "attached": 71,
+            "released": 59,
+            "missed": 74
+          },
+          "noop": {
+            "noop": 53
+          },
+          "right": {
+            "moved": 77
+          },
+          "up": {
+            "moved": 75
+          },
+          "grow": {
+            "grown": 74,
+            "blocked": 12
+          },
+          "push": {
+            "busy_holding": 46,
+            "moved": 45,
+            "missed": 41,
+            "blocked": 8
+          },
+          "left": {
+            "moved": 78
+          },
+          "rotate": {
+            "rotated": 80,
+            "no_object_held": 17
+          },
+          "down": {
+            "moved": 70
+          },
+          "shrink": {
+            "shrunk": 79,
+            "blocked": 1
+          }
+        },
+        "external_background_changes": {
+          "total": 682,
+          "episodes_with_change": 120,
+          "episode_change_rate": 1.0,
+          "by_before_step": {
+            "1": 101,
+            "2": 98,
+            "3": 98,
+            "4": 99,
+            "5": 101,
+            "6": 90,
+            "7": 95
+          },
+          "transition_counts": {
+            "sand->teal": 126,
+            "teal->plum": 107,
+            "plum->sand": 126,
+            "sand->plum": 112,
+            "plum->teal": 93,
+            "teal->sand": 118
+          }
+        },
+        "backgrounds_observed": {
+          "name_counts_over_observations": {
+            "sand": 378,
+            "teal": 351,
+            "plum": 351
+          },
+          "rgb_counts_over_observations": {
+            "196,176,132": 378,
+            "22,86,92": 351,
+            "92,34,82": 351
+          },
+          "unique_rgb": [
+            [
+              22,
+              86,
+              92
+            ],
+            [
+              92,
+              34,
+              82
+            ],
+            [
+              196,
+              176,
+              132
+            ]
+          ],
+          "initial_name_counts": {
+            "sand": 37,
+            "teal": 44,
+            "plum": 39
+          },
+          "initial_rgb_counts": {
+            "196,176,132": 37,
+            "22,86,92": 44,
+            "92,34,82": 39
+          }
+        },
+        "oracle": {
+          "basis": "initial_truth.objects per episode (oracle-only; never learner input)",
+          "color_counts": {
+            "red": 23,
+            "blue": 40,
+            "green": 31,
+            "yellow": 26
+          },
+          "shape_counts": {
+            "circle": 35,
+            "square": 27,
+            "triangle": 37,
+            "diamond": 21
+          },
+          "radius_counts": {
+            "5.0": 39,
+            "9.0": 45,
+            "7.0": 36
+          },
+          "angle_counts": {
+            "0.0": 59,
+            "30.0": 61
+          },
+          "combo_counts": {
+            "circle|red": 7,
+            "circle|blue": 12,
+            "circle|green": 8,
+            "circle|yellow": 8,
+            "square|red": 4,
+            "square|blue": 10,
+            "square|green": 8,
+            "square|yellow": 5,
+            "triangle|red": 8,
+            "triangle|blue": 12,
+            "triangle|green": 8,
+            "triangle|yellow": 9,
+            "diamond|red": 4,
+            "diamond|blue": 6,
+            "diamond|green": 7,
+            "diamond|yellow": 4
+          },
+          "combos_covered": 16,
+          "n_combos": 16,
+          "combos_missing": [],
+          "initial_attached_count": 58,
+          "initial_attached_rate": 0.48333333333333334,
+          "object_count_by_episode": {
+            "1": 120
+          },
+          "coverage_complete": {
+            "colors": true,
+            "shapes": true,
+            "radii": true,
+            "angles": true,
+            "combos": true,
+            "standard_backgrounds": false
+          }
+        },
+        "checks": {
+          "lengths_ok": true,
+          "holding_sensor_consistent": true,
+          "background_pixels_consistent": true,
+          "all_ok": true
+        }
+      },
+      "train": {
+        "device": "cuda",
+        "steps": 160,
+        "elapsed_sec": 3.2076,
+        "sec_per_step_mean": 0.02004,
+        "pairs_available": 2209,
+        "episodes": 120,
+        "frames_seen_bank": 1080,
+        "batch_size": 64,
+        "lr": 0.0003,
+        "loss_first": 4.65123,
+        "loss_last": 0.89918,
+        "loss_mean_last20": 0.84286,
+        "nce_acc_first": 0.2578,
+        "nce_acc_last20": 0.7199,
+        "embedding_std_last20": 0.9633,
+        "params": 396032,
+        "peak_vram_allocated_bytes": 192674304,
+        "torch": "2.9.1+cu130",
+        "seed": 1777
+      }
+    },
+    "before": {
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.3937,
+            "both_acc": 0.3937,
+            "combo_centroid_acc": 0.375
+          },
+          "base": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.2313,
+            "both_acc": 0.2313,
+            "combo_centroid_acc": 0.25
+          },
+          "position": {
+            "n": 160,
+            "color_acc": 0.8938,
+            "shape_acc": 0.275,
+            "both_acc": 0.2375,
+            "combo_centroid_acc": 0.1437
+          },
+          "size": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.2562,
+            "both_acc": 0.2562,
+            "combo_centroid_acc": 0.2938
+          },
+          "rotation": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.2375,
+            "both_acc": 0.2375,
+            "combo_centroid_acc": 0.2687
+          },
+          "background": {
+            "n": 160,
+            "color_acc": 0.7125,
+            "shape_acc": 0.2437,
+            "both_acc": 0.1625,
+            "combo_centroid_acc": 0.1812
+          },
+          "noise": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.2812,
+            "both_acc": 0.2812,
+            "combo_centroid_acc": 0.225
+          },
+          "occlusion": {
+            "n": 160,
+            "color_acc": 0.9,
+            "shape_acc": 0.2625,
+            "both_acc": 0.2313,
+            "combo_centroid_acc": 0.2125
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.9835,
+          "effective_rank_probe_fit": 4.023
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.8509,
+          "mean_maxcos_novel": 0.8234,
+          "auroc_known_vs_novel": 0.6042
+        }
+      }
+    },
+    "after": {
+      "report": {
+        "fit_pool": "probe_fit",
+        "lam": 1.0,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "color_acc": 0.9875,
+            "shape_acc": 0.3875,
+            "both_acc": 0.375,
+            "combo_centroid_acc": 0.3625
+          },
+          "base": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.3063,
+            "both_acc": 0.3063,
+            "combo_centroid_acc": 0.2625
+          },
+          "position": {
+            "n": 160,
+            "color_acc": 0.9062,
+            "shape_acc": 0.2313,
+            "both_acc": 0.2,
+            "combo_centroid_acc": 0.1
+          },
+          "size": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.2562,
+            "both_acc": 0.2562,
+            "combo_centroid_acc": 0.3312
+          },
+          "rotation": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.3,
+            "both_acc": 0.3,
+            "combo_centroid_acc": 0.275
+          },
+          "background": {
+            "n": 160,
+            "color_acc": 1.0,
+            "shape_acc": 0.2125,
+            "both_acc": 0.2125,
+            "combo_centroid_acc": 0.2313
+          },
+          "noise": {
+            "n": 160,
+            "color_acc": 0.9938,
+            "shape_acc": 0.275,
+            "both_acc": 0.275,
+            "combo_centroid_acc": 0.175
+          },
+          "occlusion": {
+            "n": 160,
+            "color_acc": 0.9,
+            "shape_acc": 0.2938,
+            "both_acc": 0.2625,
+            "combo_centroid_acc": 0.2437
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.9293,
+          "effective_rank_probe_fit": 4.245
+        },
+        "ood_vs_known_base": {
+          "mean_maxcos_known": 0.8586,
+          "mean_maxcos_novel": 0.8403,
+          "auroc_known_vs_novel": 0.5574
+        }
+      }
+    }
+  },
+  "memory": {
+    "available": true,
+    "working_set_bytes": 1978482688,
+    "peak_working_set_bytes": 1990709248
+  },
+  "elapsed_total_sec": 25.29
+}

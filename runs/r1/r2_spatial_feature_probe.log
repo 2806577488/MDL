@@ -1,0 +1,5 @@
+trained 18.3397 loss 0.37429 params 668755
+embed dim 64 base C/S/B 0.9583 0.2917 0.2917 pos S 0.2604 size S 0.1979 rot S 0.2604 rank 22.102
+pool2 dim 512 base C/S/B 0.9688 0.2812 0.2708 pos S 0.3229 size S 0.1667 rot S 0.2917 rank 26.613
+pool4 dim 2048 base C/S/B 0.9583 0.2188 0.2083 pos S 0.2708 size S 0.2812 rot S 0.2083 rank 34.816
+flatten dim 3200 base C/S/B 0.8542 0.25 0.2188 pos S 0.2396 size S 0.2292 rot S 0.2396 rank 51.008

@@ -1,0 +1,913 @@
+{
+  "format": "mdl-r1-r3-env-summary-v1",
+  "generated_by": "tools/r3_env_demo.py",
+  "note": "Oracle-side R3 demo summary for reporting only; never learner input. Frames/sensors/actions are the learner-visible experience; oracle fields (colour/shape/etc.) are isolated in mdl.r1.experience.",
+  "params": {
+    "seed_start": 0,
+    "n_episodes": 100,
+    "seed_first": 0,
+    "seed_last": 99,
+    "n_steps": 8,
+    "backgrounds": [
+      "dark",
+      "slate",
+      "light"
+    ],
+    "bg_change_prob": 0.6,
+    "start_attached_prob": 0.5
+  },
+  "actions": [
+    "noop",
+    "left",
+    "right",
+    "up",
+    "down",
+    "grasp",
+    "grow",
+    "shrink",
+    "push",
+    "rotate"
+  ],
+  "extended_action_ids": {
+    "push": 8,
+    "rotate": 9
+  },
+  "summary": {
+    "n_episodes": 100,
+    "n_transitions": 800,
+    "n_frames": 900,
+    "n_initial_frames": 100,
+    "action_counts": {
+      "noop": 34,
+      "left": 59,
+      "right": 74,
+      "up": 50,
+      "down": 74,
+      "grasp": 176,
+      "grow": 77,
+      "shrink": 65,
+      "push": 95,
+      "rotate": 96
+    },
+    "action_probs": {
+      "noop": 0.0425,
+      "left": 0.07375,
+      "right": 0.0925,
+      "up": 0.0625,
+      "down": 0.0925,
+      "grasp": 0.22,
+      "grow": 0.09625,
+      "shrink": 0.08125,
+      "push": 0.11875,
+      "rotate": 0.12
+    },
+    "n_success": 666,
+    "n_failure": 134,
+    "success_rate": 0.8325,
+    "failure_rate": 0.1675,
+    "outcome_counts": {
+      "blocked": 16,
+      "attached": 69,
+      "moved": 292,
+      "rotated": 83,
+      "shrunk": 62,
+      "grown": 70,
+      "noop": 34,
+      "busy_holding": 27,
+      "released": 56,
+      "missed": 78,
+      "no_object_held": 13
+    },
+    "failure_outcome_counts": {
+      "blocked": 16,
+      "busy_holding": 27,
+      "missed": 78,
+      "no_object_held": 13
+    },
+    "outcome_by_action": {
+      "push": {
+        "blocked": 6,
+        "busy_holding": 27,
+        "moved": 35,
+        "missed": 27
+      },
+      "grasp": {
+        "attached": 69,
+        "released": 56,
+        "missed": 51
+      },
+      "right": {
+        "moved": 74
+      },
+      "left": {
+        "moved": 59
+      },
+      "rotate": {
+        "rotated": 83,
+        "no_object_held": 13
+      },
+      "shrink": {
+        "shrunk": 62,
+        "blocked": 3
+      },
+      "grow": {
+        "grown": 70,
+        "blocked": 7
+      },
+      "noop": {
+        "noop": 34
+      },
+      "down": {
+        "moved": 74
+      },
+      "up": {
+        "moved": 50
+      }
+    },
+    "external_background_changes": {
+      "total": 419,
+      "episodes_with_change": 100,
+      "episode_change_rate": 1.0,
+      "by_before_step": {
+        "1": 57,
+        "2": 63,
+        "3": 56,
+        "7": 58,
+        "4": 59,
+        "6": 69,
+        "5": 57
+      },
+      "transition_counts": {
+        "slate->dark": 72,
+        "dark->light": 72,
+        "light->dark": 63,
+        "dark->slate": 61,
+        "light->slate": 78,
+        "slate->light": 73
+      }
+    },
+    "backgrounds_observed": {
+      "name_counts_over_observations": {
+        "slate": 278,
+        "dark": 292,
+        "light": 330
+      },
+      "rgb_counts_over_observations": {
+        "92,96,110": 278,
+        "24,26,32": 292,
+        "236,234,226": 330
+      },
+      "unique_rgb": [
+        [
+          24,
+          26,
+          32
+        ],
+        [
+          92,
+          96,
+          110
+        ],
+        [
+          236,
+          234,
+          226
+        ]
+      ],
+      "initial_name_counts": {
+        "slate": 37,
+        "light": 32,
+        "dark": 31
+      },
+      "initial_rgb_counts": {
+        "92,96,110": 37,
+        "236,234,226": 32,
+        "24,26,32": 31
+      }
+    },
+    "oracle": {
+      "basis": "initial_truth.objects per episode (oracle-only; never learner input)",
+      "color_counts": {
+        "red": 26,
+        "blue": 27,
+        "green": 22,
+        "yellow": 25
+      },
+      "shape_counts": {
+        "circle": 30,
+        "square": 19,
+        "triangle": 28,
+        "diamond": 23
+      },
+      "radius_counts": {
+        "5.0": 26,
+        "7.0": 36,
+        "9.0": 38
+      },
+      "angle_counts": {
+        "30.0": 49,
+        "0.0": 51
+      },
+      "combo_counts": {
+        "circle|red": 6,
+        "circle|blue": 9,
+        "circle|green": 10,
+        "circle|yellow": 5,
+        "square|red": 6,
+        "square|blue": 7,
+        "square|green": 3,
+        "square|yellow": 3,
+        "triangle|red": 9,
+        "triangle|blue": 4,
+        "triangle|green": 5,
+        "triangle|yellow": 10,
+        "diamond|red": 5,
+        "diamond|blue": 7,
+        "diamond|green": 4,
+        "diamond|yellow": 7
+      },
+      "combos_covered": 16,
+      "n_combos": 16,
+      "combos_missing": [],
+      "initial_attached_count": 53,
+      "initial_attached_rate": 0.53,
+      "object_count_by_episode": {
+        "1": 100
+      },
+      "coverage_complete": {
+        "colors": true,
+        "shapes": true,
+        "radii": true,
+        "angles": true,
+        "combos": true,
+        "standard_backgrounds": true
+      }
+    },
+    "checks": {
+      "lengths_ok": true,
+      "holding_sensor_consistent": true,
+      "background_pixels_consistent": true,
+      "all_ok": true
+    }
+  },
+  "forward_consistency": {
+    "method": "Rebuild env from oracle.initial_state, apply each recorded external background change before its step, then compare every re-rendered frame / sensor vector / oracle truth at each observation index and every replayed step's events with the recorded episode.",
+    "all_ok": true,
+    "episodes_checked": 100,
+    "observations_checked": 900,
+    "transitions_checked": 800,
+    "all_lengths_ok": true,
+    "all_frames_equal": true,
+    "all_sensors_equal": true,
+    "all_events_equal": true,
+    "all_oracle_truth_equal": true,
+    "n_failed_episodes": 0,
+    "failed_episode_ids": []
+  },
+  "reproducibility": {
+    "episodes_compared": 100,
+    "all_initial_frames_byte_identical": true,
+    "all_frames_byte_identical": true,
+    "all_sensors_identical": true,
+    "all_actions_identical": true,
+    "all_events_identical": true,
+    "all_backgrounds_identical": true,
+    "all_external_changes_identical": true,
+    "all_oracle_identical": true,
+    "all_identical": true
+  },
+  "paired_interventions": [
+    {
+      "label": "push_moved_vs_noop",
+      "seed": 2,
+      "make_kwargs": {},
+      "initial_truth": {
+        "episode_id": "episode-2",
+        "step_index": 0,
+        "objects": [
+          {
+            "track_id": 1,
+            "shape": "circle",
+            "color": "red",
+            "radius": 5,
+            "x": 60.30093,
+            "y": 54.130139,
+            "position": [
+              0.763303,
+              0.685192
+            ],
+            "angle": 30.0,
+            "rgb": [
+              214,
+              54,
+              54
+            ]
+          }
+        ],
+        "attached": null,
+        "holding": false,
+        "effector": {
+          "x": 60.262642,
+          "y": 57.978824,
+          "position": [
+            0.762818,
+            0.733909
+          ]
+        },
+        "bg_name": "light",
+        "bg_rgb": [
+          236,
+          234,
+          226
+        ],
+        "occluders": []
+      },
+      "actions_a": [
+        8,
+        0,
+        1,
+        0
+      ],
+      "actions_b": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "followup_actions_identical": true,
+      "initial_frames_byte_identical": true,
+      "initial_frame_sha256": "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269",
+      "first_action_frames_identical": false,
+      "first_action_bytes_differing": 234,
+      "first_action_pixels_differing": 78,
+      "branch_a_outcomes": [
+        "moved",
+        "noop",
+        "moved",
+        "noop"
+      ],
+      "branch_b_outcomes": [
+        "noop",
+        "noop",
+        "moved",
+        "noop"
+      ],
+      "branch_a_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "branch_b_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "branch_a_failures": 0,
+      "branch_b_failures": 0,
+      "branch_a_event_outline": [
+        {
+          "action_id": 8,
+          "action_name": "push",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 1,
+          "action_name": "left",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        }
+      ],
+      "branch_b_event_outline": [
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 1,
+          "action_name": "left",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        }
+      ],
+      "sensors_a": [
+        [
+          0.762818,
+          0.733909,
+          0.0
+        ],
+        [
+          0.762818,
+          0.733909,
+          0.0
+        ],
+        [
+          0.762818,
+          0.733909,
+          0.0
+        ],
+        [
+          0.737502,
+          0.733909,
+          0.0
+        ],
+        [
+          0.737502,
+          0.733909,
+          0.0
+        ]
+      ],
+      "sensors_b": [
+        [
+          0.762818,
+          0.733909,
+          0.0
+        ],
+        [
+          0.762818,
+          0.733909,
+          0.0
+        ],
+        [
+          0.762818,
+          0.733909,
+          0.0
+        ],
+        [
+          0.737502,
+          0.733909,
+          0.0
+        ],
+        [
+          0.737502,
+          0.733909,
+          0.0
+        ]
+      ],
+      "frame_sha256_a": [
+        "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269",
+        "568cdf40c0609acaa6f1f4709b7a6b95e83d0d3cc776e09f20b3570fa231c026",
+        "568cdf40c0609acaa6f1f4709b7a6b95e83d0d3cc776e09f20b3570fa231c026",
+        "568cdf40c0609acaa6f1f4709b7a6b95e83d0d3cc776e09f20b3570fa231c026",
+        "568cdf40c0609acaa6f1f4709b7a6b95e83d0d3cc776e09f20b3570fa231c026"
+      ],
+      "frame_sha256_b": [
+        "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269",
+        "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269",
+        "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269",
+        "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269",
+        "dfbe95dfb7adfd9e1eb5ada96b433e6ff525d1b388fa3307d048eeb1bac23269"
+      ]
+    },
+    {
+      "label": "rotate_rotated_vs_push_busy_holding",
+      "seed": 0,
+      "make_kwargs": {
+        "start_attached_prob": 1.0
+      },
+      "initial_truth": {
+        "episode_id": "episode-0",
+        "step_index": 0,
+        "objects": [
+          {
+            "track_id": 1,
+            "shape": "diamond",
+            "color": "yellow",
+            "radius": 5,
+            "x": 68.358823,
+            "y": 38.627517,
+            "position": [
+              0.865302,
+              0.488956
+            ],
+            "angle": 30.0,
+            "rgb": [
+              226,
+              192,
+              60
+            ]
+          }
+        ],
+        "attached": 1,
+        "holding": true,
+        "effector": {
+          "x": 64.235412,
+          "y": 43.738122,
+          "position": [
+            0.813106,
+            0.553647
+          ]
+        },
+        "bg_name": "slate",
+        "bg_rgb": [
+          92,
+          96,
+          110
+        ],
+        "occluders": []
+      },
+      "actions_a": [
+        9,
+        0,
+        1,
+        0
+      ],
+      "actions_b": [
+        8,
+        0,
+        1,
+        0
+      ],
+      "followup_actions_identical": true,
+      "initial_frames_byte_identical": true,
+      "initial_frame_sha256": "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+      "first_action_frames_identical": false,
+      "first_action_bytes_differing": 66,
+      "first_action_pixels_differing": 22,
+      "branch_a_outcomes": [
+        "rotated",
+        "noop",
+        "moved",
+        "noop"
+      ],
+      "branch_b_outcomes": [
+        "busy_holding",
+        "noop",
+        "moved",
+        "noop"
+      ],
+      "branch_a_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "branch_b_success": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "branch_a_failures": 0,
+      "branch_b_failures": 1,
+      "branch_a_event_outline": [
+        {
+          "action_id": 9,
+          "action_name": "rotate",
+          "outcome": "rotated",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 1,
+          "action_name": "left",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        }
+      ],
+      "branch_b_event_outline": [
+        {
+          "action_id": 8,
+          "action_name": "push",
+          "outcome": "busy_holding",
+          "success": false
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 1,
+          "action_name": "left",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        }
+      ],
+      "sensors_a": [
+        [
+          0.813106,
+          0.553647,
+          1.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          1.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          1.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          1.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          1.0
+        ]
+      ],
+      "sensors_b": [
+        [
+          0.813106,
+          0.553647,
+          1.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          1.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          1.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          1.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          1.0
+        ]
+      ],
+      "frame_sha256_a": [
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "c04d628a72c13832d7d0411154b7b44c2377cdf2becb525e1d884e60be552f26",
+        "c04d628a72c13832d7d0411154b7b44c2377cdf2becb525e1d884e60be552f26",
+        "f9e7b8a966d5a8bed91a3ed1b11d4b844a3468bdef9e9495276a6f82335c5667",
+        "f9e7b8a966d5a8bed91a3ed1b11d4b844a3468bdef9e9495276a6f82335c5667"
+      ],
+      "frame_sha256_b": [
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "3c754b2e3c534201c0520fa722ecbdf3500f4ce69179616e193d93f1e2ed9829",
+        "3c754b2e3c534201c0520fa722ecbdf3500f4ce69179616e193d93f1e2ed9829"
+      ]
+    },
+    {
+      "label": "rotate_no_object_held_vs_noop",
+      "seed": 0,
+      "make_kwargs": {},
+      "initial_truth": {
+        "episode_id": "episode-0",
+        "step_index": 0,
+        "objects": [
+          {
+            "track_id": 1,
+            "shape": "diamond",
+            "color": "yellow",
+            "radius": 5,
+            "x": 68.358823,
+            "y": 38.627517,
+            "position": [
+              0.865302,
+              0.488956
+            ],
+            "angle": 30.0,
+            "rgb": [
+              226,
+              192,
+              60
+            ]
+          }
+        ],
+        "attached": null,
+        "holding": false,
+        "effector": {
+          "x": 64.235412,
+          "y": 43.738122,
+          "position": [
+            0.813106,
+            0.553647
+          ]
+        },
+        "bg_name": "slate",
+        "bg_rgb": [
+          92,
+          96,
+          110
+        ],
+        "occluders": []
+      },
+      "actions_a": [
+        9,
+        0,
+        1,
+        0
+      ],
+      "actions_b": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "followup_actions_identical": true,
+      "initial_frames_byte_identical": true,
+      "initial_frame_sha256": "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+      "first_action_frames_identical": true,
+      "first_action_bytes_differing": 0,
+      "first_action_pixels_differing": 0,
+      "branch_a_outcomes": [
+        "no_object_held",
+        "noop",
+        "moved",
+        "noop"
+      ],
+      "branch_b_outcomes": [
+        "noop",
+        "noop",
+        "moved",
+        "noop"
+      ],
+      "branch_a_success": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "branch_b_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "branch_a_failures": 1,
+      "branch_b_failures": 0,
+      "branch_a_event_outline": [
+        {
+          "action_id": 9,
+          "action_name": "rotate",
+          "outcome": "no_object_held",
+          "success": false
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 1,
+          "action_name": "left",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        }
+      ],
+      "branch_b_event_outline": [
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        },
+        {
+          "action_id": 1,
+          "action_name": "left",
+          "outcome": "moved",
+          "success": true
+        },
+        {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true
+        }
+      ],
+      "sensors_a": [
+        [
+          0.813106,
+          0.553647,
+          0.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          0.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          0.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          0.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          0.0
+        ]
+      ],
+      "sensors_b": [
+        [
+          0.813106,
+          0.553647,
+          0.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          0.0
+        ],
+        [
+          0.813106,
+          0.553647,
+          0.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          0.0
+        ],
+        [
+          0.78779,
+          0.553647,
+          0.0
+        ]
+      ],
+      "frame_sha256_a": [
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a"
+      ],
+      "frame_sha256_b": [
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a",
+        "24aa1cccaef0132c6ba72f6edc2d6eb6b0e604cebce536e869dd7333b610754a"
+      ]
+    }
+  ]
+}

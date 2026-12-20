@@ -1,0 +1,16 @@
+RAW
+raw acc 0.6 cand 0.072 merge 0.09 protos 6 pending 14 base B 0.075 C 0.2875 S 0.2625 cp 0.3563 sp 0.325 ari 0.0012 bgB 0.075 events {'create': 6} t 0.06
+raw acc 0.8 cand 0.096 merge 0.12 protos 3 pending 4 base B 0.0688 C 0.3125 S 0.2375 cp 0.3187 sp 0.325 ari -0.0006 bgB 0.0625 events {'create': 3} t 0.03
+raw acc 0.95 cand 0.11399999999999999 merge 0.1425 protos 2 pending 1 base B 0.075 C 0.3312 S 0.25 cp 0.3312 sp 0.2938 ari 0.0057 bgB 0.0625 events {'create': 2} t 0.03
+raw acc 1.05 cand 0.126 merge 0.1575 protos 2 pending 0 base B 0.075 C 0.3312 S 0.25 cp 0.3312 sp 0.2938 ari 0.0057 bgB 0.0625 events {'create': 2} t 0.04
+raw acc 1.15 cand 0.13799999999999998 merge 0.1725 protos 2 pending 0 base B 0.075 C 0.3312 S 0.25 cp 0.3312 sp 0.2938 ari 0.0057 bgB 0.0625 events {'create': 2} t 0.05
+PCA16 whitened + L2 normalize
+pca16 acc 0.05 cand 0.0125 merge 0.0075 protos 1 pending 41 base B 0.0625 C 0.25 S 0.25 cp 0.25 sp 0.25 ari 0.0 bgB 0.0625 events {'create': 1} t 0.07
+pca16 acc 0.1 cand 0.025 merge 0.015 protos 7 pending 40 base B 0.075 C 0.4062 S 0.2062 cp 0.4375 sp 0.3688 ari 0.024 bgB 0.0625 events {'create': 7} t 0.1
+pca16 acc 0.2 cand 0.05 merge 0.03 protos 20 pending 39 base B 0.0813 C 0.4188 S 0.1938 cp 0.6312 sp 0.4313 ari 0.033 bgB 0.0813 events {'create': 20} t 0.1
+pca16 acc 0.3 cand 0.075 merge 0.045 protos 25 pending 34 base B 0.0875 C 0.4437 S 0.1812 cp 0.6875 sp 0.45 ari 0.0528 bgB 0.0688 events {'create': 25} t 0.12
+pca16 acc 0.45 cand 0.1125 merge 0.0675 protos 27 pending 17 base B 0.1062 C 0.4437 S 0.1812 cp 0.725 sp 0.4437 ari 0.0577 bgB 0.0938 events {'create': 27} t 0.27
+PCA32
+pca32 acc 0.1 cand 0.025 merge 0.015 protos 5 pending 40 base B 0.0688 C 0.3 S 0.25 cp 0.3812 sp 0.3125 ari -0.0035 bgB 0.0875 events {'create': 5} t 0.09
+pca32 acc 0.2 cand 0.05 merge 0.03 protos 14 pending 35 base B 0.1187 C 0.45 S 0.2375 cp 0.5437 sp 0.3875 ari 0.0289 bgB 0.1125 events {'create': 14} t 0.1
+pca32 acc 0.35 cand 0.0875 merge 0.0525 protos 20 pending 28 base B 0.1313 C 0.4938 S 0.2375 cp 0.6687 sp 0.3812 ari 0.056 bgB 0.0437 events {'create': 20} t 0.14

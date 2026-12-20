@@ -1,0 +1,15 @@
+protos (4, 5) comp 20
+color protos [[ 51.2  92.8 214. ]
+ [213.5  52.5  53. ]
+ [ 51.7 161.7  83.9]
+ [226.2 192.7  60.1]]
+shape protos row sums [50.1 64.  49.  34.  34.3] counts [406 437  36 444 377]
+shape pairwise dist:
+ [[0.   3.21 1.43 4.39 2.92]
+ [3.21 0.   3.46 5.17 5.05]
+ [1.43 3.46 0.   4.12 2.96]
+ [4.39 5.17 4.12 0.   3.89]
+ [2.92 5.05 2.96 3.89 0.  ]]
+before both 0.9625 shape 0.9625 color 1.0
+replay assignments {'color0': 73, 'color1': 44, 'color2': 70, 'color3': 69, 'shape0': 53, 'shape1': 58, 'shape2': 11, 'shape3': 52, 'shape4': 82}
+nearest shape pair 0 2 dist 1.4318299

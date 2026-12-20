@@ -1,0 +1,22 @@
+[r5] seed 401 protos=(3, 3) stats_triggered=17
+  known        n= 768 nov=0.4052 unc=0.1002 decisions={'A_known': 768}
+  noise        n=  68 nov=1.7049 unc=0.0923 decisions={'D_unknown_pending': 58, 'B_normal_variation': 6, 'A_known': 4}
+  novel_color  n=  82 nov=0.8773 unc=0.0595 decisions={'D_unknown_pending': 6, 'E_persistent_anomaly_confirmed': 1, 'A_known': 74, 'C_new_combination': 1}
+  novel_combo  n=  74 nov=0.3242 unc=0.0 decisions={'C_new_combination': 1, 'A_known': 73}
+  novel_shape  n=  72 nov=0.5274 unc=0.0555 decisions={'D_unknown_pending': 4, 'E_persistent_anomaly_confirmed': 1, 'A_known': 66, 'C_new_combination': 1}
+  slight       n= 136 nov=0.5048 unc=0.0908 decisions={'A_known': 130, 'B_normal_variation': 6}
+[r5] seed 402 protos=(3, 3) stats_triggered=16
+  known        n= 747 nov=0.3948 unc=0.1092 decisions={'A_known': 747}
+  noise        n=  87 nov=1.7545 unc=0.1152 decisions={'D_unknown_pending': 82, 'B_normal_variation': 4, 'A_known': 1}
+  novel_color  n=  81 nov=1.0797 unc=0.1022 decisions={'D_unknown_pending': 9, 'E_persistent_anomaly_confirmed': 1, 'A_known': 70, 'C_new_combination': 1}
+  novel_combo  n=  56 nov=0.3327 unc=0.0 decisions={'C_new_combination': 1, 'A_known': 55}
+  novel_shape  n=  86 nov=0.4388 unc=0.0395 decisions={'D_unknown_pending': 4, 'E_persistent_anomaly_confirmed': 1, 'A_known': 80, 'C_new_combination': 1}
+  slight       n= 143 nov=0.5312 unc=0.094 decisions={'A_known': 136, 'B_normal_variation': 7}
+[r5] seed 403 protos=(3, 3) stats_triggered=17
+  known        n= 700 nov=0.3946 unc=0.0905 decisions={'A_known': 700}
+  noise        n= 112 nov=1.6933 unc=0.084 decisions={'D_unknown_pending': 101, 'B_normal_variation': 7, 'A_known': 4}
+  novel_color  n=  93 nov=1.0886 unc=0.049 decisions={'D_unknown_pending': 11, 'E_persistent_anomaly_confirmed': 1, 'A_known': 80, 'C_new_combination': 1}
+  novel_combo  n=  65 nov=0.3478 unc=0.0 decisions={'C_new_combination': 1, 'A_known': 64}
+  novel_shape  n=  93 nov=0.5138 unc=0.07 decisions={'D_unknown_pending': 8, 'E_persistent_anomaly_confirmed': 1, 'C_new_combination': 1, 'A_known': 83}
+  slight       n= 137 nov=0.5176 unc=0.112 decisions={'A_known': 132, 'B_normal_variation': 5}
+[r5] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\r1\r5_surprise_results.json

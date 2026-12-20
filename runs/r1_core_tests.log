@@ -1,0 +1,10 @@
+python.exe : ----------------------------------------------------------------------
+所在位置 行:1 字符: 108
++ ... ding]::UTF8;& 'C:\Users\Administrator\.dsh\dsh-runtimes\dsh-next-prim ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (---------------...---------------:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Ran 12 tests in 0.218s
+
+OK

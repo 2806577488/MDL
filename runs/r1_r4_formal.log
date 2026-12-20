@@ -1,0 +1,7 @@
+[r4] seed=9411 adaptive: protos=48 expected16 base=0.075 background=0.0625 events={'create': 48}
+[r4] seed=9411 immediate_no_merge: protos=48 expected16 base=0.0938 background=0.0437 events={'create': 48}
+[r4] seed=9422 adaptive: protos=48 expected16 base=0.0813 background=0.075 events={'create': 48}
+[r4] seed=9422 immediate_no_merge: protos=48 expected16 base=0.0437 background=0.0437 events={'create': 48}
+[r4] seed=9433 adaptive: protos=48 expected16 base=0.0375 background=0.0125 events={'create': 48}
+[r4] seed=9433 immediate_no_merge: protos=48 expected16 base=0.0187 background=0.0625 events={'create': 48}
+[r4] wrote runs\r1\r4_concept_results.json

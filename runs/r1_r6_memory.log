@@ -1,0 +1,4 @@
+[r6] trained OPAL (4, 5) memory {'records': 1700, 'anchor_frames': 48, 'anchor_bytes': 921600, 'max_anchor_frames': 48, 'concepts_indexed': 0, 'tags': {}}
+[r6] raw recovery ok=1700 fail=0
+[r6] duplicate pair (0, 2) dist=1.432 counts=[406, 437, 36, 444, 377] should_merge=True evidence_dist=1.1531 before=0.9625 after=1.0
+[r6] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\r1\r6_memory_results.json elapsed 1.8

@@ -1,0 +1,9 @@
+[tune] bank 300 pools {'probe_fit': 96, 'base': 96, 'position': 96, 'size': 96, 'rotation': 96, 'background': 96, 'noise': 96, 'occlusion': 96, 'novel_color': 96, 'novel_shape': 48} gen 0.58
+[tune] baseline: loss=4.208 acc=0.022 params=396032 base C/S/B=0.5521/0.2292/0.1562 rank=1.01 time=16.82s
+[tune] recon_0.5: loss=4.262 acc=0.025 params=1255819 base C/S/B=0.5208/0.2396/0.1458 rank=1.03 time=15.19s
+[tune] recon_1.0: loss=2.275 acc=0.259 params=1255819 base C/S/B=0.9896/0.2917/0.2917 rank=2.327 time=14.02s
+[tune] cov_0.05: loss=4.208 acc=0.015 params=396032 base C/S/B=0.3854/0.2188/0.1042 rank=1.025 time=13.64s
+[tune] recon_0.5_cov_0.05: loss=1.500 acc=0.677 params=1255819 base C/S/B=1.0/0.2917/0.2917 rank=3.255 time=15.37s
+[tune] focal_2: loss=2.004 acc=0.529 params=396032 base C/S/B=1.0/0.2604/0.2604 rank=2.584 time=15.51s
+[tune] recon_0.5_focal_2: loss=1.701 acc=0.628 params=1255819 base C/S/B=0.9792/0.2812/0.2604 rank=2.776 time=15.36s
+[tune] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\r1\r2_tuning_results.json
