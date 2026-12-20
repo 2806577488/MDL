@@ -1,0 +1,11 @@
+[q1-val] device=cuda candidates=['S1_TCR', 'S2_JEPA', 'S3_SIL'] seeds=[1001, 1002] steps=900
+[q1-val] S1_TCR seed=1001 score={'shape_base': 0.2562, 'shape_background': 0.225, 'shape_size': 0.3, 'min_shape_base_bg_size': 0.225, 'shape_position': 0.1688, 'roll_unseen_env_mean': 0.225, 'effective_rank': 14.764} elapsed=44.278s peak_vram=404992000
+[q1-val] S1_TCR seed=1002 score={'shape_base': 0.2937, 'shape_background': 0.1875, 'shape_size': 0.2687, 'min_shape_base_bg_size': 0.1875, 'shape_position': 0.2562, 'roll_unseen_env_mean': 0.2687, 'effective_rank': 14.727} elapsed=39.678s peak_vram=404500480
+[q1-val] S1_TCR AGG {'min_shape_base_bg_size': 0.2062, 'shape_base': 0.275, 'shape_background': 0.2062, 'shape_size': 0.2843, 'shape_position': 0.2125, 'roll_unseen_env_mean': 0.2469, 'effective_rank': 14.7455}
+[q1-val] S2_JEPA seed=1001 score={'shape_base': 0.25, 'shape_background': 0.25, 'shape_size': 0.1875, 'min_shape_base_bg_size': 0.1875, 'shape_position': 0.2687, 'roll_unseen_env_mean': 0.2271, 'effective_rank': 15.684} elapsed=17.682s peak_vram=149763584
+[q1-val] S2_JEPA seed=1002 score={'shape_base': 0.2812, 'shape_background': 0.2313, 'shape_size': 0.2812, 'min_shape_base_bg_size': 0.2313, 'shape_position': 0.2437, 'roll_unseen_env_mean': 0.2562, 'effective_rank': 18.599} elapsed=17.686s peak_vram=149763584
+[q1-val] S2_JEPA AGG {'min_shape_base_bg_size': 0.2094, 'shape_base': 0.2656, 'shape_background': 0.2407, 'shape_size': 0.2344, 'shape_position': 0.2562, 'roll_unseen_env_mean': 0.2416, 'effective_rank': 17.1415}
+[q1-val] S3_SIL seed=1001 score={'shape_base': 0.3, 'shape_background': 0.2188, 'shape_size': 0.2438, 'min_shape_base_bg_size': 0.2188, 'shape_position': 0.2375, 'roll_unseen_env_mean': 0.2396, 'effective_rank': 11.266} elapsed=13.455s peak_vram=197894656
+[q1-val] S3_SIL seed=1002 score={'shape_base': 0.2812, 'shape_background': 0.2063, 'shape_size': 0.25, 'min_shape_base_bg_size': 0.2063, 'shape_position': 0.2875, 'roll_unseen_env_mean': 0.25, 'effective_rank': 10.054} elapsed=13.535s peak_vram=197894656
+[q1-val] S3_SIL AGG {'min_shape_base_bg_size': 0.2126, 'shape_base': 0.2906, 'shape_background': 0.2126, 'shape_size': 0.2469, 'shape_position': 0.2625, 'roll_unseen_env_mean': 0.2448, 'effective_rank': 10.66}
+[q1-val] selected S3_SIL ranking ['S3_SIL', 'S2_JEPA', 'S1_TCR']

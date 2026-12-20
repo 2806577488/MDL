@@ -1,0 +1,196 @@
+{
+  "format": "mdl-q1-r2.1-formal-v0.1",
+  "candidate": "S3_SIL",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "torch": "2.9.1+cu130",
+  "steps": 900,
+  "train_budget": {
+    "episodes": 300,
+    "actions_executed": 2400,
+    "initial_observations": 300,
+    "followup_observations": 2400,
+    "total_observations": 2700,
+    "actions_per_episode": [
+      8
+    ]
+  },
+  "val_budget": {
+    "episodes": 100,
+    "actions_executed": 800,
+    "initial_observations": 100,
+    "followup_observations": 800,
+    "total_observations": 900,
+    "actions_per_episode": [
+      8
+    ]
+  },
+  "test_budget": {
+    "episodes": 120,
+    "actions_executed": 960,
+    "initial_observations": 120,
+    "followup_observations": 960,
+    "total_observations": 1080,
+    "actions_per_episode": [
+      8
+    ]
+  },
+  "train_summary": {
+    "budget": {
+      "episodes": 300,
+      "actions_executed": 2400,
+      "initial_observations": 300,
+      "followup_observations": 2400,
+      "total_observations": 2700,
+      "actions_per_episode": [
+        8
+      ]
+    },
+    "action_counts": {
+      "rotate": 338,
+      "grasp": 455,
+      "roll": 631,
+      "noop": 72,
+      "push": 153,
+      "shrink": 181,
+      "left": 90,
+      "down": 88,
+      "up": 93,
+      "grow": 203,
+      "right": 96
+    },
+    "outcome_counts": {
+      "no_object_held": 90,
+      "attached": 209,
+      "rolled": 631,
+      "noop": 72,
+      "released": 121,
+      "busy_holding": 77,
+      "shrunk": 148,
+      "moved": 406,
+      "rotated": 288,
+      "missed": 154,
+      "grown": 161,
+      "blocked": 43
+    },
+    "roll_success_px_counts": {
+      "1.134": 1,
+      "3.0": 145,
+      "2.0": 162,
+      "6.0": 132,
+      "4.0": 132,
+      "1.431": 1,
+      "0.73": 1,
+      "0.185": 1,
+      "1.3": 4,
+      "2.449": 1,
+      "3.086": 1,
+      "1.323": 1,
+      "0.752": 1,
+      "0.925": 1,
+      "1.856": 2,
+      "1.1": 1,
+      "3.884": 1,
+      "3.121": 1,
+      "1.283": 1,
+      "2.219": 1,
+      "1.791": 1,
+      "0.075": 1,
+      "4.352": 1,
+      "2.703": 1,
+      "4.737": 1,
+      "0.106": 1,
+      "0.572": 1,
+      "3.827": 1,
+      "1.609": 1,
+      "2.772": 1,
+      "2.917": 1,
+      "3.368": 1,
+      "5.795": 1,
+      "5.705": 1,
+      "1.849": 1,
+      "1.614": 1,
+      "2.109": 1,
+      "3.458": 1,
+      "2.738": 1,
+      "2.134": 1,
+      "5.47": 1,
+      "2.599": 1,
+      "2.288": 1,
+      "0.284": 1,
+      "1.332": 1,
+      "2.459": 1,
+      "0.212": 1,
+      "5.172": 1,
+      "0.672": 1,
+      "4.24": 1,
+      "0.228": 1,
+      "4.586": 1,
+      "0.733": 1,
+      "5.29": 1,
+      "3.881": 1,
+      "0.685": 1,
+      "1.77": 1,
+      "2.144": 1,
+      "1.617": 1,
+      "1.602": 1
+    },
+    "oracle_coverage": {
+      "shape_counts": {
+        "triangle": 78,
+        "square": 76,
+        "circle": 78,
+        "diamond": 68
+      },
+      "color_counts": {
+        "red": 72,
+        "yellow": 69,
+        "green": 85,
+        "blue": 74
+      },
+      "combo_counts": {
+        "red_triangle": 19,
+        "yellow_square": 22,
+        "green_square": 29,
+        "red_circle": 31,
+        "green_circle": 26,
+        "yellow_diamond": 26,
+        "yellow_circle": 21,
+        "blue_triangle": 29,
+        "blue_diamond": 20,
+        "blue_square": 25,
+        "red_diamond": 22,
+        "green_triangle": 30
+      },
+      "n_combos": 12,
+      "radii": {
+        "7": 114,
+        "9": 90,
+        "5": 96
+      },
+      "angles": {
+        "60.0": 87,
+        "90.0": 68,
+        "30.0": 66,
+        "0.0": 79
+      }
+    },
+    "backgrounds_observed": {
+      "dark": 791,
+      "light": 819,
+      "slate": 813,
+      "plum": 88,
+      "teal": 105,
+      "sand": 84
+    },
+    "external_events": {
+      "background_changes": 479,
+      "occluded_episodes": 77,
+      "lighting_episodes": 59
+    },
+    "initial_attached_count": 100,
+    "heldout_combo_frame_count": 0,
+    "n_actions": 2400
+  },
+  "seeds": {}
+}

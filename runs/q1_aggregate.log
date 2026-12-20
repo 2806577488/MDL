@@ -1,0 +1,90 @@
+{
+  "candidate": "S3_SIL",
+  "gates": {
+    "G1_shape": false,
+    "G2_retrieval": false,
+    "G3_functional_roll": false,
+    "G4_online_retention_absorption": false,
+    "G5_seed_consistency": false
+  },
+  "overall_pass": false,
+  "D_base_shape": {
+    "n": 5,
+    "mean": 0.31,
+    "std": 0.0404,
+    "ci95_low": 0.2598,
+    "ci95_high": 0.3602,
+    "min": 0.2687,
+    "max": 0.3688,
+    "values": [
+      0.3187,
+      0.2687,
+      0.275,
+      0.3688,
+      0.3187
+    ]
+  },
+  "D_bg_shape": {
+    "n": 5,
+    "mean": 0.2375,
+    "std": 0.0212,
+    "ci95_low": 0.2112,
+    "ci95_high": 0.2638,
+    "min": 0.2188,
+    "max": 0.2687,
+    "values": [
+      0.225,
+      0.225,
+      0.2687,
+      0.2188,
+      0.25
+    ]
+  },
+  "D_size_shape": {
+    "n": 5,
+    "mean": 0.235,
+    "std": 0.0104,
+    "ci95_low": 0.2221,
+    "ci95_high": 0.2479,
+    "min": 0.2188,
+    "max": 0.2437,
+    "values": [
+      0.2188,
+      0.2437,
+      0.2437,
+      0.2375,
+      0.2313
+    ]
+  },
+  "D_roll_mean": 0.2575,
+  "D_retrieval_mean": 0.0719,
+  "B_retrieval_mean": 0.1125,
+  "shuffle_mean": 0.2633,
+  "G4": {
+    "1101": {
+      "pass": false,
+      "final_base": 0.2313,
+      "final_bg": 0.2875
+    },
+    "1102": {
+      "pass": true,
+      "final_base": 0.2938,
+      "final_bg": 0.2188
+    },
+    "1103": {
+      "pass": true,
+      "final_base": 0.2688,
+      "final_bg": 0.2875
+    },
+    "1104": {
+      "pass": true,
+      "final_base": 0.2875,
+      "final_bg": 0.2125
+    },
+    "1105": {
+      "pass": true,
+      "final_base": 0.2938,
+      "final_bg": 0.2063
+    }
+  }
+}

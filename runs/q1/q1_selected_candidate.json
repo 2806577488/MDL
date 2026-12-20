@@ -1,0 +1,9 @@
+{
+  "selected_candidate": "S3_SIL",
+  "ranking": [
+    "S3_SIL",
+    "S2_JEPA",
+    "S1_TCR"
+  ],
+  "selection_rule": "max validation min(shape_ba base,background,size); tie roll_unseen_env_mean; tie effective_rank"
+}

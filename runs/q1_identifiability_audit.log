@@ -1,0 +1,120 @@
+{
+  "visual": {
+    "base": {
+      "fullframe_16x16_shape_bal_acc": 0.25,
+      "oracle_crop_16x16_shape_bal_acc": 0.5
+    },
+    "position": {
+      "fullframe_16x16_shape_bal_acc": 0.2188,
+      "oracle_crop_16x16_shape_bal_acc": 0.4813
+    },
+    "size": {
+      "fullframe_16x16_shape_bal_acc": 0.2437,
+      "oracle_crop_16x16_shape_bal_acc": 0.5312
+    },
+    "background_novel": {
+      "fullframe_16x16_shape_bal_acc": 0.2313,
+      "oracle_crop_16x16_shape_bal_acc": 0.5
+    },
+    "rotation_20": {
+      "fullframe_16x16_shape_bal_acc": 0.275,
+      "oracle_crop_16x16_shape_bal_acc": 0.3312
+    }
+  },
+  "behavior_summary": {
+    "rotate": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 4,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 52,
+        "triangle": 74,
+        "diamond": 40
+      }
+    },
+    "grow": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 4,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 48,
+        "square": 56,
+        "triangle": 40,
+        "diamond": 36
+      }
+    },
+    "shrink": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 3,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 36,
+        "square": 48,
+        "triangle": 32,
+        "diamond": 32
+      }
+    },
+    "push": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 1,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 0,
+        "triangle": 0,
+        "diamond": 0
+      }
+    },
+    "roll": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 4,
+      "roll_dx": {
+        "circle": 6.0,
+        "square": 2.0,
+        "triangle": 3.0,
+        "diamond": 4.0
+      },
+      "changed_pixels": {
+        "circle": 160,
+        "square": 52,
+        "triangle": 82,
+        "diamond": 120
+      }
+    },
+    "grasp": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 1,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 0,
+        "triangle": 0,
+        "diamond": 0
+      }
+    },
+    "noop": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 1,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 0,
+        "triangle": 0,
+        "diamond": 0
+      }
+    },
+    "right": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 3,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 56,
+        "square": 52,
+        "triangle": 56,
+        "diamond": 64
+      }
+    }
+  }
+}
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\q1\identifiability_audit.json

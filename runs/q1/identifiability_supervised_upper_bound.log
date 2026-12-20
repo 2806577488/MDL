@@ -1,0 +1,3 @@
+CNN full80 shape_bal 0.2891 [0.0, 0.328, 0.422, 0.406]
+CNN crop24 shape_bal 1.0 [1.0, 1.0, 1.0, 1.0]
+MLP crop16 shape_bal 1.0 [1.0, 1.0, 1.0, 1.0]

@@ -1,0 +1,4 @@
+[q1-baselines] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\q1\baselines.json
+A_handcrafted_OPAL base shape 1.0 bg shape 1.0 roll_bg_unseen 1.0 eff_rank 1.855
+B_raw_pixel_16x16 base shape 0.2625 bg shape 0.25 roll_bg_unseen 0.225 eff_rank 41.305
+R1_old_encoder_reference base shape 0.3438 bg shape 0.2687 roll_bg_unseen 0.225 eff_rank 15.681

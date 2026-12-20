@@ -1,0 +1,41 @@
+[22:22:50] training base UncertaintyOPAL on stage1 (seed 3101, 300 steps)
+[22:22:50] building validation/test pools and label-mapping pools
+[22:22:57] detection evaluation (validation-frozen threshold, target FPR=0.05)
+[22:23:00] detection: threshold=0.7216 val_auroc=0.9919 test pooled AUROC=0.9948 CI=[0.9918, 0.9970]
+[22:23:00] confidence calibration: temperature on validation, ECE/MCE on test
+[22:23:04] ECE: T*=0.250 test ECE before=0.1656 after=0.0001 (pooled)
+[22:23:04] building scheduling streams (validation 3311/3312, test 3501/3502/3503)
+[22:23:09] grid search over confirm_count x pending_match_tol x confirm_window on validation streams
+[22:23:14] running frozen stream configuration on test streams
+[22:23:15] running always-update OPAL control on test streams
+[22:23:15] stream selected {'known_threshold': 0.7215951863733521, 'confirm_count': 2, 'pending_match_tol': 0.5, 'confirm_window': 20}; test noise false-promotion rate=0.0000; final stage2 both acc=1.0000
+[22:23:15] active EIG probing: training 3x3 UncertaintyOPAL (seed 3601) and building observation pools
+[22:23:16] active EIG: validation grid
+[22:23:16] active EIG: frozen config on test trials (seeds 3901/3902/3903, 300 trials each, 4 policies)
+[22:23:17] active: config={'max_steps': 4, 'confidence_stop': 0.95, 'eig_stop': 0.001, 'entropy_stop': 0.001, 'eig_zero_tol': 0.0001}; mean actions eig=1.9144 random=2.5122 fixed=2.1311 marginal=1.9144
+
+=== Q3 SUMMARY (OPAL hand features only; NOT R2 representation) ===
+threshold (validation, novelty_max, target FPR 0.05): 0.7216
+validation AUROC novelty_max: 0.9919
+test pooled AUROC novelty_max: 0.9948 {'lo': 0.9918448006536915, 'hi': 0.9970059916278461, 'n_boot': 1000}
+  score novelty_max test pooled AUROC: 0.9948
+  score energy test pooled AUROC: 0.994
+  score entropy_softmax test pooled AUROC: 0.6562
+  score nearest_dispersion test pooled AUROC: 0.3958
+test threshold metrics primary: TPR 0.9819444444444444 FNR 0.018055555555555554 FPR 0.041666666666666664 precision 0.9592944369063772
+test subtype TPR: {'noise': 0.9639, 'novel_color': 1.0, 'novel_shape': 1.0, 'novel_combo': 0.0}
+test subtype AUROC: {'noise': 0.9897, 'novel_color': 1.0, 'novel_shape': 1.0, 'novel_combo': 0.2313}
+temperature T*: 0.25
+test ECE before -> after: 0.1656 -> 0.0001 {'lo': 3.370370386745203e-05, 'hi': 8.505904851492661e-05, 'n_boot': 1000}
+stream selected config: {'known_threshold': 0.7215951863733521, 'confirm_count': 2, 'confirm_window': 20, 'pending_match_tol': 0.5, 'boundary_min_support': 8, 'boundary_dispersion_frac': 0.5, 'confidence_support_k': 5.0, 'stability_scale_frac': 0.5, 'history_limit': 64, 'provenance_limit': 8, 'pending_provenance_limit': 16, 'pending_limit': 256, 'ledger_limit': 4096}
+stream test noise false-promotion rate: {'mean': 0.0, 'std': 0.0, 'n': 3} created color/shape protos on noise: 0.0 0.0
+stream test final stage2 both_acc: {'mean': 1.0, 'std': 0.0, 'n': 3} final protos: 3.0 3.0
+always control noise created color/shape: 29.0 0.0 final both_acc: 1.0
+stream memory total_pickle_bytes: {'mean': 61768.0, 'std': 3561.928831405816, 'n': 3} tracked: {'mean': 48805.0, 'std': 2701.810689149038, 'n': 3}
+active selected config: {'max_steps': 4, 'confidence_stop': 0.95, 'eig_stop': 0.001, 'entropy_stop': 0.001, 'eig_zero_tol': 0.0001}
+  policy eig_greedy actions 1.9144 +/- 0.0562 success 0.7733 invalid 0.0 unresolved_no_progress 0.0
+  policy marginal_entropy actions 1.9144 +/- 0.0562 success 0.7733 invalid 0.0 unresolved_no_progress 0.0
+  policy random actions 2.5122 +/- 0.0069 success 0.7144 invalid 0.3693 unresolved_no_progress 0.0356
+  policy fixed actions 2.1311 +/- 0.0391 success 0.7678 invalid 0.2653 unresolved_no_progress 0.0
+runtime seconds: 27.19
+[22:23:17] wrote runs\q3\q3_calibration_results.json (167857 bytes)

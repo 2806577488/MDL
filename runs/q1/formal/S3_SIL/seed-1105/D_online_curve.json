@@ -1,0 +1,54 @@
+{
+  "60": {
+    "shape_base": 0.2375,
+    "shape_background": 0.2188,
+    "shape_size": 0.25,
+    "shape_position": 0.2438,
+    "color_base": 0.3,
+    "episode_val_shape": 0.1881,
+    "roll_unseen_env_mean": 0.2468
+  },
+  "120": {
+    "shape_base": 0.2812,
+    "shape_background": 0.2063,
+    "shape_size": 0.2688,
+    "shape_position": 0.2875,
+    "color_base": 0.3312,
+    "episode_val_shape": 0.2174,
+    "roll_unseen_env_mean": 0.2781
+  },
+  "180": {
+    "shape_base": 0.2687,
+    "shape_background": 0.2,
+    "shape_size": 0.2188,
+    "shape_position": 0.2625,
+    "color_base": 0.3563,
+    "episode_val_shape": 0.2595,
+    "roll_unseen_env_mean": 0.2406
+  },
+  "240": {
+    "shape_base": 0.2688,
+    "shape_background": 0.1938,
+    "shape_size": 0.2375,
+    "shape_position": 0.25,
+    "color_base": 0.3438,
+    "episode_val_shape": 0.2774,
+    "roll_unseen_env_mean": 0.2438
+  },
+  "300": {
+    "shape_base": 0.2938,
+    "shape_background": 0.2063,
+    "shape_size": 0.2312,
+    "shape_position": 0.2687,
+    "color_base": 0.4062,
+    "episode_val_shape": 0.233,
+    "roll_unseen_env_mean": 0.25
+  },
+  "cka_consecutive": {
+    "60->120": 0.7678,
+    "120->180": 0.9691,
+    "180->240": 0.9601,
+    "240->300": 0.7822
+  },
+  "cka_first_last": 0.7094
+}

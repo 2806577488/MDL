@@ -1,6 +1,6 @@
-# MDL：从可判分的经验环境到经验驱动的认知学习（Phase 0A / 0B / 0C / 0D / 0D-R1）
+# MDL：从可判分的经验环境到经验驱动的认知学习（Phase 0A / 0B / 0C / 0D / 0D-R1 / Q1-R2.1）
 
-> **GitHub 精简仓库说明（2026-12-20 更新，含 Phase 0D-R1 V2.0 第一轮快照）**：本仓库提交代码、文档、Phase 0D/0D-R1 报告、测试、结果 JSON、日志、4 个 R1 感知 checkpoint（约 8.8 MB）与 R6 记忆记录（约 0.73 MB）；当前共 190 个文件、约 18.5 MB。**不提交生成的图像/帧数据集、`.venv/`、探针嵌入缓存 `runs/r1/r2_probe_embeddings*.npz`、状态 pickle 或完整本地 release/zip**。Phase 0D/0D-R1 的证据由固定种子按需在内存中生成，不落盘图像；模型/结果可由 README 命令重建。详见 `runs/r1/DATA-NOT-INCLUDED.md`、`runs/phase0d/DATA-NOT-INCLUDED.md`、`runs/phase0c/seed-20261220/DATA-NOT-INCLUDED.md` 与 `runs/phase0/README.md`。
+> **GitHub 精简仓库说明（2026-12-20 更新，含 Q1-R2.1 V1.0 第一轮快照）**：本仓库提交代码、文档、Q1-R2.1 报告、测试、结果 JSON、日志、Q1 候选/正式 5 种子 checkpoint（约 49 MB，含失败模型）与 Q2/Q3 成果；当前共 273 个文件、约 66.0 MB。**不提交生成的图像/帧数据集、`.venv/`、状态/探针缓存或完整本地 release/zip**。Q1 的经验由固定种子在内存中按需渲染，不落盘帧 PNG；模型/结果可由 README 与 `docs/q1_r2_1/` 的复现命令重建。详见 `docs/q1_r2_1/README.md`、`runs/r1/DATA-NOT-INCLUDED.md`、`runs/phase0d/DATA-NOT-INCLUDED.md`。
 
 这是一个**全新项目**，与工作区里原有项目无关。它把两份 V0.1 文档落成可以实际运行、可复现、可被隐藏真值判分的实验系统，并按评审批准进入 Phase 0C 自主表征学习。
 
@@ -36,6 +36,15 @@
 - **测试**：新增 R1 单测 84 项（R3 环境 50、R1 核心 12、registry/资源 22）；全量 **151 项**在 bundled Python 下 OK（skipped=5，为旧 torch 测试），在 `.venv` 下 151 项全部 OK。R2 GPU 训练/R4 实验为实际运行，但不是单测。
 - 完整文档：[Phase 0D-R1 总索引](docs/phase0d_r1/README.md)（六份任务报告链接、状态与失败分析）。结果在 `runs/r1/`；**本轮 R1 未修改旧 0A/0B/0C/0D 报告/结果**。
 
+### Q1-R2.1（V1.0）第一轮（2026-12-20；有限交互预算下的在线自主表示学习）
+
+- **预算严格固定**：train **300 episodes / 2400 真实动作 / 2700 观察**（`Observation_0→Action_0→…` 统一 episode 流；0 语义标签、无外部预训练、无生成帧 PNG）；val 100 集 / test 120 集独立；至少 5 个正式种子 `1101–1105`。所有真实交互、回放、模拟（=0）、人工标签、增强分别计数。
+- **先冻结协议 + 审计可辨识性**：`docs/q1_r2_1/Q1-PROTOCOL.md` 写于训练前；审计显示形状视觉上可辨（监督 oracle-crop MLP/CNN **100%**，全帧 raw 16×16 线性 ~25%），但旧 R3 动作离散 outcome 对四形状全相同，仅 rotate 像素变化不同；Q1 新增 `roll` 交互原语，使四形状产生不同可见位移（circle 6 / diamond 4 / triangle 3 / square 2 px；train 出现 631 次）。
+- **Q1 正式结果：失败（G1–G5 全部 false）**。三个自监督候选在独立验证集都≈随机：S1 TCR / S2 JEPA-roll / S3 SilhouetteRecon 的 base 形状 balanced accuracy 为 27.50 / 26.56 / 29.06%，背景 20.62 / 24.07 / 21.26%；按预注册规则冻结 S3_SIL（min shape 0.2126，微弱领先）。正式 5 种子 Test：**D 在线 base 形状 31.00% [95% CI 25.98–36.02]，background 23.75%、size 23.50%、position 29.00%**；D 颜色 base 33.25%；形状 pair AUROC 0.5017、k-means4 形状 ARI −0.0073；roll 功能未见环境 25.75% vs 置换消融 26.33%（≈随机）；跨条件检索 7.19% vs B raw 11.25%。C 离线同样失败（base 形状 30.62%、颜色 35.63%）；A 手特征+OPAL 100% 仅作人工先验参照。**不能声称 Q1 通过或形成概念。** 按执行书停止本轮架构扩展，失败分析/下一步见报告 §6/§8。
+- **Q3（只在 OPAL 上，独立于 Q1）**：未知 AUROC 0.9948；FPR 4.17%/FNR 1.81%；噪声→新原型误转正 0/261（always 33.48%）；ECE 0.166→0.000055 但 T*=0.25 命中网格边界（退化，部分成功/失败）；EIG 主动 1.914 动作 vs random 2.512，成功率 0.773，与 marginal entropy 打平，未证明 EIG 更优。**未在 Q1/R2 表示上验证**。
+- **Q2（只做多对象经验接口准备）**：24 个多对象 episodes×8 步 + 1 对干预；预算每分支单列；16/16 组合覆盖；**支撑/重力未实现—仅设计**；关系学习未训练、未验收；demo 记录 14/216 观察违反最小间距（已披露）。
+- 完整文档：[Q1-R2.1 索引](docs/q1_r2_1/README.md) · [Q1-R2.1-REPORT](docs/q1_r2_1/Q1-R2.1-REPORT.md) · [Q3-CALIBRATION](docs/q1_r2_1/Q3-CALIBRATION.md) · [Q2-EXPERIENCE-PREP](docs/q1_r2_1/Q2-EXPERIENCE-PREP.md)。结果/checkpoint 在 `runs/q1/`、`runs/q2/`、`runs/q3/`。**本轮新增 Q1/Q2/Q3 测试 59 项（Q1 流 9、Q2 准备 40、Q3 校准 10）；全量测试 210 项在 bundled Python 下 OK（skipped=5），在 `.venv` 下 210 项全部 OK。**
+
 完整细节见 [Phase 0C 任务书](docs/PHASE0C-TASKBOOK.md)（判据在正式训练前冻结）与 [Phase 0C 第一轮实验报告](docs/PHASE0C-REPORT.md)（含逐项通过/失败与失败分析）。
 
 ## 文档地图
@@ -45,6 +54,7 @@
 - [Phase 0C 自动逐项报告](runs/phase0c/seed-20261220/reports/phase0c_report.md) · [JSON](runs/phase0c/seed-20261220/reports/phase0c_report.json) · [判据核算 JSON](runs/phase0c/seed-20261220/reports/phase0c_analysis.json)。
 - **Phase 0D**：[总索引](docs/phase0d/README.md) · [实验协议与实际冻结配置](docs/phase0d/EXPERIMENT-PROTOCOL.md) · [资源基准 RESOURCE-BENCHMARK](docs/phase0d/RESOURCE-BENCHMARK.md) · [在线增量基线 INCREMENTAL-BASELINE](docs/phase0d/INCREMENTAL-BASELINE.md) · [局部更新 LOCAL-UPDATE-REPORT](docs/phase0d/LOCAL-UPDATE-REPORT.md) · [惊奇度调度 SURPRISE-SCHEDULER](docs/phase0d/SURPRISE-SCHEDULER.md) · [主动探索 ACTIVE-LEARNING-REPORT](docs/phase0d/ACTIVE-LEARNING-REPORT.md) · [持续学习 CONTINUAL-LEARNING-REPORT](docs/phase0d/CONTINUAL-LEARNING-REPORT.md)。
 - **Phase 0D-R1（V2.0）**：[总索引与状态](docs/phase0d_r1/README.md) · [R1 基线/资源 BASELINE-REGISTRY](docs/phase0d_r1/BASELINE-REGISTRY.md) · [R2 可学习感知 LEARNABLE-PERCEPTION](docs/phase0d_r1/LEARNABLE-PERCEPTION.md) · [R3 交互环境 INTERACTIVE-ENVIRONMENT](docs/phase0d_r1/INTERACTIVE-ENVIRONMENT.md) · [R4 概念学习 CONCEPT-LEARNING](docs/phase0d_r1/CONCEPT-LEARNING.md) · [R5 惊奇/主动 SURPRISE-ACTIVE-LEARNING](docs/phase0d_r1/SURPRISE-ACTIVE-LEARNING.md) · [R6 经验记忆 EXPERIENCE-MEMORY](docs/phase0d_r1/EXPERIENCE-MEMORY.md)。
+- **Q1-R2.1（V1.0）**：[总索引与失败状态](docs/q1_r2_1/README.md) · [Q1 实验协议](docs/q1_r2_1/Q1-PROTOCOL.md) · [可辨识性审计](docs/q1_r2_1/IDENTIFIABILITY-AUDIT.md) · [统一 episode 经验流](docs/q1_r2_1/EXPERIENCE-STREAM.md) · [Q1-R2.1-REPORT（失败）](docs/q1_r2_1/Q1-R2.1-REPORT.md) · [Q3-CALIBRATION（OPAL）](docs/q1_r2_1/Q3-CALIBRATION.md) · [Q2-EXPERIENCE-PREP（仅准备）](docs/q1_r2_1/Q2-EXPERIENCE-PREP.md)。
 - [独立工程评审](docs/REVIEW-spec-v0.1.md)：两份初始文档的 P0/P1 缺口、可执行建议、需项目方拍板清单（Phase 0A/0B 阶段）。
 - [工程契约与架构（v0.1）](docs/ARCHITECTURE.md)：Phase 0A/0B 的世界规则、动作语义、数据格式、切分、指标口径与隔离边界。
 - [Phase 0A/0B 实验报告](docs/PHASE0-REPORT.md)：手工特征基线的两个种子结果与敏感性观察。

@@ -1,0 +1,434 @@
+{
+  "visual_identifiability": {
+    "base": {
+      "fullframe_16x16_shape_bal_acc": 0.25,
+      "oracle_crop_16x16_shape_bal_acc": 0.5
+    },
+    "position": {
+      "fullframe_16x16_shape_bal_acc": 0.2188,
+      "oracle_crop_16x16_shape_bal_acc": 0.4813
+    },
+    "size": {
+      "fullframe_16x16_shape_bal_acc": 0.2437,
+      "oracle_crop_16x16_shape_bal_acc": 0.5312
+    },
+    "background_novel": {
+      "fullframe_16x16_shape_bal_acc": 0.2313,
+      "oracle_crop_16x16_shape_bal_acc": 0.5
+    },
+    "rotation_20": {
+      "fullframe_16x16_shape_bal_acc": 0.275,
+      "oracle_crop_16x16_shape_bal_acc": 0.3312
+    }
+  },
+  "mask_iou_radius7_center": {
+    "circle_square": 0.8382,
+    "circle_triangle": 0.547,
+    "circle_diamond": 0.8261,
+    "square_triangle": 0.5707,
+    "square_diamond": 0.6973,
+    "triangle_diamond": 0.5082
+  },
+  "behavioral_identifiability": {
+    "rotate": {
+      "circle": {
+        "outcome": "rotated",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 30.0,
+        "changed_pixels": 0
+      },
+      "square": {
+        "outcome": "rotated",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 30.0,
+        "changed_pixels": 52
+      },
+      "triangle": {
+        "outcome": "rotated",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 30.0,
+        "changed_pixels": 74
+      },
+      "diamond": {
+        "outcome": "rotated",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 30.0,
+        "changed_pixels": 40
+      }
+    },
+    "grow": {
+      "circle": {
+        "outcome": "grown",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 1,
+        "dangle": 0.0,
+        "changed_pixels": 48
+      },
+      "square": {
+        "outcome": "grown",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 1,
+        "dangle": 0.0,
+        "changed_pixels": 56
+      },
+      "triangle": {
+        "outcome": "grown",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 1,
+        "dangle": 0.0,
+        "changed_pixels": 40
+      },
+      "diamond": {
+        "outcome": "grown",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 1,
+        "dangle": 0.0,
+        "changed_pixels": 36
+      }
+    },
+    "shrink": {
+      "circle": {
+        "outcome": "shrunk",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": -1,
+        "dangle": 0.0,
+        "changed_pixels": 36
+      },
+      "square": {
+        "outcome": "shrunk",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": -1,
+        "dangle": 0.0,
+        "changed_pixels": 48
+      },
+      "triangle": {
+        "outcome": "shrunk",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": -1,
+        "dangle": 0.0,
+        "changed_pixels": 32
+      },
+      "diamond": {
+        "outcome": "shrunk",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": -1,
+        "dangle": 0.0,
+        "changed_pixels": 32
+      }
+    },
+    "push": {
+      "circle": {
+        "outcome": "busy_holding",
+        "success": false,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "square": {
+        "outcome": "busy_holding",
+        "success": false,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "triangle": {
+        "outcome": "busy_holding",
+        "success": false,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "diamond": {
+        "outcome": "busy_holding",
+        "success": false,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      }
+    },
+    "roll": {
+      "circle": {
+        "outcome": "rolled",
+        "success": true,
+        "dx": 6.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 160
+      },
+      "square": {
+        "outcome": "rolled",
+        "success": true,
+        "dx": 2.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 52
+      },
+      "triangle": {
+        "outcome": "rolled",
+        "success": true,
+        "dx": 3.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 82
+      },
+      "diamond": {
+        "outcome": "rolled",
+        "success": true,
+        "dx": 4.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 120
+      }
+    },
+    "grasp": {
+      "circle": {
+        "outcome": "released",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "square": {
+        "outcome": "released",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "triangle": {
+        "outcome": "released",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "diamond": {
+        "outcome": "released",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      }
+    },
+    "noop": {
+      "circle": {
+        "outcome": "noop",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "square": {
+        "outcome": "noop",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "triangle": {
+        "outcome": "noop",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      },
+      "diamond": {
+        "outcome": "noop",
+        "success": true,
+        "dx": 0.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 0
+      }
+    },
+    "right": {
+      "circle": {
+        "outcome": "moved",
+        "success": true,
+        "dx": 2.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 56
+      },
+      "square": {
+        "outcome": "moved",
+        "success": true,
+        "dx": 2.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 52
+      },
+      "triangle": {
+        "outcome": "moved",
+        "success": true,
+        "dx": 2.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 56
+      },
+      "diamond": {
+        "outcome": "moved",
+        "success": true,
+        "dx": 2.0,
+        "dy": 0.0,
+        "dradius": 0,
+        "dangle": 0.0,
+        "changed_pixels": 64
+      }
+    }
+  },
+  "behavior_summary": {
+    "rotate": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 4,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 52,
+        "triangle": 74,
+        "diamond": 40
+      }
+    },
+    "grow": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 4,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 48,
+        "square": 56,
+        "triangle": 40,
+        "diamond": 36
+      }
+    },
+    "shrink": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 3,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 36,
+        "square": 48,
+        "triangle": 32,
+        "diamond": 32
+      }
+    },
+    "push": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 1,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 0,
+        "triangle": 0,
+        "diamond": 0
+      }
+    },
+    "roll": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 4,
+      "roll_dx": {
+        "circle": 6.0,
+        "square": 2.0,
+        "triangle": 3.0,
+        "diamond": 4.0
+      },
+      "changed_pixels": {
+        "circle": 160,
+        "square": 52,
+        "triangle": 82,
+        "diamond": 120
+      }
+    },
+    "grasp": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 1,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 0,
+        "triangle": 0,
+        "diamond": 0
+      }
+    },
+    "noop": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 1,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 0,
+        "square": 0,
+        "triangle": 0,
+        "diamond": 0
+      }
+    },
+    "right": {
+      "discrete_outcomes_identical_across_shapes": true,
+      "distinct_visible_effect_signatures": 3,
+      "roll_dx": null,
+      "changed_pixels": {
+        "circle": 56,
+        "square": 52,
+        "triangle": 56,
+        "diamond": 64
+      }
+    }
+  },
+  "note": "Supervised oracle-crop classifier is an upper-bound identifiability check, NOT a learner result. Roll is the additive Q1 action primitive introduced after the audit: shape-dependent visible displacement is 6/4/3/2 px for circle/diamond/triangle/square."
+}

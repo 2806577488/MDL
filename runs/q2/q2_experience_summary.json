@@ -1,0 +1,1038 @@
+{
+  "schema": "mdl-q2-experience-prep-demo-v1",
+  "title": "Q2 (P2) multi-object experience preparation demo",
+  "preparation_only": true,
+  "relation_learning_run": false,
+  "relational_learning_claimed": false,
+  "status": "preparation data/interface implemented, run and self-verified; formal relation learning NOT run; not a relation-learning result",
+  "demo": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "n_episodes": 24,
+    "n_steps": 8,
+    "n_objects_rule": "2 or 3 drawn from the scene RNG (n_objects=None)",
+    "generation_defaults": {
+      "layout": "mixed (near/spread per episode)",
+      "backgrounds": [
+        "dark",
+        "slate",
+        "light"
+      ],
+      "bg_change_prob": 0.3,
+      "occluder_prob": 0.5,
+      "full_occlusion_prob": 0.35,
+      "start_attached_prob": 0.2,
+      "near_effector_prob": 0.75,
+      "adjacency_gap_px": 4.0
+    },
+    "pair": {
+      "pair_id": "q2-pair-demo",
+      "branches": [
+        {
+          "name": "push_then_common",
+          "actions": [
+            8,
+            1,
+            2,
+            3,
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "noop_then_common",
+          "actions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "note": "experimenter-specified first action (push vs noop), identical 7 follow-up actions; action selection for random episodes uses only visible holding + RNG"
+    },
+    "frames_written_to_disk": 0,
+    "frames_in_memory_bytes": 4147200,
+    "sensors_in_memory_bytes": 2592,
+    "episodes_serialized_to_disk": 0
+  },
+  "budget_headline": {
+    "independent_episodes": {
+      "episodes": 24,
+      "actions": 192,
+      "initial_observations": 24,
+      "followup_observations": 192,
+      "total_observations": 216,
+      "unique_initial_states": 24
+    },
+    "paired_branches": {
+      "episodes": 2,
+      "actions": 16,
+      "initial_observations": 2,
+      "followup_observations": 16,
+      "total_observations": 18,
+      "unique_initial_states": 1,
+      "n_branches": 2
+    },
+    "combined": {
+      "episodes": 26,
+      "actions": 208,
+      "initial_observations": 26,
+      "followup_observations": 208,
+      "total_observations": 234,
+      "unique_initial_states": 25
+    },
+    "note": "each paired branch is counted as one rollout/episode; its initial + follow-up observations and actions are all counted even though the initial state is shared"
+  },
+  "summary": {
+    "schema": "mdl-q2-summary-v1",
+    "purpose": "Q2 data-preparation summary only; no relational learner was trained or evaluated and this is not a relation-learning result",
+    "coverage_scope": "independent episodes only; paired branches are summarised under 'paired' and counted in budget.paired_branches / budget.combined",
+    "budget": {
+      "episodes": {
+        "episodes": 24,
+        "actions": 192,
+        "initial_observations": 24,
+        "followup_observations": 192,
+        "total_observations": 216,
+        "actions_per_episode": {
+          "min": 8,
+          "max": 8,
+          "histogram": {
+            "8": 24
+          }
+        },
+        "unique_initial_states": 24,
+        "per_episode": [
+          {
+            "episode_id": "q2-ep-0",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-1",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-2",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-3",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-4",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-5",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-6",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-7",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-8",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-9",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-10",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-11",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-12",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-13",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-14",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-15",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-16",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-17",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-18",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-19",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-20",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-21",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-22",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-23",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          }
+        ]
+      },
+      "paired_branches": {
+        "episodes": 2,
+        "actions": 16,
+        "initial_observations": 2,
+        "followup_observations": 16,
+        "total_observations": 18,
+        "actions_per_episode": {
+          "min": 8,
+          "max": 8,
+          "histogram": {
+            "8": 2
+          }
+        },
+        "unique_initial_states": 1,
+        "per_branch": [
+          {
+            "pair_id": "q2-pair-demo",
+            "name": "push_then_common",
+            "episode_id": "q2-pair-demo:push_then_common",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "pair_id": "q2-pair-demo",
+            "name": "noop_then_common",
+            "episode_id": "q2-pair-demo:noop_then_common",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          }
+        ],
+        "n_branches": 2,
+        "accounting": "every branch is one independently executed rollout; its initial and follow-up observations and actions are all counted"
+      },
+      "combined": {
+        "episodes": 26,
+        "actions": 208,
+        "initial_observations": 26,
+        "followup_observations": 208,
+        "total_observations": 234,
+        "actions_per_episode": {
+          "min": 8,
+          "max": 8,
+          "histogram": {
+            "8": 26
+          }
+        },
+        "unique_initial_states": 25,
+        "per_episode": [
+          {
+            "episode_id": "q2-ep-0",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-1",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-2",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-3",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-4",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-5",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-6",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-7",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-8",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-9",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-10",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-11",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-12",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-13",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-14",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-15",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-16",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-17",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-18",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-19",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-20",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-21",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-22",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-ep-23",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-pair-demo:push_then_common",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          },
+          {
+            "episode_id": "q2-pair-demo:noop_then_common",
+            "episodes": 1,
+            "actions": 8,
+            "initial_observations": 1,
+            "followup_observations": 8,
+            "total_observations": 9
+          }
+        ]
+      }
+    },
+    "actions": {
+      "count": 192,
+      "action_counts": {
+        "noop": 13,
+        "left": 12,
+        "right": 12,
+        "up": 11,
+        "down": 13,
+        "grasp": 67,
+        "grow": 12,
+        "shrink": 7,
+        "push": 32,
+        "rotate": 13
+      },
+      "outcome_counts": {
+        "attached": 16,
+        "blocked": 9,
+        "busy_holding": 3,
+        "grown": 6,
+        "missed": 62,
+        "moved": 55,
+        "no_object_held": 5,
+        "noop": 13,
+        "released": 9,
+        "rotated": 8,
+        "shrunk": 6
+      },
+      "outcome_by_action": {
+        "noop": {
+          "noop": 13
+        },
+        "left": {
+          "moved": 12
+        },
+        "right": {
+          "moved": 12
+        },
+        "up": {
+          "moved": 11
+        },
+        "down": {
+          "moved": 13
+        },
+        "grasp": {
+          "attached": 16,
+          "missed": 42,
+          "released": 9
+        },
+        "grow": {
+          "blocked": 6,
+          "grown": 6
+        },
+        "shrink": {
+          "blocked": 1,
+          "shrunk": 6
+        },
+        "push": {
+          "blocked": 2,
+          "busy_holding": 3,
+          "missed": 20,
+          "moved": 7
+        },
+        "rotate": {
+          "no_object_held": 5,
+          "rotated": 8
+        }
+      },
+      "success_count": 113,
+      "failure_count": 79,
+      "success_rate": 0.588542
+    },
+    "objects": {
+      "total_initial_objects": 59,
+      "n_objects_initial_counts": {
+        "2": 13,
+        "3": 11
+      },
+      "shape_counts": {
+        "circle": 17,
+        "square": 15,
+        "triangle": 15,
+        "diamond": 12
+      },
+      "color_counts": {
+        "red": 14,
+        "blue": 20,
+        "green": 11,
+        "yellow": 14
+      },
+      "combo_counts": {
+        "circle|red": 5,
+        "circle|blue": 6,
+        "circle|green": 3,
+        "circle|yellow": 3,
+        "square|red": 2,
+        "square|blue": 7,
+        "square|green": 3,
+        "square|yellow": 3,
+        "triangle|red": 5,
+        "triangle|blue": 5,
+        "triangle|green": 1,
+        "triangle|yellow": 4,
+        "diamond|red": 2,
+        "diamond|blue": 2,
+        "diamond|green": 4,
+        "diamond|yellow": 4
+      },
+      "radii_counts": {
+        "5": 20,
+        "7": 18,
+        "9": 21
+      },
+      "angles_counts": {
+        "0.0": 27,
+        "30.0": 32
+      },
+      "distinct_combos": 16,
+      "n_standard_combos": 16,
+      "standard_combos_missing": [],
+      "layouts": {
+        "near": 7,
+        "spread": 17
+      }
+    },
+    "relations": {
+      "basis": "oracle-only; adjacent = extent gap <= 4 px geometric proxy (World.relation_truth); NOT physical contact/force; effector contact = reach <= radius + 2.5 px",
+      "object_pair_observations": 414,
+      "adjacent_pair_observations": 79,
+      "episodes_with_adjacent_pair": 7,
+      "episodes_with_contact_onset": 2,
+      "episodes_with_separation": 4,
+      "pair_event_counts": {
+        "contact_onset": 2,
+        "separation": 4,
+        "contact_persisted": 67,
+        "remained_separated": 295
+      },
+      "effector_contact_observations": 117,
+      "holding_observations": 82,
+      "effector_event_counts": {
+        "contact_onset": 0,
+        "separation": 8,
+        "contact_persisted": 99,
+        "remained_separated": 365
+      },
+      "left_right_counts": {
+        "left": 225,
+        "right": 189
+      },
+      "above_below_counts": {
+        "above": 244,
+        "below": 170
+      },
+      "state_valid_observations": 202,
+      "state_invalid_observations": 14,
+      "episodes_with_invalid_state": 4
+    },
+    "occlusion": {
+      "episodes_with_occlusion": 12,
+      "occluder_added_events": 12,
+      "occluder_removed_events": 12,
+      "occluded_object_observations": 31,
+      "partially_occluded_object_observations": 18,
+      "fully_occluded_object_observations": 13,
+      "episodes_with_fully_occluded_object": 6,
+      "max_occluded_fraction": 1.0
+    },
+    "external": {
+      "background_changes": 49,
+      "episodes_with_background_change": 22,
+      "background_observations": {
+        "dark": 60,
+        "light": 71,
+        "slate": 85
+      }
+    },
+    "paired": {
+      "n_pairs": 1,
+      "n_branches": 2,
+      "pairs_with_frame_divergence": 1,
+      "pairs_with_relation_divergence": 1,
+      "entries": [
+        {
+          "pair_id": "q2-pair-demo",
+          "branch_names": [
+            "push_then_common",
+            "noop_then_common"
+          ],
+          "n_branches": 2,
+          "first_actions": [
+            8,
+            0
+          ],
+          "first_actions_differ": true,
+          "initial_frames_identical": true,
+          "initial_sensors_identical": true,
+          "initial_states_identical": true,
+          "initial_truths_identical": true,
+          "frame_divergence_counts_by_step": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "relation_divergence_counts_by_step": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "any_frame_divergence": true,
+          "any_relation_divergence": true
+        }
+      ]
+    }
+  },
+  "pair_demo": {
+    "pair_id": "q2-pair-demo",
+    "controlled_scene": "make_controlled_pair_env(): circle(red,r5)@(31.75,40), square(blue,r5)@(48.25,40), effector@(41.25,40); extent gap 3.5 px (adjacent), legal placement",
+    "branches": [
+      {
+        "name": "push_then_common",
+        "actions": [
+          8,
+          1,
+          2,
+          3,
+          4,
+          0,
+          0,
+          0
+        ],
+        "budget": {
+          "pair_id": "q2-pair-demo",
+          "name": "push_then_common",
+          "episode_id": "q2-pair-demo:push_then_common",
+          "episodes": 1,
+          "actions": 8,
+          "initial_observations": 1,
+          "followup_observations": 8,
+          "total_observations": 9
+        },
+        "first_action_visible_event": {
+          "action_id": 8,
+          "action_name": "push",
+          "outcome": "moved",
+          "success": true,
+          "step_index": 0,
+          "effector_delta": [
+            0.0,
+            0.0
+          ],
+          "holding_before": false,
+          "holding_after": false,
+          "push": {
+            "result": "moved",
+            "dx": 4.0,
+            "dy": 0.0
+          }
+        },
+        "adjacent_at_observation_0": true,
+        "adjacent_at_observation_1": false,
+        "extent_gap_px_at_observation_1": 7.5,
+        "step0_relation_event": "separation",
+        "step0_attribution_moved": [
+          {
+            "track_id": 2,
+            "dx_px": 4.0,
+            "dy_px": 0.0,
+            "distance_px": 4.0
+          }
+        ]
+      },
+      {
+        "name": "noop_then_common",
+        "actions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          0,
+          0
+        ],
+        "budget": {
+          "pair_id": "q2-pair-demo",
+          "name": "noop_then_common",
+          "episode_id": "q2-pair-demo:noop_then_common",
+          "episodes": 1,
+          "actions": 8,
+          "initial_observations": 1,
+          "followup_observations": 8,
+          "total_observations": 9
+        },
+        "first_action_visible_event": {
+          "action_id": 0,
+          "action_name": "noop",
+          "outcome": "noop",
+          "success": true,
+          "step_index": 0,
+          "effector_delta": [
+            0.0,
+            0.0
+          ],
+          "holding_before": false,
+          "holding_after": false
+        },
+        "adjacent_at_observation_0": true,
+        "adjacent_at_observation_1": true,
+        "extent_gap_px_at_observation_1": 3.5,
+        "step0_relation_event": "contact_persisted",
+        "step0_attribution_moved": []
+      }
+    ],
+    "initial_frames_identical": true,
+    "initial_sensors_identical": true,
+    "initial_states_identical": true,
+    "initial_truths_identical": true,
+    "first_actions_differ": true,
+    "frame_divergence_counts_by_step": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1
+    },
+    "relation_divergence_counts_by_step": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1
+    },
+    "obs1_frame_diff_pixels": 72,
+    "obs1_sensor_diff": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "verification": {
+    "all_ok": true,
+    "determinism": {
+      "ok": true,
+      "episodes_checked": 24,
+      "episodes_identical": 24,
+      "pair_checked": 1,
+      "pair_identical": true,
+      "fields_compared": [
+        "frames",
+        "sensors",
+        "actions",
+        "events",
+        "backgrounds",
+        "background_rgb",
+        "external_changes",
+        "oracle"
+      ]
+    },
+    "replay": {
+      "ok": true,
+      "episodes_checked": 24,
+      "episodes_ok": 24,
+      "observations_checked": 216,
+      "transitions_checked": 192,
+      "pair_ok": true,
+      "pair_observations_checked": 18,
+      "pair_transitions_checked": 16
+    },
+    "serialization_roundtrip": {
+      "ok": true,
+      "episodes_roundtrip_replay_ok": 24,
+      "episodes_checked": 24,
+      "pair_roundtrip_replay_ok": true
+    },
+    "oracle_isolation": {
+      "ok": true,
+      "episodes_checked": 24,
+      "pair_objects_checked": 3,
+      "oracle_sidecars_present": 27,
+      "violations": []
+    },
+    "rendering_and_actions": {
+      "ok": true,
+      "episodes_all_initial_objects_visible_in_frame0": 24,
+      "episodes_checked": 24,
+      "transitions_with_frame_change": 100,
+      "transitions_with_oracle_object_motion": 53,
+      "push_outcomes": {
+        "blocked": 2,
+        "busy_holding": 3,
+        "missed": 20,
+        "moved": 7
+      },
+      "grasp_outcomes": {
+        "attached": 16,
+        "missed": 42,
+        "released": 9
+      },
+      "push_moved_events": 7,
+      "grasp_attached_events": 16,
+      "failure_events": 79,
+      "pair_initial_frames_identical": true,
+      "pair_obs1_frame_diff_pixels": 72,
+      "pair_relation_divergence": true,
+      "ok_basis": "all initial objects rendered; >0 real frame/object changes; paired branches identical at t0 and differ in frame+relation after the first action; push branch separates adjacent objects while noop persists"
+    },
+    "budget": {
+      "ok": true,
+      "combined_equals_independent_plus_paired": true
+    }
+  },
+  "limitations": [
+    "No gravity, support, stacking or support-from-occluder physics exists in this 2D world; support/being-supported is NOT implemented (design only, needs environment extension).",
+    "No object-object collision response, contact force, object-object pushing or occlusion-as-support exists; only effector-object reach contact, grasp/release, carry, push, grow/shrink and rotate are real.",
+    "'contact'/'separation' are geometric proxies: object-object 'adjacent' = extent gap <= 4 px (World.relation_truth), effector 'contact' = centre distance <= radius + 2.5 px; they are not force feedback.",
+    "World carry does not collision-check against other objects; min-gap violations are real recorded world outcomes (oracle state_valid=false) and are counted, not hidden or repaired.",
+    "Paired rollouts copy one initial state but each branch's initial and follow-up observations/actions are counted as real budget; copies are not free.",
+    "No relational learner was trained or evaluated; no relation/causal learning claim is made; Q1 pass/fail is a separate gate not evaluated by this script.",
+    "The angle/position/occlusion truth, attribution and object identities are oracle-only; learner_view drops them."
+  ],
+  "reproduce": {
+    "cwd": "MDL",
+    "demo": "python tools/q2_experience_prep.py",
+    "tests": "python -m unittest tests.test_q2_experience_prep -v",
+    "note": "use the bundled Python (numpy + Pillow, no torch needed); Q2 data is separate from the Q1 single-object budget"
+  }
+}

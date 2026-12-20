@@ -1,0 +1,66 @@
+"""Q2 (P2): multi-object experience preparation for future relational learning.
+
+PREPARATION ONLY: this package builds data and oracle-only relation truth on
+top of the unchanged ``mdl.world`` / ``mdl.r1.env`` environment.  It contains no
+relational learner and no relation-learning result.
+"""
+
+from .multi_experience import (
+    ADJACENCY_GAP_PX,
+    DEFAULT_BACKGROUNDS,
+    OCCLUDER_RGB,
+    Q2_LEARNER_KEYS,
+    Q2_ORACLE_SCHEMA,
+    Q2_PAIRED_SCHEMA,
+    Q2_SCHEMA,
+    attribution_from_truth,
+    check_episode_consistency,
+    check_pair_consistency,
+    episode_budget,
+    episode_from_serializable,
+    episode_to_serializable,
+    generate_multi_episode,
+    learner_view,
+    make_controlled_pair_env,
+    make_multi_object_env,
+    occlusion_truth,
+    paired_budget,
+    paired_from_serializable,
+    paired_intervention,
+    relation_transition_events,
+    relation_truth,
+    run_paired_intervention,
+    summarize_episodes,
+    to_jsonable,
+    visible_event,
+)
+
+__all__ = [
+    "ADJACENCY_GAP_PX",
+    "DEFAULT_BACKGROUNDS",
+    "OCCLUDER_RGB",
+    "Q2_LEARNER_KEYS",
+    "Q2_ORACLE_SCHEMA",
+    "Q2_PAIRED_SCHEMA",
+    "Q2_SCHEMA",
+    "attribution_from_truth",
+    "check_episode_consistency",
+    "check_pair_consistency",
+    "episode_budget",
+    "episode_from_serializable",
+    "episode_to_serializable",
+    "generate_multi_episode",
+    "learner_view",
+    "make_controlled_pair_env",
+    "make_multi_object_env",
+    "occlusion_truth",
+    "paired_budget",
+    "paired_from_serializable",
+    "paired_intervention",
+    "relation_transition_events",
+    "relation_truth",
+    "run_paired_intervention",
+    "summarize_episodes",
+    "to_jsonable",
+    "visible_event",
+]
