@@ -1,0 +1,15 @@
+{
+  "summary_files_byte_equal_after_regeneration": {
+    "summary/summary.json": true,
+    "summary/summary.csv": true,
+    "summary/paired_bootstrap.json": true,
+    "summary/event_breakdown.json": true,
+    "summary/ambiguity_report.json": true
+  },
+  "per_seed_and_stage_a_normalized_equal": {
+    "dev/stage_a_audit.json": true,
+    "dev/seed-2601/metrics.json": true,
+    "dev/seed-2602/metrics.json": true
+  },
+  "note": "Summary files reproduce byte-identically after clean-clone prepare/run/evaluate; committed per-seed/stage-a files differ only in absolute checkpoint paths/timing (normalized equal). Restoring clone gives clean status; CRLF checkout alone can make committed text hashes differ."
+}
