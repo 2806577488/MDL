@@ -1,0 +1,1577 @@
+{
+  "format": "mdl-q1-r2.2-baseline-retrain-v1",
+  "candidate": "S3_SIL",
+  "mode": "online_3steps_per_episode_900_total",
+  "n_train_episodes": 300,
+  "seeds": {
+    "1101": {
+      "seed": 1101,
+      "train_summary": {
+        "mode": "online",
+        "steps": 900,
+        "steps_per_episode": 3,
+        "episodes_seen": 300,
+        "replay_samples": 57600,
+        "simulated_experiences": 0,
+        "elapsed_sec": 16.692,
+        "candidate": "S3_SIL",
+        "params_encoder": 494336
+      },
+      "elapsed_eval_sec": 17.042,
+      "metrics": {
+        "n_fit_labels": 160,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "shape_ba": 0.5,
+            "color_ba": 0.6687,
+            "both_ba": 0.35,
+            "roll_ba": 0.5,
+            "knn_color_ba": 0.5938,
+            "knn_shape_ba": 0.5062,
+            "retrieval_combo_top1": 1.0,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.575,
+            "heldout_color_ba": 0.725,
+            "heldout_both_ba": 0.425
+          },
+          "base": {
+            "n": 160,
+            "shape_ba": 0.2938,
+            "color_ba": 0.325,
+            "both_ba": 0.075,
+            "roll_ba": 0.2938,
+            "knn_color_ba": 0.3125,
+            "knn_shape_ba": 0.2938,
+            "retrieval_combo_top1": 0.0875,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.3,
+            "heldout_both_ba": 0.075
+          },
+          "position": {
+            "n": 160,
+            "shape_ba": 0.275,
+            "color_ba": 0.4125,
+            "both_ba": 0.0938,
+            "roll_ba": 0.275,
+            "knn_color_ba": 0.4437,
+            "knn_shape_ba": 0.2687,
+            "retrieval_combo_top1": 0.075,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.375,
+            "heldout_color_ba": 0.375,
+            "heldout_both_ba": 0.175
+          },
+          "size": {
+            "n": 160,
+            "shape_ba": 0.25,
+            "color_ba": 0.4062,
+            "both_ba": 0.1188,
+            "roll_ba": 0.25,
+            "knn_color_ba": 0.3813,
+            "knn_shape_ba": 0.2687,
+            "retrieval_combo_top1": 0.15,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.35,
+            "heldout_color_ba": 0.375,
+            "heldout_both_ba": 0.15
+          },
+          "rotation": {
+            "n": 160,
+            "shape_ba": 0.2625,
+            "color_ba": 0.3688,
+            "both_ba": 0.1125,
+            "roll_ba": 0.2625,
+            "knn_color_ba": 0.35,
+            "knn_shape_ba": 0.3,
+            "retrieval_combo_top1": 0.1,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.325,
+            "heldout_both_ba": 0.075
+          },
+          "background": {
+            "n": 160,
+            "shape_ba": 0.2812,
+            "color_ba": 0.2687,
+            "both_ba": 0.1,
+            "roll_ba": 0.2812,
+            "knn_color_ba": 0.225,
+            "knn_shape_ba": 0.225,
+            "retrieval_combo_top1": 0.0563,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.25,
+            "heldout_color_ba": 0.25,
+            "heldout_both_ba": 0.05
+          },
+          "background_unseen": {
+            "n": 160,
+            "shape_ba": 0.2688,
+            "color_ba": 0.25,
+            "both_ba": 0.0813,
+            "roll_ba": 0.2687,
+            "knn_color_ba": 0.2438,
+            "knn_shape_ba": 0.2812,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.325,
+            "heldout_color_ba": 0.3,
+            "heldout_both_ba": 0.075
+          },
+          "noise": {
+            "n": 160,
+            "shape_ba": 0.1938,
+            "color_ba": 0.375,
+            "both_ba": 0.0437,
+            "roll_ba": 0.1938,
+            "knn_color_ba": 0.4062,
+            "knn_shape_ba": 0.2375,
+            "retrieval_combo_top1": 0.0563,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.225,
+            "heldout_color_ba": 0.5,
+            "heldout_both_ba": 0.05
+          },
+          "occlusion": {
+            "n": 160,
+            "shape_ba": 0.1875,
+            "color_ba": 0.4562,
+            "both_ba": 0.075,
+            "roll_ba": 0.1875,
+            "knn_color_ba": 0.3875,
+            "knn_shape_ba": 0.2438,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.525,
+            "heldout_both_ba": 0.15
+          },
+          "episode_test": {
+            "n": 1080,
+            "shape_ba": 0.2613,
+            "color_ba": 0.3115,
+            "both_ba": 0.0885,
+            "roll_ba": 0.2613,
+            "knn_color_ba": 0.2986,
+            "knn_shape_ba": 0.2024,
+            "retrieval_combo_top1": 0.0602,
+            "heldout_n": 288,
+            "heldout_shape_ba": 0.2037,
+            "heldout_color_ba": 0.2512,
+            "heldout_both_ba": 0.066
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.4409,
+          "effective_rank_probe_fit": 7.122
+        },
+        "geometry": {
+          "shape_same_med": 0.1919,
+          "shape_diff_med": 0.1918,
+          "color_same_med": 0.1899,
+          "color_diff_med": 0.1923,
+          "combo_same_med": 0.196,
+          "combo_diff_med": 0.1915,
+          "shape_auroc_score_-cos": 0.5011,
+          "color_auroc_score_-cos": 0.521,
+          "kmeans4_shape_ari": -0.007,
+          "kmeans4_shape_nmi": 0.0116,
+          "kmeans4_color_ari": 0.0257,
+          "kmeans4_color_nmi": 0.0859
+        }
+      },
+      "roll_feature_shuffle": {
+        "background_unseen": 0.2313,
+        "size": 0.2188,
+        "position": 0.2188,
+        "mean": 0.223
+      },
+      "saved_metrics_comparison": {
+        "max_abs_diff": 0.25,
+        "n_different_gt_1e-4": 91,
+        "differences": [
+          [
+            "probe_fit",
+            "shape_ba",
+            0.5437,
+            0.5
+          ],
+          [
+            "probe_fit",
+            "color_ba",
+            0.7063,
+            0.6687
+          ],
+          [
+            "probe_fit",
+            "both_ba",
+            0.4,
+            0.35
+          ],
+          [
+            "probe_fit",
+            "roll_ba",
+            0.5437,
+            0.5
+          ],
+          [
+            "probe_fit",
+            "knn_color_ba",
+            0.5813,
+            0.5938
+          ],
+          [
+            "probe_fit",
+            "heldout_shape_ba",
+            0.65,
+            0.575
+          ],
+          [
+            "probe_fit",
+            "heldout_both_ba",
+            0.5,
+            0.425
+          ],
+          [
+            "base",
+            "shape_ba",
+            0.3187,
+            0.2938
+          ],
+          [
+            "base",
+            "color_ba",
+            0.3688,
+            0.325
+          ],
+          [
+            "base",
+            "both_ba",
+            0.1437,
+            0.075
+          ],
+          [
+            "base",
+            "roll_ba",
+            0.3187,
+            0.2938
+          ],
+          [
+            "base",
+            "knn_color_ba",
+            0.3375,
+            0.3125
+          ],
+          [
+            "base",
+            "retrieval_combo_top1",
+            0.1125,
+            0.0875
+          ],
+          [
+            "base",
+            "heldout_both_ba",
+            0.1,
+            0.075
+          ],
+          [
+            "position",
+            "shape_ba",
+            0.325,
+            0.275
+          ],
+          [
+            "position",
+            "color_ba",
+            0.3375,
+            0.4125
+          ],
+          [
+            "position",
+            "both_ba",
+            0.0813,
+            0.0938
+          ],
+          [
+            "position",
+            "roll_ba",
+            0.325,
+            0.275
+          ],
+          [
+            "position",
+            "knn_color_ba",
+            0.3937,
+            0.4437
+          ],
+          [
+            "position",
+            "knn_shape_ba",
+            0.3312,
+            0.2687
+          ]
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_2\\baseline_retrain_checkpoints\\seed-1101.pt"
+    },
+    "1102": {
+      "seed": 1102,
+      "train_summary": {
+        "mode": "online",
+        "steps": 900,
+        "steps_per_episode": 3,
+        "episodes_seen": 300,
+        "replay_samples": 57600,
+        "simulated_experiences": 0,
+        "elapsed_sec": 13.346,
+        "candidate": "S3_SIL",
+        "params_encoder": 494336
+      },
+      "elapsed_eval_sec": 13.673,
+      "metrics": {
+        "n_fit_labels": 160,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "shape_ba": 0.55,
+            "color_ba": 0.675,
+            "both_ba": 0.3438,
+            "roll_ba": 0.55,
+            "knn_color_ba": 0.5938,
+            "knn_shape_ba": 0.5,
+            "retrieval_combo_top1": 1.0,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.475,
+            "heldout_color_ba": 0.725,
+            "heldout_both_ba": 0.3
+          },
+          "base": {
+            "n": 160,
+            "shape_ba": 0.2438,
+            "color_ba": 0.3437,
+            "both_ba": 0.0938,
+            "roll_ba": 0.2437,
+            "knn_color_ba": 0.2875,
+            "knn_shape_ba": 0.2625,
+            "retrieval_combo_top1": 0.0938,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.2,
+            "heldout_color_ba": 0.35,
+            "heldout_both_ba": 0.025
+          },
+          "position": {
+            "n": 160,
+            "shape_ba": 0.2938,
+            "color_ba": 0.35,
+            "both_ba": 0.0812,
+            "roll_ba": 0.2938,
+            "knn_color_ba": 0.3937,
+            "knn_shape_ba": 0.2875,
+            "retrieval_combo_top1": 0.0938,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.45,
+            "heldout_color_ba": 0.325,
+            "heldout_both_ba": 0.125
+          },
+          "size": {
+            "n": 160,
+            "shape_ba": 0.25,
+            "color_ba": 0.4,
+            "both_ba": 0.1,
+            "roll_ba": 0.25,
+            "knn_color_ba": 0.3563,
+            "knn_shape_ba": 0.2437,
+            "retrieval_combo_top1": 0.1,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.35,
+            "heldout_color_ba": 0.475,
+            "heldout_both_ba": 0.1
+          },
+          "rotation": {
+            "n": 160,
+            "shape_ba": 0.2562,
+            "color_ba": 0.3937,
+            "both_ba": 0.1062,
+            "roll_ba": 0.2562,
+            "knn_color_ba": 0.3188,
+            "knn_shape_ba": 0.3312,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.225,
+            "heldout_color_ba": 0.375,
+            "heldout_both_ba": 0.05
+          },
+          "background": {
+            "n": 160,
+            "shape_ba": 0.2188,
+            "color_ba": 0.1438,
+            "both_ba": 0.0312,
+            "roll_ba": 0.2188,
+            "knn_color_ba": 0.1813,
+            "knn_shape_ba": 0.2188,
+            "retrieval_combo_top1": 0.025,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.175,
+            "heldout_both_ba": 0.025
+          },
+          "background_unseen": {
+            "n": 160,
+            "shape_ba": 0.2625,
+            "color_ba": 0.4125,
+            "both_ba": 0.1062,
+            "roll_ba": 0.2625,
+            "knn_color_ba": 0.2875,
+            "knn_shape_ba": 0.275,
+            "retrieval_combo_top1": 0.0437,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.3,
+            "heldout_color_ba": 0.5,
+            "heldout_both_ba": 0.25
+          },
+          "noise": {
+            "n": 160,
+            "shape_ba": 0.225,
+            "color_ba": 0.3937,
+            "both_ba": 0.075,
+            "roll_ba": 0.225,
+            "knn_color_ba": 0.3688,
+            "knn_shape_ba": 0.225,
+            "retrieval_combo_top1": 0.1062,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.3,
+            "heldout_color_ba": 0.45,
+            "heldout_both_ba": 0.075
+          },
+          "occlusion": {
+            "n": 160,
+            "shape_ba": 0.2375,
+            "color_ba": 0.3625,
+            "both_ba": 0.0688,
+            "roll_ba": 0.2375,
+            "knn_color_ba": 0.3375,
+            "knn_shape_ba": 0.275,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.325,
+            "heldout_color_ba": 0.45,
+            "heldout_both_ba": 0.075
+          },
+          "episode_test": {
+            "n": 1080,
+            "shape_ba": 0.2354,
+            "color_ba": 0.2845,
+            "both_ba": 0.0621,
+            "roll_ba": 0.2354,
+            "knn_color_ba": 0.299,
+            "knn_shape_ba": 0.2181,
+            "retrieval_combo_top1": 0.0796,
+            "heldout_n": 288,
+            "heldout_shape_ba": 0.1748,
+            "heldout_color_ba": 0.2164,
+            "heldout_both_ba": 0.0185
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.425,
+          "effective_rank_probe_fit": 7.362
+        },
+        "geometry": {
+          "shape_same_med": 0.1849,
+          "shape_diff_med": 0.1859,
+          "color_same_med": 0.1842,
+          "color_diff_med": 0.1859,
+          "combo_same_med": 0.1884,
+          "combo_diff_med": 0.1855,
+          "shape_auroc_score_-cos": 0.5018,
+          "color_auroc_score_-cos": 0.509,
+          "kmeans4_shape_ari": -0.0083,
+          "kmeans4_shape_nmi": 0.0107,
+          "kmeans4_color_ari": 0.0052,
+          "kmeans4_color_nmi": 0.0245
+        }
+      },
+      "roll_feature_shuffle": {
+        "background_unseen": 0.3375,
+        "size": 0.2625,
+        "position": 0.2687,
+        "mean": 0.2896
+      },
+      "saved_metrics_comparison": {
+        "max_abs_diff": 0.2,
+        "n_different_gt_1e-4": 94,
+        "differences": [
+          [
+            "probe_fit",
+            "shape_ba",
+            0.5813,
+            0.55
+          ],
+          [
+            "probe_fit",
+            "color_ba",
+            0.65,
+            0.675
+          ],
+          [
+            "probe_fit",
+            "both_ba",
+            0.3625,
+            0.3438
+          ],
+          [
+            "probe_fit",
+            "roll_ba",
+            0.5813,
+            0.55
+          ],
+          [
+            "probe_fit",
+            "knn_color_ba",
+            0.575,
+            0.5938
+          ],
+          [
+            "probe_fit",
+            "knn_shape_ba",
+            0.5125,
+            0.5
+          ],
+          [
+            "probe_fit",
+            "heldout_shape_ba",
+            0.55,
+            0.475
+          ],
+          [
+            "probe_fit",
+            "heldout_color_ba",
+            0.7,
+            0.725
+          ],
+          [
+            "probe_fit",
+            "heldout_both_ba",
+            0.4,
+            0.3
+          ],
+          [
+            "base",
+            "shape_ba",
+            0.2687,
+            0.2438
+          ],
+          [
+            "base",
+            "color_ba",
+            0.3688,
+            0.3437
+          ],
+          [
+            "base",
+            "both_ba",
+            0.0875,
+            0.0938
+          ],
+          [
+            "base",
+            "roll_ba",
+            0.2687,
+            0.2437
+          ],
+          [
+            "base",
+            "knn_color_ba",
+            0.3063,
+            0.2875
+          ],
+          [
+            "base",
+            "knn_shape_ba",
+            0.275,
+            0.2625
+          ],
+          [
+            "base",
+            "retrieval_combo_top1",
+            0.0688,
+            0.0938
+          ],
+          [
+            "base",
+            "heldout_shape_ba",
+            0.25,
+            0.2
+          ],
+          [
+            "base",
+            "heldout_both_ba",
+            0.05,
+            0.025
+          ],
+          [
+            "position",
+            "shape_ba",
+            0.3188,
+            0.2938
+          ],
+          [
+            "position",
+            "color_ba",
+            0.4,
+            0.35
+          ]
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_2\\baseline_retrain_checkpoints\\seed-1102.pt"
+    },
+    "1103": {
+      "seed": 1103,
+      "train_summary": {
+        "mode": "online",
+        "steps": 900,
+        "steps_per_episode": 3,
+        "episodes_seen": 300,
+        "replay_samples": 57600,
+        "simulated_experiences": 0,
+        "elapsed_sec": 13.374,
+        "candidate": "S3_SIL",
+        "params_encoder": 494336
+      },
+      "elapsed_eval_sec": 13.76,
+      "metrics": {
+        "n_fit_labels": 160,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "shape_ba": 0.4313,
+            "color_ba": 0.6813,
+            "both_ba": 0.2875,
+            "roll_ba": 0.4312,
+            "knn_color_ba": 0.6062,
+            "knn_shape_ba": 0.475,
+            "retrieval_combo_top1": 1.0,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.475,
+            "heldout_color_ba": 0.675,
+            "heldout_both_ba": 0.3
+          },
+          "base": {
+            "n": 160,
+            "shape_ba": 0.2687,
+            "color_ba": 0.3625,
+            "both_ba": 0.0875,
+            "roll_ba": 0.2687,
+            "knn_color_ba": 0.3562,
+            "knn_shape_ba": 0.3187,
+            "retrieval_combo_top1": 0.1062,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.25,
+            "heldout_color_ba": 0.325,
+            "heldout_both_ba": 0.1
+          },
+          "position": {
+            "n": 160,
+            "shape_ba": 0.275,
+            "color_ba": 0.3938,
+            "both_ba": 0.0875,
+            "roll_ba": 0.275,
+            "knn_color_ba": 0.4688,
+            "knn_shape_ba": 0.3,
+            "retrieval_combo_top1": 0.0688,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.375,
+            "heldout_color_ba": 0.3,
+            "heldout_both_ba": 0.1
+          },
+          "size": {
+            "n": 160,
+            "shape_ba": 0.1938,
+            "color_ba": 0.4437,
+            "both_ba": 0.075,
+            "roll_ba": 0.1937,
+            "knn_color_ba": 0.3938,
+            "knn_shape_ba": 0.25,
+            "retrieval_combo_top1": 0.125,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.3,
+            "heldout_color_ba": 0.5,
+            "heldout_both_ba": 0.125
+          },
+          "rotation": {
+            "n": 160,
+            "shape_ba": 0.2063,
+            "color_ba": 0.4375,
+            "both_ba": 0.0938,
+            "roll_ba": 0.2062,
+            "knn_color_ba": 0.3812,
+            "knn_shape_ba": 0.2375,
+            "retrieval_combo_top1": 0.0938,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.225,
+            "heldout_color_ba": 0.425,
+            "heldout_both_ba": 0.075
+          },
+          "background": {
+            "n": 160,
+            "shape_ba": 0.2313,
+            "color_ba": 0.2687,
+            "both_ba": 0.075,
+            "roll_ba": 0.2312,
+            "knn_color_ba": 0.275,
+            "knn_shape_ba": 0.25,
+            "retrieval_combo_top1": 0.0625,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.225,
+            "heldout_color_ba": 0.2,
+            "heldout_both_ba": 0.025
+          },
+          "background_unseen": {
+            "n": 160,
+            "shape_ba": 0.2188,
+            "color_ba": 0.475,
+            "both_ba": 0.1188,
+            "roll_ba": 0.2188,
+            "knn_color_ba": 0.4562,
+            "knn_shape_ba": 0.3187,
+            "retrieval_combo_top1": 0.1313,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.2,
+            "heldout_color_ba": 0.55,
+            "heldout_both_ba": 0.1
+          },
+          "noise": {
+            "n": 160,
+            "shape_ba": 0.2188,
+            "color_ba": 0.4,
+            "both_ba": 0.0813,
+            "roll_ba": 0.2188,
+            "knn_color_ba": 0.3688,
+            "knn_shape_ba": 0.25,
+            "retrieval_combo_top1": 0.1062,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.3,
+            "heldout_color_ba": 0.45,
+            "heldout_both_ba": 0.125
+          },
+          "occlusion": {
+            "n": 160,
+            "shape_ba": 0.2062,
+            "color_ba": 0.3875,
+            "both_ba": 0.05,
+            "roll_ba": 0.2063,
+            "knn_color_ba": 0.3438,
+            "knn_shape_ba": 0.2313,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.375,
+            "heldout_both_ba": 0.1
+          },
+          "episode_test": {
+            "n": 1080,
+            "shape_ba": 0.2658,
+            "color_ba": 0.3605,
+            "both_ba": 0.0949,
+            "roll_ba": 0.2658,
+            "knn_color_ba": 0.2949,
+            "knn_shape_ba": 0.2263,
+            "retrieval_combo_top1": 0.063,
+            "heldout_n": 288,
+            "heldout_shape_ba": 0.2292,
+            "heldout_color_ba": 0.36,
+            "heldout_both_ba": 0.1053
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.3904,
+          "effective_rank_probe_fit": 5.475
+        },
+        "geometry": {
+          "shape_same_med": 0.1522,
+          "shape_diff_med": 0.155,
+          "color_same_med": 0.153,
+          "color_diff_med": 0.1548,
+          "combo_same_med": 0.1528,
+          "combo_diff_med": 0.1546,
+          "shape_auroc_score_-cos": 0.5027,
+          "color_auroc_score_-cos": 0.5169,
+          "kmeans4_shape_ari": 0.0014,
+          "kmeans4_shape_nmi": 0.018,
+          "kmeans4_color_ari": 0.0128,
+          "kmeans4_color_nmi": 0.0309
+        }
+      },
+      "roll_feature_shuffle": {
+        "background_unseen": 0.2688,
+        "size": 0.2313,
+        "position": 0.2375,
+        "mean": 0.2459
+      },
+      "saved_metrics_comparison": {
+        "max_abs_diff": 0.3,
+        "n_different_gt_1e-4": 93,
+        "differences": [
+          [
+            "probe_fit",
+            "shape_ba",
+            0.5375,
+            0.4313
+          ],
+          [
+            "probe_fit",
+            "color_ba",
+            0.65,
+            0.6813
+          ],
+          [
+            "probe_fit",
+            "both_ba",
+            0.3625,
+            0.2875
+          ],
+          [
+            "probe_fit",
+            "roll_ba",
+            0.5375,
+            0.4312
+          ],
+          [
+            "probe_fit",
+            "knn_color_ba",
+            0.575,
+            0.6062
+          ],
+          [
+            "probe_fit",
+            "knn_shape_ba",
+            0.525,
+            0.475
+          ],
+          [
+            "probe_fit",
+            "heldout_shape_ba",
+            0.5,
+            0.475
+          ],
+          [
+            "probe_fit",
+            "heldout_color_ba",
+            0.575,
+            0.675
+          ],
+          [
+            "base",
+            "shape_ba",
+            0.275,
+            0.2687
+          ],
+          [
+            "base",
+            "color_ba",
+            0.3312,
+            0.3625
+          ],
+          [
+            "base",
+            "both_ba",
+            0.05,
+            0.0875
+          ],
+          [
+            "base",
+            "roll_ba",
+            0.275,
+            0.2687
+          ],
+          [
+            "base",
+            "knn_color_ba",
+            0.3187,
+            0.3562
+          ],
+          [
+            "base",
+            "knn_shape_ba",
+            0.3,
+            0.3187
+          ],
+          [
+            "base",
+            "retrieval_combo_top1",
+            0.0813,
+            0.1062
+          ],
+          [
+            "base",
+            "heldout_shape_ba",
+            0.225,
+            0.25
+          ],
+          [
+            "base",
+            "heldout_color_ba",
+            0.275,
+            0.325
+          ],
+          [
+            "base",
+            "heldout_both_ba",
+            0.025,
+            0.1
+          ],
+          [
+            "position",
+            "color_ba",
+            0.4313,
+            0.3938
+          ],
+          [
+            "position",
+            "both_ba",
+            0.0938,
+            0.0875
+          ]
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_2\\baseline_retrain_checkpoints\\seed-1103.pt"
+    },
+    "1104": {
+      "seed": 1104,
+      "train_summary": {
+        "mode": "online",
+        "steps": 900,
+        "steps_per_episode": 3,
+        "episodes_seen": 300,
+        "replay_samples": 57600,
+        "simulated_experiences": 0,
+        "elapsed_sec": 12.273,
+        "candidate": "S3_SIL",
+        "params_encoder": 494336
+      },
+      "elapsed_eval_sec": 12.584,
+      "metrics": {
+        "n_fit_labels": 160,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "shape_ba": 0.5188,
+            "color_ba": 0.6313,
+            "both_ba": 0.2937,
+            "roll_ba": 0.5187,
+            "knn_color_ba": 0.575,
+            "knn_shape_ba": 0.5188,
+            "retrieval_combo_top1": 1.0,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.525,
+            "heldout_color_ba": 0.7,
+            "heldout_both_ba": 0.325
+          },
+          "base": {
+            "n": 160,
+            "shape_ba": 0.35,
+            "color_ba": 0.3125,
+            "both_ba": 0.125,
+            "roll_ba": 0.35,
+            "knn_color_ba": 0.3063,
+            "knn_shape_ba": 0.3125,
+            "retrieval_combo_top1": 0.0938,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.35,
+            "heldout_color_ba": 0.3,
+            "heldout_both_ba": 0.15
+          },
+          "position": {
+            "n": 160,
+            "shape_ba": 0.275,
+            "color_ba": 0.3375,
+            "both_ba": 0.0875,
+            "roll_ba": 0.275,
+            "knn_color_ba": 0.35,
+            "knn_shape_ba": 0.2875,
+            "retrieval_combo_top1": 0.0625,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.375,
+            "heldout_color_ba": 0.25,
+            "heldout_both_ba": 0.15
+          },
+          "size": {
+            "n": 160,
+            "shape_ba": 0.2687,
+            "color_ba": 0.3688,
+            "both_ba": 0.1125,
+            "roll_ba": 0.2687,
+            "knn_color_ba": 0.3125,
+            "knn_shape_ba": 0.2187,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.475,
+            "heldout_color_ba": 0.45,
+            "heldout_both_ba": 0.225
+          },
+          "rotation": {
+            "n": 160,
+            "shape_ba": 0.25,
+            "color_ba": 0.3688,
+            "both_ba": 0.0938,
+            "roll_ba": 0.25,
+            "knn_color_ba": 0.3438,
+            "knn_shape_ba": 0.2437,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.375,
+            "heldout_both_ba": 0.05
+          },
+          "background": {
+            "n": 160,
+            "shape_ba": 0.2313,
+            "color_ba": 0.2,
+            "both_ba": 0.05,
+            "roll_ba": 0.2313,
+            "knn_color_ba": 0.2313,
+            "knn_shape_ba": 0.2562,
+            "retrieval_combo_top1": 0.0625,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.15,
+            "heldout_color_ba": 0.175,
+            "heldout_both_ba": 0.025
+          },
+          "background_unseen": {
+            "n": 160,
+            "shape_ba": 0.2688,
+            "color_ba": 0.2562,
+            "both_ba": 0.0875,
+            "roll_ba": 0.2687,
+            "knn_color_ba": 0.2437,
+            "knn_shape_ba": 0.2562,
+            "retrieval_combo_top1": 0.0625,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.35,
+            "heldout_color_ba": 0.35,
+            "heldout_both_ba": 0.075
+          },
+          "noise": {
+            "n": 160,
+            "shape_ba": 0.1875,
+            "color_ba": 0.4062,
+            "both_ba": 0.075,
+            "roll_ba": 0.1875,
+            "knn_color_ba": 0.2938,
+            "knn_shape_ba": 0.2313,
+            "retrieval_combo_top1": 0.0813,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.2,
+            "heldout_color_ba": 0.425,
+            "heldout_both_ba": 0.075
+          },
+          "occlusion": {
+            "n": 160,
+            "shape_ba": 0.2812,
+            "color_ba": 0.3937,
+            "both_ba": 0.1063,
+            "roll_ba": 0.2812,
+            "knn_color_ba": 0.3187,
+            "knn_shape_ba": 0.225,
+            "retrieval_combo_top1": 0.0625,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.4,
+            "heldout_color_ba": 0.325,
+            "heldout_both_ba": 0.1
+          },
+          "episode_test": {
+            "n": 1080,
+            "shape_ba": 0.2576,
+            "color_ba": 0.3303,
+            "both_ba": 0.0826,
+            "roll_ba": 0.2576,
+            "knn_color_ba": 0.2897,
+            "knn_shape_ba": 0.2177,
+            "retrieval_combo_top1": 0.0963,
+            "heldout_n": 288,
+            "heldout_shape_ba": 0.162,
+            "heldout_color_ba": 0.3056,
+            "heldout_both_ba": 0.044
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.418,
+          "effective_rank_probe_fit": 6.803
+        },
+        "geometry": {
+          "shape_same_med": 0.1755,
+          "shape_diff_med": 0.1761,
+          "color_same_med": 0.1767,
+          "color_diff_med": 0.1756,
+          "combo_same_med": 0.1802,
+          "combo_diff_med": 0.1757,
+          "shape_auroc_score_-cos": 0.4998,
+          "color_auroc_score_-cos": 0.5116,
+          "kmeans4_shape_ari": -0.0097,
+          "kmeans4_shape_nmi": 0.009,
+          "kmeans4_color_ari": 0.043,
+          "kmeans4_color_nmi": 0.0751
+        }
+      },
+      "roll_feature_shuffle": {
+        "background_unseen": 0.225,
+        "size": 0.225,
+        "position": 0.225,
+        "mean": 0.225
+      },
+      "saved_metrics_comparison": {
+        "max_abs_diff": 0.15,
+        "n_different_gt_1e-4": 92,
+        "differences": [
+          [
+            "probe_fit",
+            "shape_ba",
+            0.5438,
+            0.5188
+          ],
+          [
+            "probe_fit",
+            "both_ba",
+            0.3313,
+            0.2937
+          ],
+          [
+            "probe_fit",
+            "roll_ba",
+            0.5438,
+            0.5187
+          ],
+          [
+            "probe_fit",
+            "knn_color_ba",
+            0.5625,
+            0.575
+          ],
+          [
+            "probe_fit",
+            "heldout_shape_ba",
+            0.65,
+            0.525
+          ],
+          [
+            "probe_fit",
+            "heldout_both_ba",
+            0.425,
+            0.325
+          ],
+          [
+            "base",
+            "shape_ba",
+            0.3688,
+            0.35
+          ],
+          [
+            "base",
+            "color_ba",
+            0.2938,
+            0.3125
+          ],
+          [
+            "base",
+            "both_ba",
+            0.1375,
+            0.125
+          ],
+          [
+            "base",
+            "roll_ba",
+            0.3688,
+            0.35
+          ],
+          [
+            "base",
+            "knn_color_ba",
+            0.2812,
+            0.3063
+          ],
+          [
+            "base",
+            "retrieval_combo_top1",
+            0.0813,
+            0.0938
+          ],
+          [
+            "base",
+            "heldout_shape_ba",
+            0.4,
+            0.35
+          ],
+          [
+            "base",
+            "heldout_color_ba",
+            0.325,
+            0.3
+          ],
+          [
+            "base",
+            "heldout_both_ba",
+            0.225,
+            0.15
+          ],
+          [
+            "position",
+            "shape_ba",
+            0.25,
+            0.275
+          ],
+          [
+            "position",
+            "color_ba",
+            0.325,
+            0.3375
+          ],
+          [
+            "position",
+            "both_ba",
+            0.075,
+            0.0875
+          ],
+          [
+            "position",
+            "roll_ba",
+            0.25,
+            0.275
+          ],
+          [
+            "position",
+            "knn_color_ba",
+            0.3875,
+            0.35
+          ]
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_2\\baseline_retrain_checkpoints\\seed-1104.pt"
+    },
+    "1105": {
+      "seed": 1105,
+      "train_summary": {
+        "mode": "online",
+        "steps": 900,
+        "steps_per_episode": 3,
+        "episodes_seen": 300,
+        "replay_samples": 57600,
+        "simulated_experiences": 0,
+        "elapsed_sec": 12.609,
+        "candidate": "S3_SIL",
+        "params_encoder": 494336
+      },
+      "elapsed_eval_sec": 12.991,
+      "metrics": {
+        "n_fit_labels": 160,
+        "suites": {
+          "probe_fit": {
+            "n": 160,
+            "shape_ba": 0.5437,
+            "color_ba": 0.6313,
+            "both_ba": 0.3,
+            "roll_ba": 0.5438,
+            "knn_color_ba": 0.6187,
+            "knn_shape_ba": 0.5063,
+            "retrieval_combo_top1": 1.0,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.675,
+            "heldout_color_ba": 0.725,
+            "heldout_both_ba": 0.45
+          },
+          "base": {
+            "n": 160,
+            "shape_ba": 0.3438,
+            "color_ba": 0.3312,
+            "both_ba": 0.125,
+            "roll_ba": 0.3438,
+            "knn_color_ba": 0.35,
+            "knn_shape_ba": 0.3063,
+            "retrieval_combo_top1": 0.1125,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.4,
+            "heldout_color_ba": 0.325,
+            "heldout_both_ba": 0.2
+          },
+          "position": {
+            "n": 160,
+            "shape_ba": 0.25,
+            "color_ba": 0.4188,
+            "both_ba": 0.0813,
+            "roll_ba": 0.25,
+            "knn_color_ba": 0.5,
+            "knn_shape_ba": 0.3,
+            "retrieval_combo_top1": 0.075,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.475,
+            "heldout_color_ba": 0.45,
+            "heldout_both_ba": 0.225
+          },
+          "size": {
+            "n": 160,
+            "shape_ba": 0.275,
+            "color_ba": 0.375,
+            "both_ba": 0.1062,
+            "roll_ba": 0.275,
+            "knn_color_ba": 0.3812,
+            "knn_shape_ba": 0.225,
+            "retrieval_combo_top1": 0.1375,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.475,
+            "heldout_color_ba": 0.4,
+            "heldout_both_ba": 0.275
+          },
+          "rotation": {
+            "n": 160,
+            "shape_ba": 0.2875,
+            "color_ba": 0.3563,
+            "both_ba": 0.1,
+            "roll_ba": 0.2875,
+            "knn_color_ba": 0.3813,
+            "knn_shape_ba": 0.275,
+            "retrieval_combo_top1": 0.1,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.45,
+            "heldout_color_ba": 0.35,
+            "heldout_both_ba": 0.225
+          },
+          "background": {
+            "n": 160,
+            "shape_ba": 0.2562,
+            "color_ba": 0.1813,
+            "both_ba": 0.0688,
+            "roll_ba": 0.2563,
+            "knn_color_ba": 0.2188,
+            "knn_shape_ba": 0.2125,
+            "retrieval_combo_top1": 0.0312,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.175,
+            "heldout_color_ba": 0.125,
+            "heldout_both_ba": 0.0
+          },
+          "background_unseen": {
+            "n": 160,
+            "shape_ba": 0.25,
+            "color_ba": 0.3125,
+            "both_ba": 0.0813,
+            "roll_ba": 0.25,
+            "knn_color_ba": 0.2688,
+            "knn_shape_ba": 0.2812,
+            "retrieval_combo_top1": 0.1062,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.35,
+            "heldout_both_ba": 0.175
+          },
+          "noise": {
+            "n": 160,
+            "shape_ba": 0.2,
+            "color_ba": 0.375,
+            "both_ba": 0.0563,
+            "roll_ba": 0.2,
+            "knn_color_ba": 0.4188,
+            "knn_shape_ba": 0.2437,
+            "retrieval_combo_top1": 0.1,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.275,
+            "heldout_color_ba": 0.375,
+            "heldout_both_ba": 0.1
+          },
+          "occlusion": {
+            "n": 160,
+            "shape_ba": 0.2125,
+            "color_ba": 0.4,
+            "both_ba": 0.0875,
+            "roll_ba": 0.2125,
+            "knn_color_ba": 0.3875,
+            "knn_shape_ba": 0.2438,
+            "retrieval_combo_top1": 0.1062,
+            "heldout_n": 40,
+            "heldout_shape_ba": 0.3,
+            "heldout_color_ba": 0.5,
+            "heldout_both_ba": 0.2
+          },
+          "episode_test": {
+            "n": 1080,
+            "shape_ba": 0.2366,
+            "color_ba": 0.2966,
+            "both_ba": 0.0813,
+            "roll_ba": 0.2366,
+            "knn_color_ba": 0.3337,
+            "knn_shape_ba": 0.1715,
+            "retrieval_combo_top1": 0.0741,
+            "heldout_n": 288,
+            "heldout_shape_ba": 0.2188,
+            "heldout_color_ba": 0.2616,
+            "heldout_both_ba": 0.1238
+          }
+        },
+        "embedding_stats": {
+          "dim": 64,
+          "mean_dim_std": 0.4266,
+          "effective_rank_probe_fit": 6.875
+        },
+        "geometry": {
+          "shape_same_med": 0.1858,
+          "shape_diff_med": 0.185,
+          "color_same_med": 0.1849,
+          "color_diff_med": 0.1852,
+          "combo_same_med": 0.1921,
+          "combo_diff_med": 0.1846,
+          "shape_auroc_score_-cos": 0.4995,
+          "color_auroc_score_-cos": 0.5127,
+          "kmeans4_shape_ari": -0.009,
+          "kmeans4_shape_nmi": 0.0095,
+          "kmeans4_color_ari": 0.0436,
+          "kmeans4_color_nmi": 0.0766
+        }
+      },
+      "roll_feature_shuffle": {
+        "background_unseen": 0.225,
+        "size": 0.2188,
+        "position": 0.2562,
+        "mean": 0.2333
+      },
+      "saved_metrics_comparison": {
+        "max_abs_diff": 0.2,
+        "n_different_gt_1e-4": 92,
+        "differences": [
+          [
+            "probe_fit",
+            "color_ba",
+            0.6375,
+            0.6313
+          ],
+          [
+            "probe_fit",
+            "both_ba",
+            0.325,
+            0.3
+          ],
+          [
+            "probe_fit",
+            "knn_color_ba",
+            0.5813,
+            0.6187
+          ],
+          [
+            "probe_fit",
+            "knn_shape_ba",
+            0.5125,
+            0.5063
+          ],
+          [
+            "probe_fit",
+            "heldout_shape_ba",
+            0.5,
+            0.675
+          ],
+          [
+            "probe_fit",
+            "heldout_color_ba",
+            0.7,
+            0.725
+          ],
+          [
+            "probe_fit",
+            "heldout_both_ba",
+            0.35,
+            0.45
+          ],
+          [
+            "base",
+            "shape_ba",
+            0.3187,
+            0.3438
+          ],
+          [
+            "base",
+            "color_ba",
+            0.3,
+            0.3312
+          ],
+          [
+            "base",
+            "both_ba",
+            0.0938,
+            0.125
+          ],
+          [
+            "base",
+            "roll_ba",
+            0.3188,
+            0.3438
+          ],
+          [
+            "base",
+            "knn_color_ba",
+            0.3125,
+            0.35
+          ],
+          [
+            "base",
+            "knn_shape_ba",
+            0.35,
+            0.3063
+          ],
+          [
+            "base",
+            "retrieval_combo_top1",
+            0.0813,
+            0.1125
+          ],
+          [
+            "base",
+            "heldout_shape_ba",
+            0.325,
+            0.4
+          ],
+          [
+            "base",
+            "heldout_color_ba",
+            0.25,
+            0.325
+          ],
+          [
+            "base",
+            "heldout_both_ba",
+            0.125,
+            0.2
+          ],
+          [
+            "position",
+            "shape_ba",
+            0.2812,
+            0.25
+          ],
+          [
+            "position",
+            "color_ba",
+            0.25,
+            0.4188
+          ],
+          [
+            "position",
+            "both_ba",
+            0.0688,
+            0.0813
+          ]
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_2\\baseline_retrain_checkpoints\\seed-1105.pt"
+    }
+  },
+  "all_fail_g1_base_lt_50": true,
+  "base_shape_values": [
+    0.2938,
+    0.2438,
+    0.2687,
+    0.35,
+    0.3438
+  ],
+  "base_shape_mean": 0.3
+}

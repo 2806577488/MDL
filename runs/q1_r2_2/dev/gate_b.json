@@ -1,0 +1,120 @@
+{
+  "gate": "B_dev",
+  "passed": false,
+  "checks": {
+    "shape_ba_base": true,
+    "shape_ba_each_cross": true,
+    "knn_shape_base": true,
+    "shape_pair_auroc": false,
+    "kmeans_shape_ari": true,
+    "retrieval_mean": false
+  },
+  "aggregate": {
+    "suites": {
+      "base": {
+        "shape_ba": 0.8925,
+        "color_ba": 0.595,
+        "both_ba": 0.51,
+        "roll_ba": 0.8925,
+        "knn_shape_ba": 0.8788,
+        "knn_color_ba": 0.4725,
+        "retrieval_combo_top1": 0.5137
+      },
+      "background": {
+        "shape_ba": 0.865,
+        "color_ba": 0.335,
+        "both_ba": 0.3125,
+        "roll_ba": 0.865,
+        "knn_shape_ba": 0.8338,
+        "knn_color_ba": 0.2325,
+        "retrieval_combo_top1": 0.1613
+      },
+      "size": {
+        "shape_ba": 0.8763,
+        "color_ba": 0.6125,
+        "both_ba": 0.5163,
+        "roll_ba": 0.8762,
+        "knn_shape_ba": 0.8837,
+        "knn_color_ba": 0.4637,
+        "retrieval_combo_top1": 0.4563
+      },
+      "position": {
+        "shape_ba": 0.9063,
+        "color_ba": 0.66,
+        "both_ba": 0.5913,
+        "roll_ba": 0.9062,
+        "knn_shape_ba": 0.9062,
+        "knn_color_ba": 0.4737,
+        "retrieval_combo_top1": 0.535
+      },
+      "rotation": {
+        "shape_ba": 0.4725,
+        "color_ba": 0.5475,
+        "both_ba": 0.2725,
+        "roll_ba": 0.4725,
+        "knn_shape_ba": 0.54,
+        "knn_color_ba": 0.4925,
+        "retrieval_combo_top1": 0.285
+      },
+      "background_unseen": {
+        "shape_ba": 0.7088,
+        "color_ba": 0.6238,
+        "both_ba": 0.425,
+        "roll_ba": 0.7088,
+        "knn_shape_ba": 0.7175,
+        "knn_color_ba": 0.45,
+        "retrieval_combo_top1": 0.3262
+      },
+      "noise": {
+        "shape_ba": 0.9,
+        "color_ba": 0.6137,
+        "both_ba": 0.5363,
+        "roll_ba": 0.9,
+        "knn_shape_ba": 0.8987,
+        "knn_color_ba": 0.475,
+        "retrieval_combo_top1": 0.495
+      },
+      "occlusion": {
+        "shape_ba": 0.4913,
+        "color_ba": 0.4113,
+        "both_ba": 0.2,
+        "roll_ba": 0.4913,
+        "knn_shape_ba": 0.5338,
+        "knn_color_ba": 0.3538,
+        "retrieval_combo_top1": 0.195
+      },
+      "episode": {
+        "shape_ba": 0.4954,
+        "color_ba": 0.4305,
+        "both_ba": 0.2374,
+        "roll_ba": 0.4954,
+        "knn_shape_ba": 0.4935,
+        "knn_color_ba": 0.3271,
+        "retrieval_combo_top1": 0.1496
+      }
+    },
+    "geometry": {
+      "shape_auroc_score_-cos": 0.7423,
+      "color_auroc_score_-cos": 0.5056,
+      "kmeans4_shape_ari": 0.3909,
+      "kmeans4_shape_nmi": 0.4934,
+      "kmeans4_color_ari": 0.0264,
+      "kmeans4_color_nmi": 0.0653,
+      "effective_rank": 7.0334
+    }
+  },
+  "protocol": "mdl-q1-r2.2-v1.0",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "steps": 900,
+  "n_seeds": 5,
+  "mode": "online_3steps_per_episode",
+  "exploratory": false,
+  "authorized": true,
+  "valid_for_stage_gate": true
+}

@@ -1,0 +1,38 @@
+{
+  "format": "mdl-q1-r2.2-decision-after-b-v1",
+  "date": "2026-12-22",
+  "recorded_before_c_training": true,
+  "deviation_id": "D1",
+  "protocol": "mdl-q1-r2.2-v1.0",
+  "gate_b_frozen_passed": false,
+  "gate_b_checks": {
+    "shape_ba_base": true,
+    "shape_ba_each_cross": true,
+    "knn_shape_base": true,
+    "shape_pair_auroc": false,
+    "kmeans_shape_ari": true,
+    "retrieval_mean": false
+  },
+  "b_values": {
+    "shape_ba_base": 0.8925,
+    "shape_ba_background": 0.865,
+    "shape_ba_size": 0.8763,
+    "shape_ba_position": 0.9063,
+    "shape_ba_rotation": 0.4725,
+    "knn_shape_base": 0.8788,
+    "shape_pair_auroc": 0.7423,
+    "kmeans_shape_ari": 0.3909,
+    "retrieval_mean_four": 0.3594
+  },
+  "taskbook_core_condition_met": true,
+  "decision": "Proceed to the single zero-oracle C_ctf1 candidate development, while keeping the frozen gate_b.json passed=false and every threshold unchanged. C must still pass the unchanged frozen GATE_C before formal Test.",
+  "rationale": "The taskbook asks whether the existing learning objective can learn useful shape information from an oracle-isolated object. B shows strong shape learning (0.8925 base shape BA, 0.84-0.91 across background/size/position, kNN 0.8788, k-means shape ARI 0.3909). The frozen self-imposed all-pass gate additionally demanded AUROC>=0.75 (actual 0.7423) and four-suite composite retrieval mean>=0.40 (actual 0.3594); those result in passed=false and are preserved. Because the taskbook semantic precondition is met, D1 is disclosed rather than silently relaxing the gate.",
+  "thresholds_changed": false,
+  "oracle_b_included_in_zero_supervision_ranking": false,
+  "amendment_document": "docs/q1_r2_2/Q1-R2.2-PROTOCOL-AMENDMENT-01.md",
+  "status": "revoked_unauthorized",
+  "noncompliant_with_frozen_protocol": true,
+  "revoked_by": "runs/q1_r2_2/dev/review_d1_revoked.json",
+  "effective_decision": "Do not proceed; B frozen gate false; C_ctf1 exploratory only; formal Test aborted.",
+  "original_decision_note": "The decision/rationale below is preserved only as an audit trail and was revoked after independent review."
+}

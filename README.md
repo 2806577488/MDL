@@ -43,6 +43,14 @@
 - **Q2（只做多对象经验接口准备）**：24 个多对象 episodes×8 步 + 1 对干预；预算每分支单列；16/16 组合覆盖；**支撑/重力未实现—仅设计**；关系学习未训练、未验收；demo 记录 14/216 观察违反最小间距（已披露）。
 - 完整文档：[Q1-R2.1 索引](docs/q1_r2_1/README.md) · [Q1-R2.1-REPORT](docs/q1_r2_1/Q1-R2.1-REPORT.md) · [Q3-CALIBRATION](docs/q1_r2_1/Q3-CALIBRATION.md) · [Q2-EXPERIENCE-PREP](docs/q1_r2_1/Q2-EXPERIENCE-PREP.md)。结果/checkpoint 在 `runs/q1/`、`runs/q2/`、`runs/q3/`。**本轮新增 Q1/Q2/Q3 测试 59 项（Q1 流 9、Q2 准备 40、Q3 校准 10）；全量测试 210 项在 bundled Python 下 OK（skipped=5），在 `.venv` 下 210 项全部 OK。**
 
+### Q1-R2.2（V1.0）对象发现、经验分解与自主感知失败定位（2026-12-22）
+
+- **合规最终状态：B 冻结阶段门失败 → C 未获授权 → 正式五种子 Test 未运行。** 旧 Q1-R2.1 报告、失败 checkpoint、JSON 与日志全部保留未改；历史结果仍完整可复算。
+- **基线复现/数据审计（已实现、已运行）**：重新加载 5 个 `S3_SIL / D_online` checkpoint，重算 **620 个**指标字段最大绝对差 **0.0**；旧失败保持（base 形状 31.00%、AUROC 0.5017、ARI −0.0073、roll 未见环境 25.75%）。独立同配置重训 5 种子仍随机附近（base 形状均值 30.00%，0/5 ≥50%），但非逐数值复现（未固定 CUDA 确定性；每 seed 91–94 字段差异，最大 30pp，已披露）。数据审计：对象平均仅占画面 2.38%；单对象、每集 shape/color 恒定；roll 位移/可见 `roll.dx` 是强形状相关信号；无跨 split 种子/帧泄漏；训练 12 组合、val/test 16 组合。
+- **A/B 同目标诊断（已运行）**：同一 S3_SIL/编码器/900 步在线预算/5 种子（1001–1005）。A 完整场景 base 形状 BA **26.88%**；B Oracle 裁剪 **89.25%**（bg/size/position 86.50/87.63/90.63%，5-NN 87.88%，形状聚类 ARI 0.3909）→ 现有目标在隔离对象上能学出强形状，对象/背景区域是形状失败的主要瓶颈；但 B rotation 47.25%、occlusion 49.13%，颜色/组合检索弱。B 冻结六项门 **4/6** 通过，`shape_pair_auroc=0.7423<0.75`、四套件检索均值 `0.3594<0.40` → `gate_b.json passed=false`。
+- **C/Task 4**：按冻结协议 B 失败即停止。执行中曾错误提出事后偏离 D1 并跑 C_ctf1 dev（工程先验 CTF-1；base 形状 90.62%，区域 IoU 0.9806）；独立审查否决后 **D1 已撤销，C 仅保留为未授权探索性诊断，正式 Test 在第一个 seed 完成前中止**（残留隔离在 `aborted_formal_attempt/`，不可引用为结果）。**没有正式 Test 结果/正式 checkpoint；Task 4 未进入/尚未实现；不声称模型已自主发现对象。**
+- 自动测试：新增 16 项（协议/阶段门/防泄漏/区域/裁剪），全量 **226 项 OK（bundled skipped=6；torch 环境 skipped=1）**；固定种子两次重生成一致；阶段门硬保护拒绝 C dev/正式 Test。完整文档：[Q1-R2.2 索引](docs/q1_r2_2/README.md) · [最终报告](docs/q1_r2_2/Q1-R2.2-REPORT.md) · [基线审计](docs/q1_r2_2/Q1-R2.2-BASELINE-AUDIT.md) · [协议](docs/q1_r2_2/Q1-R2.2-PROTOCOL.md) · [可辨识性报告](docs/q1_r2_2/OBJECT-IDENTIFIABILITY-REPORT.md) · [D1 撤销记录](docs/q1_r2_2/Q1-R2.2-PROTOCOL-AMENDMENT-02-D1-REVOKED.md)。结果/证据：`runs/q1_r2_2/`。
+
 完整细节见 [Phase 0C 任务书](docs/PHASE0C-TASKBOOK.md)（判据在正式训练前冻结）与 [Phase 0C 第一轮实验报告](docs/PHASE0C-REPORT.md)（含逐项通过/失败与失败分析）。
 
 ## 文档地图
@@ -54,6 +62,7 @@
 - **Phase 0D-R1（V2.0）**：[总索引与状态](docs/phase0d_r1/README.md) · [R1 基线/资源 BASELINE-REGISTRY](docs/phase0d_r1/BASELINE-REGISTRY.md) · [R2 可学习感知 LEARNABLE-PERCEPTION](docs/phase0d_r1/LEARNABLE-PERCEPTION.md) · [R3 交互环境 INTERACTIVE-ENVIRONMENT](docs/phase0d_r1/INTERACTIVE-ENVIRONMENT.md) · [R4 概念学习 CONCEPT-LEARNING](docs/phase0d_r1/CONCEPT-LEARNING.md) · [R5 惊奇/主动 SURPRISE-ACTIVE-LEARNING](docs/phase0d_r1/SURPRISE-ACTIVE-LEARNING.md) · [R6 经验记忆 EXPERIENCE-MEMORY](docs/phase0d_r1/EXPERIENCE-MEMORY.md)。
 - **Q1-R2.1（V1.0）**：[总索引与失败状态](docs/q1_r2_1/README.md) · [Q1 实验协议](docs/q1_r2_1/Q1-PROTOCOL.md) · [可辨识性审计](docs/q1_r2_1/IDENTIFIABILITY-AUDIT.md) · [统一 episode 经验流](docs/q1_r2_1/EXPERIENCE-STREAM.md) · [Q1-R2.1-REPORT（失败）](docs/q1_r2_1/Q1-R2.1-REPORT.md) · [Q3-CALIBRATION（OPAL）](docs/q1_r2_1/Q3-CALIBRATION.md) · [Q2-EXPERIENCE-PREP（仅准备）](docs/q1_r2_1/Q2-EXPERIENCE-PREP.md)。
 - **干净克隆验收**：[Q1-R2.1 CLEAN-CLONE-VERIFICATION](docs/q1_r2_1/CLEAN-CLONE-VERIFICATION.md)：全新克隆 Q1/Q2/Q3 测试 59 项 OK；全量 210 项 OK（skipped=6 = 5 旧 torch + 1 依赖未上传 Phase0C 生成数据的 R1 registry 测试）。
+- **Q1-R2.2（2026-12-22）**：[总索引](docs/q1_r2_2/README.md) · [最终报告](docs/q1_r2_2/Q1-R2.2-REPORT.md) · [基线审计](docs/q1_r2_2/Q1-R2.2-BASELINE-AUDIT.md) · [冻结协议](docs/q1_r2_2/Q1-R2.2-PROTOCOL.md) · [可辨识性 A/B 报告](docs/q1_r2_2/OBJECT-IDENTIFIABILITY-REPORT.md) · [D1 撤销](docs/q1_r2_2/Q1-R2.2-PROTOCOL-AMENDMENT-02-D1-REVOKED.md) · [干净克隆验收](docs/q1_r2_2/CLEAN-CLONE-VERIFICATION.md)。**B 冻结门失败，C 未授权，正式 Test 未运行。**
 - [独立工程评审](docs/REVIEW-spec-v0.1.md)：两份初始文档的 P0/P1 缺口、可执行建议、需项目方拍板清单（Phase 0A/0B 阶段）。
 - [工程契约与架构（v0.1）](docs/ARCHITECTURE.md)：Phase 0A/0B 的世界规则、动作语义、数据格式、切分、指标口径与隔离边界。
 - [Phase 0A/0B 实验报告](docs/PHASE0-REPORT.md)：手工特征基线的两个种子结果与敏感性观察。

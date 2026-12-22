@@ -1,0 +1,71 @@
+{
+  "format": "mdl-q1-r2.2-regeneration-record-v1",
+  "protocol": "mdl-q1-r2.2-v1.0",
+  "digests": {
+    "train": {
+      "episodes": 300,
+      "frames": 2700,
+      "actions": 2400,
+      "episode_bank_sha256": "10fcebf89a1c9d98c66613fd900baea6df4cbdbb2b5c682fb41e529d330d4779",
+      "two_generations_equal": true,
+      "learner_view_sha256": "dcf06c9259c0a45334eae3f412ec54be0fe8203f83c0a0336c704ccea04ea35d",
+      "learner_view_two_generations_equal": true,
+      "missing_oracle_in_learner_keys": false
+    },
+    "val": {
+      "episodes": 100,
+      "frames": 900,
+      "actions": 800,
+      "episode_bank_sha256": "0afa17e5883b29e65adf0f2b381443a39cbeab443457025ecad8f7c231269309",
+      "two_generations_equal": true,
+      "learner_view_sha256": "e39cf0c5ed7e878f739db5a98d9f1f302d01e9d2a16c4b8ee41253c825c63495",
+      "learner_view_two_generations_equal": true,
+      "missing_oracle_in_learner_keys": false
+    },
+    "test": {
+      "episodes": 120,
+      "frames": 1080,
+      "actions": 960,
+      "episode_bank_sha256": "fa4e7ef372e1e5f331c106e15a6874d43734e6ca8e38681058d8284072331445",
+      "two_generations_equal": true,
+      "learner_view_sha256": "6486fcaefdccaf651aad4a16c79318e341592883d6635944fd6dc349a8ba1be8",
+      "learner_view_two_generations_equal": true,
+      "missing_oracle_in_learner_keys": false
+    }
+  },
+  "gate_b_passed": false,
+  "c_development_allowed": false,
+  "c_development_refusal_reasons": [
+    "frozen B gate passed=false; C_ctf1 may only be re-run as explicitly flagged exploratory work",
+    "B gate checks missing or not all true; C_ctf1 may only be re-run as explicitly flagged exploratory work"
+  ],
+  "formal_test_allowed": false,
+  "formal_test_refusal_reasons": [
+    "B: frozen B gate passed=false",
+    "B: B gate checks missing or not all true",
+    "C: C gate record missing"
+  ],
+  "dev_checkpoint_counts": {
+    "A_full_scene": 5,
+    "B_oracle_crop": 5,
+    "C_ctf1": 5
+  },
+  "formal_checkpoint_dir_exists": false,
+  "aborted_formal_attempt_present": true,
+  "baseline_reload": {
+    "all_configs_ok": true,
+    "all_metrics_reproduced_within_1e4": true,
+    "max_abs_metric_diff_all": 0.0,
+    "n_metrics_compared_total": 620,
+    "base_shape_values": [
+      0.3187,
+      0.2687,
+      0.275,
+      0.3688,
+      0.3187
+    ],
+    "base_shape_mean": 0.31
+  },
+  "matches_previous_record": true,
+  "elapsed_sec": 4.176
+}

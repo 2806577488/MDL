@@ -1,0 +1,26 @@
+{
+  "format": "mdl-q1-r2.2-review-d1-revoked-v1",
+  "date": "2026-12-22",
+  "deviation_id": "D1",
+  "status": "revoked_unauthorized",
+  "gate_b_frozen_passed": false,
+  "gate_b_failed_checks": [
+    "shape_pair_auroc",
+    "retrieval_mean"
+  ],
+  "c_dev_gate_c_passed_computed": true,
+  "c_dev_authorized": false,
+  "c_dev_status": "exploratory_only_not_evidence_for_stage_gate",
+  "formal_test_status": "aborted_before_any_complete_seed_result_or_checkpoint",
+  "formal_test_artifacts_dir": "runs/q1_r2_2/aborted_formal_attempt",
+  "formal_test_evidence_allowed": false,
+  "thresholds_changed": false,
+  "reason": "The frozen B gate was an all-pass gate and B failed two checks. The post-hoc D1 amendment relaxed that gate after seeing B results and was not authorized. Formal Test was stopped immediately on independent review; C dev runs are preserved only as exploratory diagnostics.",
+  "guards_added": [
+    "mdl/q1_r2_2/gating.py: formal Test requires both gate_b.passed and gate_c.passed",
+    "tools/q1_r2_2_train.py: C dev is refused unless B gate passed; explicit --exploratory only permits post-gate exploratory diagnostics and never unlocks formal Test"
+  ],
+  "c_gate_record_moved_to": "runs/q1_r2_2/dev/C_ctf1_unauthorized_gate.json",
+  "c_gate_record_exploratory": true,
+  "c_gate_record_valid_for_stage_gate": false
+}

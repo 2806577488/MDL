@@ -1,0 +1,13 @@
+{
+  "format": "mdl-q1-r2.2-environment-v1",
+  "timestamp_local": "2026-12-22",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "python": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.9.1+cu130",
+  "cuda_runtime": "13.0",
+  "cudnn": 91200,
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "gpu_memory_bytes": 8546484224,
+  "note": "R2.2 A/B/C dev training did not record peak VRAM at runtime; no backfilled measurements."
+}

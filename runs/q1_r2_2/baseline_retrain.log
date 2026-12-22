@@ -1,0 +1,6 @@
+[retrain] seed=1101 base_shape=0.2938 max_diff_vs_saved=0.250000 diffs=91 elapsed=17.042s
+[retrain] seed=1102 base_shape=0.2438 max_diff_vs_saved=0.200000 diffs=94 elapsed=13.673s
+[retrain] seed=1103 base_shape=0.2687 max_diff_vs_saved=0.300000 diffs=93 elapsed=13.76s
+[retrain] seed=1104 base_shape=0.35 max_diff_vs_saved=0.150000 diffs=92 elapsed=12.584s
+[retrain] seed=1105 base_shape=0.3438 max_diff_vs_saved=0.200000 diffs=92 elapsed=12.991s
+[retrain] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\q1_r2_2\baseline_retrain.json base values [0.2938, 0.2438, 0.2687, 0.35, 0.3438]
