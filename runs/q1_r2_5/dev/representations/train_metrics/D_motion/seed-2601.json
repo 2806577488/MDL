@@ -1,0 +1,25 @@
+{
+  "method": "D_motion",
+  "seed": 2601,
+  "stage": "dev",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\D_motion\\seed-2601.pt",
+  "summary": {
+    "mode": "self_supervised_temporal_change_objectness",
+    "strategy": "D_motion",
+    "run_seed": 2601,
+    "episodes_seen": 300,
+    "updates": 900,
+    "batch_frames": 32,
+    "replay_samples": 28800,
+    "buffer_items": 4632,
+    "params_model": 97681,
+    "elapsed_sec": 7.921,
+    "cpu_sec": 20.078,
+    "peak_vram_allocated_bytes": 119493632,
+    "peak_vram_reserved_bytes": 167772160,
+    "first_loss": 1.26942,
+    "last_loss": 0.45681,
+    "note": "target is temporal pixel change of learner-visible frames; no oracle masks/identities/labels; not CTF foreground target."
+  },
+  "wall_sec": 10.528
+}

@@ -1,0 +1,171 @@
+{
+  "format": "mdl-q1-r2.5-representation-train-v1",
+  "stage": "dev",
+  "seeds": [
+    2601,
+    2602
+  ],
+  "methods": [
+    "A_global",
+    "C_oracle",
+    "D_slots"
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "torch": "2.9.1+cu130",
+  "runs": {
+    "A_global:2601": {
+      "method": "A_global",
+      "seed": 2601,
+      "stage": "dev",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\A_global\\seed-2601.pt",
+      "summary": {
+        "mode": "online_s3_sil",
+        "strategy": "A_global",
+        "run_seed": 2601,
+        "episodes_seen": 300,
+        "updates": 900,
+        "batch_frames": 32,
+        "replay_samples": 28800,
+        "crops_seen": 0,
+        "params_encoder": 494336,
+        "params_decoder": 259476,
+        "elapsed_sec": 9.71,
+        "cpu_sec": 19.922,
+        "peak_vram_allocated_bytes": 112001536,
+        "peak_vram_reserved_bytes": 148897792,
+        "first_loss": 1.54565,
+        "last_loss": 0.16587
+      },
+      "wall_sec": 12.349
+    },
+    "A_global:2602": {
+      "method": "A_global",
+      "seed": 2602,
+      "stage": "dev",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\A_global\\seed-2602.pt",
+      "summary": {
+        "mode": "online_s3_sil",
+        "strategy": "A_global",
+        "run_seed": 2602,
+        "episodes_seen": 300,
+        "updates": 900,
+        "batch_frames": 32,
+        "replay_samples": 28800,
+        "crops_seen": 0,
+        "params_encoder": 494336,
+        "params_decoder": 259476,
+        "elapsed_sec": 9.085,
+        "cpu_sec": 19.688,
+        "peak_vram_allocated_bytes": 112001536,
+        "peak_vram_reserved_bytes": 125829120,
+        "first_loss": 1.35025,
+        "last_loss": 0.23205
+      },
+      "wall_sec": 9.108
+    },
+    "C_oracle:2601": {
+      "method": "C_oracle",
+      "seed": 2601,
+      "stage": "dev",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\C_oracle\\seed-2601.pt",
+      "summary": {
+        "mode": "online_s3_sil",
+        "strategy": "C_oracle",
+        "run_seed": 2601,
+        "episodes_seen": 300,
+        "updates": 900,
+        "batch_frames": 32,
+        "replay_samples": 28800,
+        "crops_seen": 5872,
+        "params_encoder": 494336,
+        "params_decoder": 259476,
+        "elapsed_sec": 10.49,
+        "cpu_sec": 22.312,
+        "peak_vram_allocated_bytes": 112001536,
+        "peak_vram_reserved_bytes": 125829120,
+        "first_loss": 1.49135,
+        "last_loss": 0.31761
+      },
+      "wall_sec": 10.515
+    },
+    "C_oracle:2602": {
+      "method": "C_oracle",
+      "seed": 2602,
+      "stage": "dev",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\C_oracle\\seed-2602.pt",
+      "summary": {
+        "mode": "online_s3_sil",
+        "strategy": "C_oracle",
+        "run_seed": 2602,
+        "episodes_seen": 300,
+        "updates": 900,
+        "batch_frames": 32,
+        "replay_samples": 28800,
+        "crops_seen": 5927,
+        "params_encoder": 494336,
+        "params_decoder": 259476,
+        "elapsed_sec": 16.63,
+        "cpu_sec": 32.312,
+        "peak_vram_allocated_bytes": 112001536,
+        "peak_vram_reserved_bytes": 125829120,
+        "first_loss": 1.36202,
+        "last_loss": 0.40022
+      },
+      "wall_sec": 16.705
+    },
+    "D_slots:2601": {
+      "method": "D_slots",
+      "seed": 2601,
+      "stage": "dev",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\D_slots\\seed-2601.pt",
+      "summary": {
+        "mode": "online_slot_reconstruction_transition",
+        "strategy": "D_slots",
+        "run_seed": 2601,
+        "episodes_seen": 300,
+        "updates": 900,
+        "batch_pairs": 16,
+        "batch_frames": 32,
+        "replay_frames": 28800,
+        "replay_samples": 28800,
+        "params_encoder": 71488,
+        "params_model": 156483,
+        "elapsed_sec": 16.604,
+        "cpu_sec": 30.375,
+        "peak_vram_allocated_bytes": 122229760,
+        "peak_vram_reserved_bytes": 159383552,
+        "first_loss": 0.17627,
+        "last_loss": 0.00996
+      },
+      "wall_sec": 16.666
+    },
+    "D_slots:2602": {
+      "method": "D_slots",
+      "seed": 2602,
+      "stage": "dev",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\D_slots\\seed-2602.pt",
+      "summary": {
+        "mode": "online_slot_reconstruction_transition",
+        "strategy": "D_slots",
+        "run_seed": 2602,
+        "episodes_seen": 300,
+        "updates": 900,
+        "batch_pairs": 16,
+        "batch_frames": 32,
+        "replay_frames": 28800,
+        "replay_samples": 28800,
+        "params_encoder": 71488,
+        "params_model": 156483,
+        "elapsed_sec": 15.817,
+        "cpu_sec": 26.625,
+        "peak_vram_allocated_bytes": 122229760,
+        "peak_vram_reserved_bytes": 157286400,
+        "first_loss": 0.03054,
+        "last_loss": 0.02029
+      },
+      "wall_sec": 15.86
+    }
+  },
+  "elapsed_sec": 81.216
+}

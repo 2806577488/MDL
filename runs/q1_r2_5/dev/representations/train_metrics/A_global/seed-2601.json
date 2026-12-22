@@ -1,0 +1,25 @@
+{
+  "method": "A_global",
+  "seed": 2601,
+  "stage": "dev",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\A_global\\seed-2601.pt",
+  "summary": {
+    "mode": "online_s3_sil",
+    "strategy": "A_global",
+    "run_seed": 2601,
+    "episodes_seen": 300,
+    "updates": 900,
+    "batch_frames": 32,
+    "replay_samples": 28800,
+    "crops_seen": 0,
+    "params_encoder": 494336,
+    "params_decoder": 259476,
+    "elapsed_sec": 9.71,
+    "cpu_sec": 19.922,
+    "peak_vram_allocated_bytes": 112001536,
+    "peak_vram_reserved_bytes": 148897792,
+    "first_loss": 1.54565,
+    "last_loss": 0.16587
+  },
+  "wall_sec": 12.349
+}

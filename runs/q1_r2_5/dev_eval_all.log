@@ -1,0 +1,57 @@
+[r2.5-eval] A_global seed=2601 ...
+    A_global seed=2601 val episode 20/100
+    A_global seed=2601 val episode 40/100
+    A_global seed=2601 val episode 60/100
+    A_global seed=2601 val episode 80/100
+    A_global seed=2601 val episode 100/100
+[r2.5-eval] A_global seed=2601: region recall=0.0 iou=0.0543 rank1=0.8506 auroc=0.878 hard_rank1=0.7728 recovery=0.8478 amb_forced=0.803 wall=2.633s
+[r2.5-eval] A_global seed=2602 ...
+    A_global seed=2602 val episode 20/100
+    A_global seed=2602 val episode 40/100
+    A_global seed=2602 val episode 60/100
+    A_global seed=2602 val episode 80/100
+    A_global seed=2602 val episode 100/100
+[r2.5-eval] A_global seed=2602: region recall=0.0 iou=0.0567 rank1=0.8798 auroc=0.8696 hard_rank1=0.8244 recovery=0.9111 amb_forced=0.4848 wall=2.506s
+[r2.5-eval] B_ctf1 seed=2601 ...
+    B_ctf1 seed=2601 val episode 20/100
+    B_ctf1 seed=2601 val episode 40/100
+    B_ctf1 seed=2601 val episode 60/100
+    B_ctf1 seed=2601 val episode 80/100
+    B_ctf1 seed=2601 val episode 100/100
+[r2.5-eval] B_ctf1 seed=2601: region recall=0.9518 iou=0.9359 rank1=0.4002 auroc=0.9329 hard_rank1=0.3737 recovery=0.9348 amb_forced=0.0303 wall=4.401s
+[r2.5-eval] B_ctf1 seed=2602 ...
+    B_ctf1 seed=2602 val episode 20/100
+    B_ctf1 seed=2602 val episode 40/100
+    B_ctf1 seed=2602 val episode 60/100
+    B_ctf1 seed=2602 val episode 80/100
+    B_ctf1 seed=2602 val episode 100/100
+[r2.5-eval] B_ctf1 seed=2602: region recall=0.9553 iou=0.9354 rank1=0.3577 auroc=0.9019 hard_rank1=0.3915 recovery=0.9556 amb_forced=0.0 wall=4.38s
+[r2.5-eval] C_oracle seed=2601 ...
+    C_oracle seed=2601 val episode 20/100
+    C_oracle seed=2601 val episode 40/100
+    C_oracle seed=2601 val episode 60/100
+    C_oracle seed=2601 val episode 80/100
+    C_oracle seed=2601 val episode 100/100
+[r2.5-eval] C_oracle seed=2601: region recall=1.0 iou=1.0 rank1=0.3325 auroc=0.8263 hard_rank1=0.3453 recovery=1.0 amb_forced=0.0 wall=3.182s
+[r2.5-eval] C_oracle seed=2602 ...
+    C_oracle seed=2602 val episode 20/100
+    C_oracle seed=2602 val episode 40/100
+    C_oracle seed=2602 val episode 60/100
+    C_oracle seed=2602 val episode 80/100
+    C_oracle seed=2602 val episode 100/100
+[r2.5-eval] C_oracle seed=2602: region recall=1.0 iou=1.0 rank1=0.3283 auroc=0.8052 hard_rank1=0.3626 recovery=0.9778 amb_forced=0.0 wall=3.275s
+[r2.5-eval] D_slots seed=2601 ...
+    D_slots seed=2601 val episode 20/100
+    D_slots seed=2601 val episode 40/100
+    D_slots seed=2601 val episode 60/100
+    D_slots seed=2601 val episode 80/100
+    D_slots seed=2601 val episode 100/100
+[r2.5-eval] D_slots seed=2601: region recall=0.0 iou=0.0 rank1=None auroc=None hard_rank1=None recovery=0.0 amb_forced=0.0 wall=3.579s
+[r2.5-eval] D_slots seed=2602 ...
+    D_slots seed=2602 val episode 20/100
+    D_slots seed=2602 val episode 40/100
+    D_slots seed=2602 val episode 60/100
+    D_slots seed=2602 val episode 80/100
+    D_slots seed=2602 val episode 100/100
+[r2.5-eval] D_slots seed=2602: region recall=0.0 iou=0.0 rank1=None auroc=None hard_rank1=None recovery=0.0 amb_forced=0.0 wall=3.494s
+[r2.5-eval] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\q1_r2_5\dev\eval\summary.json elapsed 27.478

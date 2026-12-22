@@ -1,0 +1,15 @@
+[r2.5-eval] A_global seed=2601 ...
+    A_global seed=2601 val episode 20/100
+    A_global seed=2601 val episode 40/100
+    A_global seed=2601 val episode 60/100
+    A_global seed=2601 val episode 80/100
+    A_global seed=2601 val episode 100/100
+[r2.5-eval] A_global seed=2601: region recall=0.0 iou=0.0543 rank1=None auroc=None hard_rank1=None recovery=0.0 amb_forced=0.0 wall=2.351s
+[r2.5-eval] A_global seed=2602 ...
+    A_global seed=2602 val episode 20/100
+    A_global seed=2602 val episode 40/100
+    A_global seed=2602 val episode 60/100
+    A_global seed=2602 val episode 80/100
+    A_global seed=2602 val episode 100/100
+[r2.5-eval] A_global seed=2602: region recall=0.0 iou=0.0567 rank1=None auroc=None hard_rank1=None recovery=0.0 amb_forced=0.0 wall=2.246s
+[r2.5-eval] wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\q1_r2_5\dev\eval\summary.json elapsed 4.6

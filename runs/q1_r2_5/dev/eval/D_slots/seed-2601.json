@@ -1,0 +1,55 @@
+{
+  "method": "D_slots",
+  "seed": 2601,
+  "split": "val",
+  "n_val_episodes": 100,
+  "region": {
+    "n_visible_object_frames": 1907,
+    "object_recall_iou050": 0.0,
+    "mean_best_iou": 0.0,
+    "mean_best_precision": 0.0001,
+    "mean_best_recall": 0.0001,
+    "fg_bg_pixel_accuracy": 0.9424,
+    "pixel_cluster_ari_mean": -0.023,
+    "pixel_cluster_ari_n_frames": 300
+  },
+  "identity_d_or_global": {
+    "n_samples": 0,
+    "coverage": 0.0,
+    "rank1": null,
+    "auroc": null,
+    "hard_rank1": null,
+    "hard_auroc": null,
+    "same_minus_diff_cos": null
+  },
+  "identity_raw_pixel_oracle_crop": {
+    "n_samples": 1907,
+    "coverage": 1.0,
+    "rank1": 0.5317,
+    "auroc": 0.9577,
+    "hard_rank1": 0.4785,
+    "hard_auroc": 0.7865,
+    "same_minus_diff_cos": 0.17408,
+    "n_valid_rank1_queries": 1907,
+    "n_parallel_twin_queries": 999,
+    "hard_pos_pairs": 14448,
+    "hard_neg_pairs": 30000
+  },
+  "tracking": {
+    "clear_object_frames": 1797,
+    "stable_clear_coverage": 0.0,
+    "wrong_confident_stable_clear_rate": 0.0,
+    "id_switch_pairs": 0,
+    "id_switches": 0,
+    "id_switch_rate": null,
+    "ambiguous_object_frames_t_ge_2": 66,
+    "ambiguous_forced_stable_singleton_rate": 0.0,
+    "ambiguous_candidate_retention_rate": 0.0,
+    "reappearance_events": 46,
+    "history_recovery_rate": 0.0,
+    "appearance_only_recovery_rate": 0.0,
+    "history_minus_appearance_only": 0.0
+  },
+  "note": "all oracle matching is evaluation-only; raw-pixel baseline uses oracle object crops, is not a learner proposal.",
+  "wall_sec": 3.579
+}

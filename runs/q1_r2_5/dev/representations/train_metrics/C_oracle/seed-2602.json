@@ -1,0 +1,25 @@
+{
+  "method": "C_oracle",
+  "seed": 2602,
+  "stage": "dev",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\C_oracle\\seed-2602.pt",
+  "summary": {
+    "mode": "online_s3_sil",
+    "strategy": "C_oracle",
+    "run_seed": 2602,
+    "episodes_seen": 300,
+    "updates": 900,
+    "batch_frames": 32,
+    "replay_samples": 28800,
+    "crops_seen": 5927,
+    "params_encoder": 494336,
+    "params_decoder": 259476,
+    "elapsed_sec": 16.63,
+    "cpu_sec": 32.312,
+    "peak_vram_allocated_bytes": 112001536,
+    "peak_vram_reserved_bytes": 125829120,
+    "first_loss": 1.36202,
+    "last_loss": 0.40022
+  },
+  "wall_sec": 16.705
+}

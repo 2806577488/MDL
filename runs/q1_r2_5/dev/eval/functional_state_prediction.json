@@ -1,0 +1,47 @@
+{
+  "format": "mdl-q1-r2.5-functional-v1",
+  "task": "D state delta prediction from current object state + action (ridge readout, frozen encoder/proposals)",
+  "fit": {
+    "seed": 2601,
+    "n_examples": 200
+  },
+  "test": {
+    "seed": 2602,
+    "n_examples": 868
+  },
+  "features": [
+    "cx/80",
+    "cy/80",
+    "w/80",
+    "h/80",
+    "area/6400",
+    "action_dx",
+    "action_dy",
+    "action_dtheta/15"
+  ],
+  "target": [
+    "d_cx/80",
+    "d_cy/80",
+    "d_w/80",
+    "d_h/80",
+    "d_area/6400"
+  ],
+  "rmse_five_state_dims": [
+    0.06139,
+    0.06191,
+    0.02694,
+    0.02246,
+    0.00474
+  ],
+  "rmse_mean_over_five_dims": 0.03549,
+  "persistence_rmse_mean": 0.0356,
+  "persistence_rmse_five_dims": [
+    0.06123,
+    0.06183,
+    0.02622,
+    0.02403,
+    0.00471
+  ],
+  "relative_improvement": 0.0033,
+  "note": "Readout fitted on dev seed2601 validation objects, tested on independent seed2602 validation scenes; oracle only matches candidates to objects for evaluation; no model training on labels."
+}

@@ -1,0 +1,26 @@
+{
+  "method": "D_slots",
+  "seed": 2602,
+  "stage": "dev",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\D_slots\\seed-2602.pt",
+  "summary": {
+    "mode": "online_slot_reconstruction_transition",
+    "strategy": "D_slots",
+    "run_seed": 2602,
+    "episodes_seen": 300,
+    "updates": 900,
+    "batch_pairs": 16,
+    "batch_frames": 32,
+    "replay_frames": 28800,
+    "replay_samples": 28800,
+    "params_encoder": 71488,
+    "params_model": 246866,
+    "elapsed_sec": 19.072,
+    "cpu_sec": 49.734,
+    "peak_vram_allocated_bytes": 338214912,
+    "peak_vram_reserved_bytes": 444596224,
+    "first_loss": 0.03072,
+    "last_loss": 0.01116
+  },
+  "wall_sec": 19.125
+}

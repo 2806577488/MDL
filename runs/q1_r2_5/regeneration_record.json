@@ -1,0 +1,98 @@
+{
+  "format": "mdl-q1-r2.5-regeneration-v1",
+  "protocol": "mdl-q1-r2.5-v1.0",
+  "audit_seed": [
+    2591,
+    2592
+  ],
+  "cases": [
+    {
+      "plan": "move",
+      "seed": 2591300,
+      "digest": "ea60078abaa65908fd53935bb63fe57387e0edccc15c4b630adea37d6b660ea2",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "rotate_scale",
+      "seed": 2591301,
+      "digest": "7647d8ed369cebe1c219dfc040952fee248584142c26e192be53319fd0429d61",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "partial_occlusion",
+      "seed": 2591302,
+      "digest": "c0ab55b169ec46116deb7a49bfa48e95935c805d2be095ccc5b5fedeae68c298",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "full_occlusion",
+      "seed": 2591303,
+      "digest": "491aae42beb54dbe43c1cf00982d1106b31ed72ccc94e314d43cac953b4a2ec0",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "leave_return",
+      "seed": 2591304,
+      "digest": "0e77a0741aa273f3fd1cb60089d059ff10e9f173e5be1446396f212a30d04256",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "crossing",
+      "seed": 2591305,
+      "digest": "5b35377b2d09f6c8714b49c8d10ed97f2e610f883d3d1874082168e8c5336d39",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "background_change",
+      "seed": 2591306,
+      "digest": "92d02033c3099085077b6328f2ddce2f55662129ef5cb4f282685e7e53d8624b",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    },
+    {
+      "plan": "multi_motion",
+      "seed": 2591307,
+      "digest": "56162fe50d57a09fc5d4ac69395d11055eab14ed5c530a0ccdb5a27dc4eb570c",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 3
+    },
+    {
+      "plan": "ambiguous_swap",
+      "seed": 2591308,
+      "digest": "b9f729337ddc7d04a5c586bbec18ae1b41eae0500cc384fbdbe600a6d1ab4012",
+      "same_generation_and_replay": true,
+      "actions": 8,
+      "observations": 9,
+      "objects": 2
+    }
+  ],
+  "all_equal_and_replay": true,
+  "env_audit_all_checks_ok": true,
+  "formal_test_dir_exists": false,
+  "frozen_record_exists": false,
+  "note": "verification renders only; no model training/optimization. Formal Test not run because Stage B gates failed.",
+  "generated_digest": "4176dee451f59d10b4ef26c0dc8e6c00f16826b5c4131c18bac97bae51a3a58d",
+  "matches_previous_record": true
+}

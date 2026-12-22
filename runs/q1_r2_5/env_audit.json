@@ -1,0 +1,54 @@
+{
+  "format": "mdl-q1-r2.5-env-audit-v1",
+  "protocol": "mdl-q1-r2.5-v1.0",
+  "audit_seeds": [
+    2591,
+    2592
+  ],
+  "n_cases": 162,
+  "plan_counts": {
+    "move": 18,
+    "rotate_scale": 18,
+    "partial_occlusion": 18,
+    "full_occlusion": 18,
+    "leave_return": 18,
+    "crossing": 18,
+    "background_change": 18,
+    "multi_motion": 18,
+    "ambiguous_swap": 18
+  },
+  "n_objects_counts": {
+    "2": 116,
+    "3": 46
+  },
+  "event_presence_counts": {
+    "rotation": 99,
+    "resize": 36,
+    "partial_occlusion": 18,
+    "full_occlusion": 18,
+    "reappear": 54,
+    "offscreen": 18,
+    "crossing": 18,
+    "background_change": 18,
+    "ambiguous": 18,
+    "movement": 162
+  },
+  "duplicate_appearance_episode_count": 95,
+  "crossing_cases": 18,
+  "crossing_with_mask_overlap": 18,
+  "ambiguous_episodes": 18,
+  "ambiguous_visual_equal_under_hidden_swap": 18,
+  "ambiguous_candidate_set_correct": 18,
+  "isolation_ok": 162,
+  "fixed_camera_ok": 162,
+  "budget_ok": 162,
+  "visible_fraction_range_violations": 0,
+  "clear_case_oracle_candidate_singleton_ok": 144,
+  "determinism_checked": 6,
+  "determinism_ok": 6,
+  "replay_checked": 6,
+  "replay_ok": 6,
+  "all_plans_present": true,
+  "all_event_types_present": true,
+  "all_checks_ok": true
+}

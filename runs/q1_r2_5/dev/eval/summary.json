@@ -1,0 +1,104 @@
+{
+  "format": "mdl-q1-r2.5-eval-summary-v1",
+  "protocol": "mdl-q1-r2.5-v1.0",
+  "stage": "dev",
+  "seeds": [
+    2601,
+    2602
+  ],
+  "methods": {
+    "A_global": {
+      "per_seed_json": [
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\A_global\\seed-2601.json",
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\A_global\\seed-2602.json"
+      ],
+      "region_recall": 0.0,
+      "region_iou": 0.0555,
+      "region_pixel_ari": 0.0019,
+      "rank1": 0.8652,
+      "auroc": 0.8738,
+      "hard_rank1": 0.7986,
+      "hard_auroc": 0.8573,
+      "identity_coverage": 1.0,
+      "id_switch_rate": 0.0855,
+      "history_recovery": 0.8795,
+      "appearance_only_recovery": 0.9232,
+      "clean_stable_coverage": 0.5179,
+      "wrong_confident_clear": 0.0585,
+      "ambiguous_forced_stable": 0.6439,
+      "ambiguous_candidate_retention": 0.3561,
+      "raw_rank1": 0.5398,
+      "raw_auroc": 0.9461
+    },
+    "B_ctf1": {
+      "per_seed_json": [
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\B_ctf1\\seed-2601.json",
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\B_ctf1\\seed-2602.json"
+      ],
+      "region_recall": 0.9536,
+      "region_iou": 0.9356,
+      "region_pixel_ari": 0.9289,
+      "rank1": 0.379,
+      "auroc": 0.9174,
+      "hard_rank1": 0.3826,
+      "hard_auroc": 0.8043,
+      "identity_coverage": 0.9617,
+      "id_switch_rate": 0.053,
+      "history_recovery": 0.9452,
+      "appearance_only_recovery": 0.6034,
+      "clean_stable_coverage": 0.0814,
+      "wrong_confident_clear": 0.0546,
+      "ambiguous_forced_stable": 0.0152,
+      "ambiguous_candidate_retention": 0.9849,
+      "raw_rank1": 0.5398,
+      "raw_auroc": 0.9461
+    },
+    "C_oracle": {
+      "per_seed_json": [
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\C_oracle\\seed-2601.json",
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\C_oracle\\seed-2602.json"
+      ],
+      "region_recall": 1.0,
+      "region_iou": 1.0,
+      "region_pixel_ari": 1.0,
+      "rank1": 0.3304,
+      "auroc": 0.8157,
+      "hard_rank1": 0.3539,
+      "hard_auroc": 0.7309,
+      "identity_coverage": 1.0,
+      "id_switch_rate": 0.039,
+      "history_recovery": 0.9889,
+      "appearance_only_recovery": 0.6812,
+      "clean_stable_coverage": 0.1643,
+      "wrong_confident_clear": 0.0752,
+      "ambiguous_forced_stable": 0.0,
+      "ambiguous_candidate_retention": 1.0,
+      "raw_rank1": 0.5398,
+      "raw_auroc": 0.9461
+    },
+    "D_motion": {
+      "per_seed_json": [
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\D_motion\\seed-2601.json",
+        "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\eval\\D_motion\\seed-2602.json"
+      ],
+      "region_recall": 0.2503,
+      "region_iou": 0.2441,
+      "region_pixel_ari": 0.377,
+      "rank1": 0.3751,
+      "auroc": 0.9026,
+      "hard_rank1": 0.3308,
+      "hard_auroc": 0.736,
+      "identity_coverage": 0.3715,
+      "id_switch_rate": 0.042,
+      "history_recovery": 0.3543,
+      "appearance_only_recovery": 0.2766,
+      "clean_stable_coverage": 0.0746,
+      "wrong_confident_clear": 0.0593,
+      "ambiguous_forced_stable": 0.0227,
+      "ambiguous_candidate_retention": 0.4697,
+      "raw_rank1": 0.5398,
+      "raw_auroc": 0.9461
+    }
+  },
+  "elapsed_sec": 27.679
+}
