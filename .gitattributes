@@ -1,0 +1,10 @@
+# Q1-R2.4 frozen source/evidence hashes are computed on LF text bytes.
+# Keep these files LF on every platform checkout so FROZEN.json verifies in
+# fresh GitHub clones even when core.autocrlf=true on Windows.
+mdl/q1_r2_4/*.py text eol=lf
+mdl/q1_r2_3/policies.py text eol=lf
+mdl/q1_r2_3/camera.py text eol=lf
+runs/q1_r2_4/*.json text eol=lf
+runs/q1_r2_4/*/*.json text eol=lf
+runs/q1_r2_4/*/*/*.json text eol=lf
+docs/q1_r2_4/*.md text eol=lf
