@@ -1,0 +1,19 @@
+{
+  "protocol": "mdl-q1-r2.6-v2.0",
+  "seed": 2602,
+  "encoder": "A_global",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\A_global\\seed-2602.pt",
+  "K_VALUES": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "MAX_MATCH_DISTANCE_PX": 8.0,
+  "AMBIGUITY_MARGIN_PX": 2.0,
+  "TAU_COSINE": 0.02,
+  "TAU_FUSED": 0.1,
+  "BOOTSTRAP_N": 2000,
+  "BOOTSTRAP_SEED": 20261231,
+  "note": "No training; frozen encoder; position-only history builder; oracle IDs only in evaluator ledger."
+}

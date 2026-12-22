@@ -1,0 +1,70 @@
+{
+  "format": "mdl-q1-r2.6-stage-a-audit-v1",
+  "protocol": "mdl-q1-r2.6-v2.0",
+  "seeds": [
+    2601,
+    2602
+  ],
+  "per_seed": {
+    "2601": {
+      "encoder": "A_global",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\A_global\\seed-2601.pt",
+      "n_episodes": 100,
+      "n_objects_detections": 1907,
+      "n_tracks": 228,
+      "n_queries": 1679,
+      "n_ambiguous_post_queries_oracle": 66,
+      "candidate_count_mean": 2.391,
+      "checks": {
+        "no_forbidden_detection_fields": true,
+        "no_forbidden_query_fields": true,
+        "no_forbidden_candidate_fields": true,
+        "history_strictly_before_query": true,
+        "current_observation_not_in_candidates": true,
+        "no_cross_episode_candidates": true,
+        "A_equals_B_K1": true,
+        "deterministic_episode_generation": true,
+        "only_dev_seeds": true,
+        "features_finite": true,
+        "feature_norms_one": true
+      },
+      "observed_seeds": [
+        2601
+      ],
+      "features_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_6\\dev\\seed-2601\\features.npz",
+      "observations_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_6\\dev\\seed-2601\\observations_oracle.jsonl",
+      "queries_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_6\\dev\\seed-2601\\queries_oracle.jsonl"
+    },
+    "2602": {
+      "encoder": "A_global",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_5\\dev\\representations\\ckpt\\A_global\\seed-2602.pt",
+      "n_episodes": 100,
+      "n_objects_detections": 1989,
+      "n_tracks": 237,
+      "n_queries": 1752,
+      "n_ambiguous_post_queries_oracle": 66,
+      "candidate_count_mean": 2.492,
+      "checks": {
+        "no_forbidden_detection_fields": true,
+        "no_forbidden_query_fields": true,
+        "no_forbidden_candidate_fields": true,
+        "history_strictly_before_query": true,
+        "current_observation_not_in_candidates": true,
+        "no_cross_episode_candidates": true,
+        "A_equals_B_K1": true,
+        "deterministic_episode_generation": true,
+        "only_dev_seeds": true,
+        "features_finite": true,
+        "feature_norms_one": true
+      },
+      "observed_seeds": [
+        2602
+      ],
+      "features_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_6\\dev\\seed-2602\\features.npz",
+      "observations_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_6\\dev\\seed-2602\\observations_oracle.jsonl",
+      "queries_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_6\\dev\\seed-2602\\queries_oracle.jsonl"
+    }
+  },
+  "all_checks_ok": true,
+  "elapsed_sec": 6.19
+}

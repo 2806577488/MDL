@@ -1,0 +1,10 @@
+{
+  "protocol": "mdl-q1-r2.6-v2.0",
+  "seeds": [
+    2601,
+    2602
+  ],
+  "encoder": "A_global",
+  "elapsed_sec": 10.171,
+  "note": "No training; diagnostic only; dev seeds 2601/2602 validation; no test seeds."
+}
