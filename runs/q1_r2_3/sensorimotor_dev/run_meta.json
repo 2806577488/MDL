@@ -1,0 +1,704 @@
+{
+  "format": "mdl-q1-r2.3-sensorimotor-run-v1",
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "stage": "dev",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "steps": 1200,
+  "train_data": {
+    "path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\datasets\\C_random_dev_train.npz",
+    "episodes": 300,
+    "transitions": 2400,
+    "observed_actions": "C_random training amplitudes",
+    "features": "visible RGB frames + camera_action + camera_state_sensor only; no oracle"
+  },
+  "eval_data": {
+    "path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\datasets\\C_random_dev_val.npz",
+    "episodes": 100,
+    "transitions": 800,
+    "observed_actions": "unseen action amplitudes 0.125/0.375/0.625/0.875; unseen scene seeds"
+  },
+  "runs": {
+    "1001": {
+      "summary": {
+        "seed": 1001,
+        "steps": 1200,
+        "batch_size": 64,
+        "lr": 0.001,
+        "params": 623395,
+        "elapsed_sec": 14.405,
+        "peak_vram_allocated_bytes": 72241664,
+        "history": [
+          {
+            "step": 1,
+            "loss": 0.45019635558128357,
+            "frame_mse": 0.11441419273614883,
+            "state_mse": 0.33578217029571533
+          },
+          {
+            "step": 101,
+            "loss": 0.030458688735961914,
+            "frame_mse": 0.005918513052165508,
+            "state_mse": 0.02454017661511898
+          },
+          {
+            "step": 201,
+            "loss": 0.024681441485881805,
+            "frame_mse": 0.0031268165912479162,
+            "state_mse": 0.021554624661803246
+          },
+          {
+            "step": 301,
+            "loss": 0.038060955703258514,
+            "frame_mse": 0.005075773689895868,
+            "state_mse": 0.032985180616378784
+          },
+          {
+            "step": 401,
+            "loss": 0.028726067394018173,
+            "frame_mse": 0.003573507536202669,
+            "state_mse": 0.02515256032347679
+          },
+          {
+            "step": 501,
+            "loss": 0.02282850071787834,
+            "frame_mse": 0.003896001260727644,
+            "state_mse": 0.01893249899148941
+          },
+          {
+            "step": 601,
+            "loss": 0.02793954126536846,
+            "frame_mse": 0.0027023928705602884,
+            "state_mse": 0.025237148627638817
+          },
+          {
+            "step": 701,
+            "loss": 0.020206566900014877,
+            "frame_mse": 0.004895513411611319,
+            "state_mse": 0.015311053022742271
+          },
+          {
+            "step": 801,
+            "loss": 0.025522548705339432,
+            "frame_mse": 0.0034594128374010324,
+            "state_mse": 0.022063136100769043
+          },
+          {
+            "step": 901,
+            "loss": 0.025224966928362846,
+            "frame_mse": 0.004032491240650415,
+            "state_mse": 0.021192476153373718
+          },
+          {
+            "step": 1001,
+            "loss": 0.02473459206521511,
+            "frame_mse": 0.002743219491094351,
+            "state_mse": 0.021991372108459473
+          },
+          {
+            "step": 1101,
+            "loss": 0.02497500367462635,
+            "frame_mse": 0.004072177689522505,
+            "state_mse": 0.02090282551944256
+          },
+          {
+            "step": 1200,
+            "loss": 0.023294268175959587,
+            "frame_mse": 0.0037023345939815044,
+            "state_mse": 0.019591933116316795
+          }
+        ]
+      },
+      "train_metrics": {
+        "n_transitions": 2400,
+        "next_frame_mse": 0.003356,
+        "copy_current_frame_mse": 0.002854,
+        "mse_improvement_over_copy": -0.1759,
+        "camera_state_mae": 0.08997,
+        "camera_state_rmse": 0.14516,
+        "camera_state_per_dim_mae": [
+          0.10386,
+          0.09683,
+          0.06921
+        ],
+        "change_magnitude_corr": 0.1746,
+        "delta_sign_accuracy": 1.0,
+        "delta_corr_per_dim": [
+          0.8849,
+          0.8994,
+          0.9345
+        ]
+      },
+      "eval_metrics": {
+        "n_transitions": 800,
+        "next_frame_mse": 0.007609,
+        "copy_current_frame_mse": 0.002466,
+        "mse_improvement_over_copy": -2.086,
+        "camera_state_mae": 0.06589,
+        "camera_state_rmse": 0.09972,
+        "camera_state_per_dim_mae": [
+          0.08148,
+          0.07365,
+          0.04255
+        ],
+        "change_magnitude_corr": 0.0773,
+        "delta_sign_accuracy": 0.9836,
+        "delta_corr_per_dim": [
+          0.8884,
+          0.9034,
+          0.9679
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\sensorimotor_dev\\seed-1001.pt"
+    },
+    "1002": {
+      "summary": {
+        "seed": 1002,
+        "steps": 1200,
+        "batch_size": 64,
+        "lr": 0.001,
+        "params": 623395,
+        "elapsed_sec": 14.401,
+        "peak_vram_allocated_bytes": 77397504,
+        "history": [
+          {
+            "step": 1,
+            "loss": 0.47789639234542847,
+            "frame_mse": 0.13054437935352325,
+            "state_mse": 0.347351998090744
+          },
+          {
+            "step": 101,
+            "loss": 0.022209417074918747,
+            "frame_mse": 0.003646004246547818,
+            "state_mse": 0.018563412129878998
+          },
+          {
+            "step": 201,
+            "loss": 0.026464741677045822,
+            "frame_mse": 0.004854645114392042,
+            "state_mse": 0.021610096096992493
+          },
+          {
+            "step": 301,
+            "loss": 0.023334091529250145,
+            "frame_mse": 0.0033264546655118465,
+            "state_mse": 0.02000763639807701
+          },
+          {
+            "step": 401,
+            "loss": 0.03665851056575775,
+            "frame_mse": 0.00438081007450819,
+            "state_mse": 0.03227769955992699
+          },
+          {
+            "step": 501,
+            "loss": 0.023995377123355865,
+            "frame_mse": 0.0026869249995797873,
+            "state_mse": 0.021308451890945435
+          },
+          {
+            "step": 601,
+            "loss": 0.025601541623473167,
+            "frame_mse": 0.0030550514347851276,
+            "state_mse": 0.022546490654349327
+          },
+          {
+            "step": 701,
+            "loss": 0.024997994303703308,
+            "frame_mse": 0.005148242227733135,
+            "state_mse": 0.0198497511446476
+          },
+          {
+            "step": 801,
+            "loss": 0.023317724466323853,
+            "frame_mse": 0.003288466716185212,
+            "state_mse": 0.020029257982969284
+          },
+          {
+            "step": 901,
+            "loss": 0.01933029294013977,
+            "frame_mse": 0.002881778869777918,
+            "state_mse": 0.01644851453602314
+          },
+          {
+            "step": 1001,
+            "loss": 0.02742758020758629,
+            "frame_mse": 0.0035152777563780546,
+            "state_mse": 0.023912303149700165
+          },
+          {
+            "step": 1101,
+            "loss": 0.026343325152993202,
+            "frame_mse": 0.0032272320240736008,
+            "state_mse": 0.0231160931289196
+          },
+          {
+            "step": 1200,
+            "loss": 0.02038099616765976,
+            "frame_mse": 0.003929368685930967,
+            "state_mse": 0.016451627016067505
+          }
+        ]
+      },
+      "train_metrics": {
+        "n_transitions": 2400,
+        "next_frame_mse": 0.003333,
+        "copy_current_frame_mse": 0.002854,
+        "mse_improvement_over_copy": -0.1679,
+        "camera_state_mae": 0.08757,
+        "camera_state_rmse": 0.14241,
+        "camera_state_per_dim_mae": [
+          0.09303,
+          0.09089,
+          0.07878
+        ],
+        "change_magnitude_corr": 0.2085,
+        "delta_sign_accuracy": 0.9994,
+        "delta_corr_per_dim": [
+          0.8945,
+          0.9037,
+          0.9341
+        ]
+      },
+      "eval_metrics": {
+        "n_transitions": 800,
+        "next_frame_mse": 0.007437,
+        "copy_current_frame_mse": 0.002466,
+        "mse_improvement_over_copy": -2.0161,
+        "camera_state_mae": 0.06551,
+        "camera_state_rmse": 0.09716,
+        "camera_state_per_dim_mae": [
+          0.0767,
+          0.06609,
+          0.05374
+        ],
+        "change_magnitude_corr": 0.1046,
+        "delta_sign_accuracy": 0.9836,
+        "delta_corr_per_dim": [
+          0.9023,
+          0.9145,
+          0.9641
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\sensorimotor_dev\\seed-1002.pt"
+    },
+    "1003": {
+      "summary": {
+        "seed": 1003,
+        "steps": 1200,
+        "batch_size": 64,
+        "lr": 0.001,
+        "params": 623395,
+        "elapsed_sec": 12.343,
+        "peak_vram_allocated_bytes": 77725184,
+        "history": [
+          {
+            "step": 1,
+            "loss": 0.42865705490112305,
+            "frame_mse": 0.11130679398775101,
+            "state_mse": 0.31735026836395264
+          },
+          {
+            "step": 101,
+            "loss": 0.03782873973250389,
+            "frame_mse": 0.004071960691362619,
+            "state_mse": 0.03375677764415741
+          },
+          {
+            "step": 201,
+            "loss": 0.02645534835755825,
+            "frame_mse": 0.002710034605115652,
+            "state_mse": 0.02374531328678131
+          },
+          {
+            "step": 301,
+            "loss": 0.019837472587823868,
+            "frame_mse": 0.0026319874450564384,
+            "state_mse": 0.017205484211444855
+          },
+          {
+            "step": 401,
+            "loss": 0.026435567066073418,
+            "frame_mse": 0.00268460251390934,
+            "state_mse": 0.023750964552164078
+          },
+          {
+            "step": 501,
+            "loss": 0.034212324768304825,
+            "frame_mse": 0.003696880768984556,
+            "state_mse": 0.03051544353365898
+          },
+          {
+            "step": 601,
+            "loss": 0.02201613038778305,
+            "frame_mse": 0.0022299138363450766,
+            "state_mse": 0.01978621631860733
+          },
+          {
+            "step": 701,
+            "loss": 0.02920045517385006,
+            "frame_mse": 0.003308788640424609,
+            "state_mse": 0.02589166723191738
+          },
+          {
+            "step": 801,
+            "loss": 0.024206751957535744,
+            "frame_mse": 0.005598011892288923,
+            "state_mse": 0.018608739599585533
+          },
+          {
+            "step": 901,
+            "loss": 0.03456545248627663,
+            "frame_mse": 0.0033322139643132687,
+            "state_mse": 0.03123323991894722
+          },
+          {
+            "step": 1001,
+            "loss": 0.02526371367275715,
+            "frame_mse": 0.004251029808074236,
+            "state_mse": 0.0210126843303442
+          },
+          {
+            "step": 1101,
+            "loss": 0.029044611379504204,
+            "frame_mse": 0.0034039902966469526,
+            "state_mse": 0.025640621781349182
+          },
+          {
+            "step": 1200,
+            "loss": 0.02282322384417057,
+            "frame_mse": 0.0028242908883839846,
+            "state_mse": 0.019998932257294655
+          }
+        ]
+      },
+      "train_metrics": {
+        "n_transitions": 2400,
+        "next_frame_mse": 0.003338,
+        "copy_current_frame_mse": 0.002854,
+        "mse_improvement_over_copy": -0.1697,
+        "camera_state_mae": 0.08847,
+        "camera_state_rmse": 0.14597,
+        "camera_state_per_dim_mae": [
+          0.09681,
+          0.1059,
+          0.0627
+        ],
+        "change_magnitude_corr": 0.1666,
+        "delta_sign_accuracy": 1.0,
+        "delta_corr_per_dim": [
+          0.8926,
+          0.8955,
+          0.9303
+        ]
+      },
+      "eval_metrics": {
+        "n_transitions": 800,
+        "next_frame_mse": 0.007542,
+        "copy_current_frame_mse": 0.002466,
+        "mse_improvement_over_copy": -2.0588,
+        "camera_state_mae": 0.06934,
+        "camera_state_rmse": 0.10481,
+        "camera_state_per_dim_mae": [
+          0.08241,
+          0.08601,
+          0.03961
+        ],
+        "change_magnitude_corr": 0.0723,
+        "delta_sign_accuracy": 0.9819,
+        "delta_corr_per_dim": [
+          0.8868,
+          0.8801,
+          0.9647
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\sensorimotor_dev\\seed-1003.pt"
+    },
+    "1004": {
+      "summary": {
+        "seed": 1004,
+        "steps": 1200,
+        "batch_size": 64,
+        "lr": 0.001,
+        "params": 623395,
+        "elapsed_sec": 12.143,
+        "peak_vram_allocated_bytes": 80385024,
+        "history": [
+          {
+            "step": 1,
+            "loss": 0.45194217562675476,
+            "frame_mse": 0.1068095937371254,
+            "state_mse": 0.34513258934020996
+          },
+          {
+            "step": 101,
+            "loss": 0.031937375664711,
+            "frame_mse": 0.00523037277162075,
+            "state_mse": 0.026707004755735397
+          },
+          {
+            "step": 201,
+            "loss": 0.021844428032636642,
+            "frame_mse": 0.0037669024895876646,
+            "state_mse": 0.01807752624154091
+          },
+          {
+            "step": 301,
+            "loss": 0.031131161376833916,
+            "frame_mse": 0.0027774199843406677,
+            "state_mse": 0.028353741392493248
+          },
+          {
+            "step": 401,
+            "loss": 0.04451918974518776,
+            "frame_mse": 0.003921608440577984,
+            "state_mse": 0.0405975803732872
+          },
+          {
+            "step": 501,
+            "loss": 0.026259709149599075,
+            "frame_mse": 0.0027339390944689512,
+            "state_mse": 0.023525770753622055
+          },
+          {
+            "step": 601,
+            "loss": 0.034585677087306976,
+            "frame_mse": 0.0039587197825312614,
+            "state_mse": 0.03062695823609829
+          },
+          {
+            "step": 701,
+            "loss": 0.021828072145581245,
+            "frame_mse": 0.003106074407696724,
+            "state_mse": 0.01872199773788452
+          },
+          {
+            "step": 801,
+            "loss": 0.024134263396263123,
+            "frame_mse": 0.0028844212647527456,
+            "state_mse": 0.021249841898679733
+          },
+          {
+            "step": 901,
+            "loss": 0.028283752501010895,
+            "frame_mse": 0.0043683964759111404,
+            "state_mse": 0.023915356025099754
+          },
+          {
+            "step": 1001,
+            "loss": 0.02432214841246605,
+            "frame_mse": 0.0033721630461513996,
+            "state_mse": 0.020949985831975937
+          },
+          {
+            "step": 1101,
+            "loss": 0.027476105839014053,
+            "frame_mse": 0.0027299602515995502,
+            "state_mse": 0.02474614605307579
+          },
+          {
+            "step": 1200,
+            "loss": 0.02542886510491371,
+            "frame_mse": 0.002901851199567318,
+            "state_mse": 0.022527014836668968
+          }
+        ]
+      },
+      "train_metrics": {
+        "n_transitions": 2400,
+        "next_frame_mse": 0.003204,
+        "copy_current_frame_mse": 0.002854,
+        "mse_improvement_over_copy": -0.1226,
+        "camera_state_mae": 0.09281,
+        "camera_state_rmse": 0.14472,
+        "camera_state_per_dim_mae": [
+          0.10144,
+          0.09888,
+          0.0781
+        ],
+        "change_magnitude_corr": 0.1875,
+        "delta_sign_accuracy": 1.0,
+        "delta_corr_per_dim": [
+          0.8857,
+          0.8995,
+          0.9346
+        ]
+      },
+      "eval_metrics": {
+        "n_transitions": 800,
+        "next_frame_mse": 0.006602,
+        "copy_current_frame_mse": 0.002466,
+        "mse_improvement_over_copy": -1.6774,
+        "camera_state_mae": 0.07203,
+        "camera_state_rmse": 0.10456,
+        "camera_state_per_dim_mae": [
+          0.08526,
+          0.0782,
+          0.05262
+        ],
+        "change_magnitude_corr": 0.0917,
+        "delta_sign_accuracy": 0.9819,
+        "delta_corr_per_dim": [
+          0.8843,
+          0.8911,
+          0.9619
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\sensorimotor_dev\\seed-1004.pt"
+    },
+    "1005": {
+      "summary": {
+        "seed": 1005,
+        "steps": 1200,
+        "batch_size": 64,
+        "lr": 0.001,
+        "params": 623395,
+        "elapsed_sec": 12.195,
+        "peak_vram_allocated_bytes": 76742144,
+        "history": [
+          {
+            "step": 1,
+            "loss": 0.40058061480522156,
+            "frame_mse": 0.09826330095529556,
+            "state_mse": 0.3023173213005066
+          },
+          {
+            "step": 101,
+            "loss": 0.024296149611473083,
+            "frame_mse": 0.004589538089931011,
+            "state_mse": 0.019706610590219498
+          },
+          {
+            "step": 201,
+            "loss": 0.024652844294905663,
+            "frame_mse": 0.0022339520510286093,
+            "state_mse": 0.02241889201104641
+          },
+          {
+            "step": 301,
+            "loss": 0.03885826840996742,
+            "frame_mse": 0.005243566352874041,
+            "state_mse": 0.03361470252275467
+          },
+          {
+            "step": 401,
+            "loss": 0.036536216735839844,
+            "frame_mse": 0.003969553392380476,
+            "state_mse": 0.03256666287779808
+          },
+          {
+            "step": 501,
+            "loss": 0.02849627658724785,
+            "frame_mse": 0.00410108920186758,
+            "state_mse": 0.024395188316702843
+          },
+          {
+            "step": 601,
+            "loss": 0.02463526837527752,
+            "frame_mse": 0.0029109648894518614,
+            "state_mse": 0.02172430418431759
+          },
+          {
+            "step": 701,
+            "loss": 0.023018423467874527,
+            "frame_mse": 0.0028902548365294933,
+            "state_mse": 0.020128168165683746
+          },
+          {
+            "step": 801,
+            "loss": 0.02508934773504734,
+            "frame_mse": 0.0027878177352249622,
+            "state_mse": 0.022301530465483665
+          },
+          {
+            "step": 901,
+            "loss": 0.02987601049244404,
+            "frame_mse": 0.002753692213445902,
+            "state_mse": 0.027122318744659424
+          },
+          {
+            "step": 1001,
+            "loss": 0.02623593434691429,
+            "frame_mse": 0.004471409134566784,
+            "state_mse": 0.021764524281024933
+          },
+          {
+            "step": 1101,
+            "loss": 0.025014808401465416,
+            "frame_mse": 0.0028303114231675863,
+            "state_mse": 0.022184496745467186
+          },
+          {
+            "step": 1200,
+            "loss": 0.021465890109539032,
+            "frame_mse": 0.003233611583709717,
+            "state_mse": 0.018232278525829315
+          }
+        ]
+      },
+      "train_metrics": {
+        "n_transitions": 2400,
+        "next_frame_mse": 0.003542,
+        "copy_current_frame_mse": 0.002854,
+        "mse_improvement_over_copy": -0.2413,
+        "camera_state_mae": 0.09036,
+        "camera_state_rmse": 0.14754,
+        "camera_state_per_dim_mae": [
+          0.10318,
+          0.09632,
+          0.07158
+        ],
+        "change_magnitude_corr": 0.1667,
+        "delta_sign_accuracy": 1.0,
+        "delta_corr_per_dim": [
+          0.8798,
+          0.8937,
+          0.9339
+        ]
+      },
+      "eval_metrics": {
+        "n_transitions": 800,
+        "next_frame_mse": 0.007794,
+        "copy_current_frame_mse": 0.002466,
+        "mse_improvement_over_copy": -2.1611,
+        "camera_state_mae": 0.06528,
+        "camera_state_rmse": 0.10079,
+        "camera_state_per_dim_mae": [
+          0.07808,
+          0.07374,
+          0.04402
+        ],
+        "change_magnitude_corr": 0.05,
+        "delta_sign_accuracy": 0.9868,
+        "delta_corr_per_dim": [
+          0.8983,
+          0.8932,
+          0.9642
+        ]
+      },
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\sensorimotor_dev\\seed-1005.pt"
+    }
+  },
+  "aggregate_eval": {
+    "mse_improvement_over_copy": -1.99988,
+    "camera_state_mae": 0.06761,
+    "change_magnitude_corr": 0.07918,
+    "delta_sign_accuracy": 0.98356,
+    "next_frame_mse": 0.0074,
+    "copy_current_frame_mse": 0.00247
+  },
+  "gate": {
+    "passed": false,
+    "checks": {
+      "next_frame_mse_improvement_over_copy": false,
+      "camera_state_mae": false,
+      "change_magnitude_corr": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<stdin>:35: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+crops (2700, 80, 80, 3)
+step 0 loss 1.444286584854126 0.0941384807229042 0.6785903573036194
+step 299 loss 0.27853673696517944 0.08294963091611862 0.10114067047834396
+step 599 loss 0.22313359379768372 0.07477694004774094 0.07517573237419128
+step 899 loss 0.21232150495052338 0.08364533632993698 0.06840553879737854
+base shape 0.2313 knn 0.2625 auroc 0.5069 ari 0.0081

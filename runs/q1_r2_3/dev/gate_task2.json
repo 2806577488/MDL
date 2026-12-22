@@ -1,0 +1,52 @@
+{
+  "passed": false,
+  "checks": {
+    "shape_ba_base_mean": true,
+    "seed_base_ge_50_count": true,
+    "shape_ba_base_ci_low": true,
+    "knn_shape_base_mean": true,
+    "shape_pair_auroc_mean": false,
+    "kmeans_shape_ari_mean": false,
+    "background_shape_ba_mean": true,
+    "size_shape_ba_mean": true,
+    "position_shape_ba_mean": true,
+    "retrieval_four_mean": true,
+    "d_minus_a_pp": true,
+    "d_minus_best_nonactive_pp": true
+  },
+  "values": {
+    "base_shape_ba": 0.7788,
+    "base_ci95_low": 0.7245,
+    "base_seed_values": [
+      0.775,
+      0.75,
+      0.725,
+      0.8125,
+      0.8313
+    ],
+    "a_base_shape_ba": 0.6175,
+    "best_bc_base_shape_ba": 0.6337,
+    "retrieval_four_mean": 0.4431
+  },
+  "gate": "Task2_dev",
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "policy": "D_uncertainty",
+  "primary_eval_view": {
+    "mode": "oracle_centered_fixed_zoom",
+    "zoom": 0.75,
+    "shape_independent": true
+  },
+  "baselines_base_shape_ba": {
+    "A_fixed": 0.6175,
+    "B_preset": 0.6337,
+    "C_random": 0.5487,
+    "D_uncertainty": 0.7788
+  }
+}

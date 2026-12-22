@@ -51,6 +51,15 @@
 - **C/Task 4**：按冻结协议 B 失败即停止。执行中曾错误提出事后偏离 D1 并跑 C_ctf1 dev（工程先验 CTF-1；base 形状 90.62%，区域 IoU 0.9806）；独立审查否决后 **D1 已撤销，C 仅保留为未授权探索性诊断，正式 Test 在第一个 seed 完成前中止**（残留隔离在 `aborted_formal_attempt/`，不可引用为结果）。**没有正式 Test 结果/正式 checkpoint；Task 4 未进入/尚未实现；不声称模型已自主发现对象。**
 - 自动测试：新增 16 项（协议/阶段门/防泄漏/区域/裁剪），全量 **226 项 OK（bundled skipped=6；torch 环境 skipped=1）**；固定种子两次重生成一致；阶段门硬保护拒绝 C dev/正式 Test。完整文档：[Q1-R2.2 索引](docs/q1_r2_2/README.md) · [最终报告](docs/q1_r2_2/Q1-R2.2-REPORT.md) · [基线审计](docs/q1_r2_2/Q1-R2.2-BASELINE-AUDIT.md) · [协议](docs/q1_r2_2/Q1-R2.2-PROTOCOL.md) · [可辨识性报告](docs/q1_r2_2/OBJECT-IDENTIFIABILITY-REPORT.md) · [D1 撤销记录](docs/q1_r2_2/Q1-R2.2-PROTOCOL-AMENDMENT-02-D1-REVOKED.md)。结果/证据：`runs/q1_r2_2/`。
 
+### Q1-R2.3（V1.0）主动感知与视点控制学习（2026-12-22）
+
+- **最终判定：Task 1 环境验收通过；Task 2 部分成功但开发阶段门失败；Task 3 开发诊断失败；Task 4、Level 2、正式 Test 未进入/未运行。** 旧 R2.1/R2.2 产物全部保留。
+- **Task 1（已实现/已验证）**：独立 160×160 场景、80×80 真实几何渲染的 pan/zoom/stop 摄像机；动作 [-1,1]、8 动作位/9 观察；pan/zoom 边界、设备状态反馈、逐动作可追溯、确定性回放。审计 1,560 episodes：对象不被相机改变 1560/1560、轨迹一致 1560/1560、重放完全一致 542/542、视野外 3210 帧均纯背景（无像素/Oracle 泄漏）。
+- **Task 2（4 策略×5 种子，每 replicate 300 episodes/2400 动作位/2700 观察）**：A 固定视角、B 预设路径、C 随机、D uncertainty-footprint 主动控制器（人工 novelty/目标尺度工程先验，不是学得策略）。在主评估视图（固定 zoom=0.75、仅 Oracle 位置居中；训练无 Oracle）上 D base 形状 BA **77.88%** vs A 61.75%/B 63.37%/C 54.87%；D−A +16.13pp、D−B +14.51pp；训练对象可见像素 1158.1 vs A 154.4，in-view 97.12% vs B 57.15%/C 70.0%。**正面信号：主动经验覆盖与线性形状可读性提高。**
+- **Task 2 阶段门失败**：D 形状 pair AUROC **0.5880<0.65**、形状 k-means ARI **0.0705<0.15**；默认全场景探针 24.13%≈随机；rotation 44.0%、occlusion 33.75%。**10/12 项通过但门 `passed=false`** → 正式 Test 未运行、Task 4/Level 2 未进入、未追加结构/损失挽救；无正式 Test checkpoint。观测控制显著改善经验，但未形成稳定几何/跨尺度不变量。
+- **Task 3（已实现/已运行 dev/失败）**：`SensorimotorNet` 623,395 参数，用 C_random 训练可见经验+未见幅度验证；next-frame MSE 0.00740 比 copy-current 0.00247 差约 3×（改善 −1.9999），相机状态 MAE 0.06761，变化幅度相关 0.07918 → 0/3 门槛通过；正式 Test 未运行。EIG lookahead 尚未实现；Task 4 标“阶段门未过/尚未实现”。
+- 固定种子重生成一致、阶段门工具拒绝 Test；自动测试（新增 18 项 torch-free + 2 项 torch sensorimotor）与 GitHub 干净克隆记录见 [Q1-R2.3 索引](docs/q1_r2_3/README.md)、[最终报告](docs/q1_r2_3/Q1-R2.3-REPORT.md)、[干净克隆验收](docs/q1_r2_3/CLEAN-CLONE-VERIFICATION.md)。结果/checkpoint/数据：`runs/q1_r2_3/`。
+
 完整细节见 [Phase 0C 任务书](docs/PHASE0C-TASKBOOK.md)（判据在正式训练前冻结）与 [Phase 0C 第一轮实验报告](docs/PHASE0C-REPORT.md)（含逐项通过/失败与失败分析）。
 
 ## 文档地图
@@ -63,6 +72,7 @@
 - **Q1-R2.1（V1.0）**：[总索引与失败状态](docs/q1_r2_1/README.md) · [Q1 实验协议](docs/q1_r2_1/Q1-PROTOCOL.md) · [可辨识性审计](docs/q1_r2_1/IDENTIFIABILITY-AUDIT.md) · [统一 episode 经验流](docs/q1_r2_1/EXPERIENCE-STREAM.md) · [Q1-R2.1-REPORT（失败）](docs/q1_r2_1/Q1-R2.1-REPORT.md) · [Q3-CALIBRATION（OPAL）](docs/q1_r2_1/Q3-CALIBRATION.md) · [Q2-EXPERIENCE-PREP（仅准备）](docs/q1_r2_1/Q2-EXPERIENCE-PREP.md)。
 - **干净克隆验收**：[Q1-R2.1 CLEAN-CLONE-VERIFICATION](docs/q1_r2_1/CLEAN-CLONE-VERIFICATION.md)：全新克隆 Q1/Q2/Q3 测试 59 项 OK；全量 210 项 OK（skipped=6 = 5 旧 torch + 1 依赖未上传 Phase0C 生成数据的 R1 registry 测试）。
 - **Q1-R2.2（2026-12-22）**：[总索引](docs/q1_r2_2/README.md) · [最终报告](docs/q1_r2_2/Q1-R2.2-REPORT.md) · [基线审计](docs/q1_r2_2/Q1-R2.2-BASELINE-AUDIT.md) · [冻结协议](docs/q1_r2_2/Q1-R2.2-PROTOCOL.md) · [可辨识性 A/B 报告](docs/q1_r2_2/OBJECT-IDENTIFIABILITY-REPORT.md) · [D1 撤销](docs/q1_r2_2/Q1-R2.2-PROTOCOL-AMENDMENT-02-D1-REVOKED.md) · [干净克隆验收](docs/q1_r2_2/CLEAN-CLONE-VERIFICATION.md)。**B 冻结门失败，C 未授权，正式 Test 未运行。**
+- **Q1-R2.3（2026-12-22）**：[总索引](docs/q1_r2_3/README.md) · [最终报告](docs/q1_r2_3/Q1-R2.3-REPORT.md) · [冻结协议](docs/q1_r2_3/Q1-R2.3-PROTOCOL.md) · [CAMERA-CONTROL](docs/q1_r2_3/CAMERA-CONTROL.md) · [ACTIVE-OBSERVATION](docs/q1_r2_3/ACTIVE-OBSERVATION-REPORT.md) · [SENSORIMOTOR-CALIBRATION](docs/q1_r2_3/SENSORIMOTOR-CALIBRATION.md) · [CROSS-VIEW-OBJECT（未进入）](docs/q1_r2_3/CROSS-VIEW-OBJECT-REPORT.md) · [ACTIVE-PERCEPTION-POLICY](docs/q1_r2_3/ACTIVE-PERCEPTION-POLICY.md) · [干净克隆验收](docs/q1_r2_3/CLEAN-CLONE-VERIFICATION.md)。**Task 2 门失败（AUROC/ARI 未过），Task 3 失败，正式 Test 未运行。**
 - [独立工程评审](docs/REVIEW-spec-v0.1.md)：两份初始文档的 P0/P1 缺口、可执行建议、需项目方拍板清单（Phase 0A/0B 阶段）。
 - [工程契约与架构（v0.1）](docs/ARCHITECTURE.md)：Phase 0A/0B 的世界规则、动作语义、数据格式、切分、指标口径与隔离边界。
 - [Phase 0A/0B 实验报告](docs/PHASE0-REPORT.md)：手工特征基线的两个种子结果与敏感性观察。

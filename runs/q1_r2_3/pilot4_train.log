@@ -1,0 +1,3 @@
+[r2.3-dev] policy=D_uncertainty seed=1001: training 300 camera episodes...
+[r2.3-dev] D_uncertainty seed=1001: base_shape=0.225 knn=0.2625 auroc=0.506 ari=0.0016 wall=25.088s
+[r2.3] wrote runs\q1_r2_3\pilot4\run_meta.json elapsed 25.381

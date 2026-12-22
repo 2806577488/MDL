@@ -1,0 +1,27 @@
+{
+  "gate": "Task3_dev",
+  "passed": false,
+  "checks": {
+    "next_frame_mse_improvement_over_copy": false,
+    "camera_state_mae": false,
+    "change_magnitude_corr": false
+  },
+  "aggregate_eval": {
+    "mse_improvement_over_copy": -1.99988,
+    "camera_state_mae": 0.06761,
+    "change_magnitude_corr": 0.07918,
+    "delta_sign_accuracy": 0.98356,
+    "next_frame_mse": 0.0074,
+    "copy_current_frame_mse": 0.00247
+  },
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "steps": 1200,
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "exploratory": false
+}

@@ -1,0 +1,80 @@
+{
+  "format": "mdl-q1-r2.3-policy-run-v1",
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "stage": "dev",
+  "policies": [
+    "A_fixed",
+    "B_preset",
+    "C_random",
+    "D_uncertainty"
+  ],
+  "model_seeds": [
+    1001
+  ],
+  "train_scene_seeds": [
+    30000,
+    30299
+  ],
+  "eval_scene_seeds": [
+    31000,
+    31099
+  ],
+  "probe_offset": 1000,
+  "device": "cuda",
+  "torch": "2.9.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "budget_per_model_replicate": {
+    "train_episodes": 300,
+    "train_camera_action_slots": 2400,
+    "train_observations": 2700,
+    "val_episodes": 100,
+    "val_camera_action_slots": 800,
+    "val_observations": 900,
+    "test_episodes": 0,
+    "test_observations": 0,
+    "human_semantic_labels_training": 0,
+    "external_pretrained_weights": 0,
+    "simulated_experiences": 0,
+    "gpu_augmented_observations": 0,
+    "replay_samples_per_model": 57600
+  },
+  "runs": {
+    "A_fixed:1001": {
+      "metrics_path": "runs\\q1_r2_3\\pilot2\\A_fixed\\seed-1001_metrics.json",
+      "checkpoint": "runs\\q1_r2_3\\pilot2\\A_fixed\\seed-1001.pt",
+      "base_shape_ba": 0.2812,
+      "base_knn_shape_ba": 0.2188,
+      "shape_auroc": 0.5047,
+      "kmeans_shape_ari": -0.0051,
+      "total_wall_sec": 17.415
+    },
+    "B_preset:1001": {
+      "metrics_path": "runs\\q1_r2_3\\pilot2\\B_preset\\seed-1001_metrics.json",
+      "checkpoint": "runs\\q1_r2_3\\pilot2\\B_preset\\seed-1001.pt",
+      "base_shape_ba": 0.2062,
+      "base_knn_shape_ba": 0.25,
+      "shape_auroc": 0.5045,
+      "kmeans_shape_ari": -0.0106,
+      "total_wall_sec": 14.079
+    },
+    "C_random:1001": {
+      "metrics_path": "runs\\q1_r2_3\\pilot2\\C_random\\seed-1001_metrics.json",
+      "checkpoint": "runs\\q1_r2_3\\pilot2\\C_random\\seed-1001.pt",
+      "base_shape_ba": 0.2313,
+      "base_knn_shape_ba": 0.25,
+      "shape_auroc": 0.5072,
+      "kmeans_shape_ari": -0.0046,
+      "total_wall_sec": 14.657
+    },
+    "D_uncertainty:1001": {
+      "metrics_path": "runs\\q1_r2_3\\pilot2\\D_uncertainty\\seed-1001_metrics.json",
+      "checkpoint": "runs\\q1_r2_3\\pilot2\\D_uncertainty\\seed-1001.pt",
+      "base_shape_ba": 0.2937,
+      "base_knn_shape_ba": 0.2562,
+      "shape_auroc": 0.5018,
+      "kmeans_shape_ari": 0.0009,
+      "total_wall_sec": 19.366
+    }
+  },
+  "elapsed_sec": 65.834
+}

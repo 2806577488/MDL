@@ -1,0 +1,35 @@
+{
+  "format": "mdl-q1-r2.3-overall-status-v1",
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "stage": "dev",
+  "task1_camera_all_contracts_ok": true,
+  "task2_gate_passed": false,
+  "task2_gate_checks": {
+    "shape_ba_base_mean": true,
+    "seed_base_ge_50_count": true,
+    "shape_ba_base_ci_low": true,
+    "knn_shape_base_mean": true,
+    "shape_pair_auroc_mean": false,
+    "kmeans_shape_ari_mean": false,
+    "background_shape_ba_mean": true,
+    "size_shape_ba_mean": true,
+    "position_shape_ba_mean": true,
+    "retrieval_four_mean": true,
+    "d_minus_a_pp": true,
+    "d_minus_best_nonactive_pp": true
+  },
+  "task3_gate_passed": false,
+  "task3_gate_checks": {
+    "next_frame_mse_improvement_over_copy": false,
+    "camera_state_mae": false,
+    "change_magnitude_corr": false
+  },
+  "formal_test_run": false,
+  "formal_test_checkpoint_count": 0,
+  "task4_status": "gated_off_not_entered",
+  "level2_status": "not_entered",
+  "eig_policy_status": "not_implemented",
+  "dev_model_replicates": 20,
+  "dev_episodes_observations": 72000,
+  "official_test_checkpoints": 0
+}

@@ -1,0 +1,233 @@
+{
+  "format": "mdl-q1-r2.3-policy-run-v1",
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "stage": "dev",
+  "policies": [
+    "A_fixed",
+    "B_preset",
+    "C_random",
+    "D_uncertainty"
+  ],
+  "model_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "train_scene_seeds": [
+    30000,
+    30299
+  ],
+  "eval_scene_seeds": [
+    34000,
+    34099
+  ],
+  "probe_offset": 2000,
+  "device": "cuda",
+  "torch": "2.9.1+cu130",
+  "primary_eval_view": {
+    "mode": "oracle_centered_fixed_zoom",
+    "zoom": 0.75,
+    "shape_independent": true
+  },
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "budget_per_model_replicate": {
+    "train_episodes": 300,
+    "train_camera_action_slots": 2400,
+    "train_observations": 2700,
+    "val_episodes": 100,
+    "val_camera_action_slots": 800,
+    "val_observations": 900,
+    "test_episodes": 0,
+    "test_observations": 0,
+    "human_semantic_labels_training": 0,
+    "external_pretrained_weights": 0,
+    "simulated_experiences": 0,
+    "gpu_augmented_observations": 0,
+    "replay_samples_per_model": 57600
+  },
+  "runs": {
+    "A_fixed:1001": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1001_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1001.pt",
+      "base_shape_ba": 0.625,
+      "base_knn_shape_ba": 0.5687,
+      "shape_auroc": 0.5704,
+      "kmeans_shape_ari": 0.1645,
+      "total_wall_sec": 20.299
+    },
+    "A_fixed:1002": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1002_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1002.pt",
+      "base_shape_ba": 0.6875,
+      "base_knn_shape_ba": 0.5938,
+      "shape_auroc": 0.5342,
+      "kmeans_shape_ari": -0.0094,
+      "total_wall_sec": 17.906
+    },
+    "A_fixed:1003": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1003_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1003.pt",
+      "base_shape_ba": 0.6562,
+      "base_knn_shape_ba": 0.5312,
+      "shape_auroc": 0.5419,
+      "kmeans_shape_ari": 0.0368,
+      "total_wall_sec": 15.855
+    },
+    "A_fixed:1004": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1004_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1004.pt",
+      "base_shape_ba": 0.5938,
+      "base_knn_shape_ba": 0.575,
+      "shape_auroc": 0.5881,
+      "kmeans_shape_ari": 0.252,
+      "total_wall_sec": 17.354
+    },
+    "A_fixed:1005": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1005_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\A_fixed\\seed-1005.pt",
+      "base_shape_ba": 0.525,
+      "base_knn_shape_ba": 0.5875,
+      "shape_auroc": 0.5262,
+      "kmeans_shape_ari": 0.0013,
+      "total_wall_sec": 16.122
+    },
+    "B_preset:1001": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1001_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1001.pt",
+      "base_shape_ba": 0.6375,
+      "base_knn_shape_ba": 0.6375,
+      "shape_auroc": 0.518,
+      "kmeans_shape_ari": -0.0119,
+      "total_wall_sec": 15.842
+    },
+    "B_preset:1002": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1002_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1002.pt",
+      "base_shape_ba": 0.6,
+      "base_knn_shape_ba": 0.7375,
+      "shape_auroc": 0.5203,
+      "kmeans_shape_ari": 0.0025,
+      "total_wall_sec": 15.909
+    },
+    "B_preset:1003": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1003_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1003.pt",
+      "base_shape_ba": 0.6562,
+      "base_knn_shape_ba": 0.6562,
+      "shape_auroc": 0.5281,
+      "kmeans_shape_ari": -0.0114,
+      "total_wall_sec": 18.127
+    },
+    "B_preset:1004": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1004_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1004.pt",
+      "base_shape_ba": 0.65,
+      "base_knn_shape_ba": 0.6062,
+      "shape_auroc": 0.523,
+      "kmeans_shape_ari": -0.0097,
+      "total_wall_sec": 16.298
+    },
+    "B_preset:1005": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1005_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\B_preset\\seed-1005.pt",
+      "base_shape_ba": 0.625,
+      "base_knn_shape_ba": 0.6937,
+      "shape_auroc": 0.5184,
+      "kmeans_shape_ari": -0.0104,
+      "total_wall_sec": 14.215
+    },
+    "C_random:1001": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1001_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1001.pt",
+      "base_shape_ba": 0.4875,
+      "base_knn_shape_ba": 0.5437,
+      "shape_auroc": 0.6277,
+      "kmeans_shape_ari": 0.1592,
+      "total_wall_sec": 14.703
+    },
+    "C_random:1002": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1002_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1002.pt",
+      "base_shape_ba": 0.6062,
+      "base_knn_shape_ba": 0.5938,
+      "shape_auroc": 0.558,
+      "kmeans_shape_ari": 0.0755,
+      "total_wall_sec": 15.292
+    },
+    "C_random:1003": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1003_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1003.pt",
+      "base_shape_ba": 0.475,
+      "base_knn_shape_ba": 0.6125,
+      "shape_auroc": 0.6278,
+      "kmeans_shape_ari": 0.1409,
+      "total_wall_sec": 14.606
+    },
+    "C_random:1004": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1004_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1004.pt",
+      "base_shape_ba": 0.6312,
+      "base_knn_shape_ba": 0.5125,
+      "shape_auroc": 0.5303,
+      "kmeans_shape_ari": -0.0052,
+      "total_wall_sec": 14.322
+    },
+    "C_random:1005": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1005_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\C_random\\seed-1005.pt",
+      "base_shape_ba": 0.5437,
+      "base_knn_shape_ba": 0.6125,
+      "shape_auroc": 0.5166,
+      "kmeans_shape_ari": -0.0111,
+      "total_wall_sec": 14.031
+    },
+    "D_uncertainty:1001": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1001_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1001.pt",
+      "base_shape_ba": 0.775,
+      "base_knn_shape_ba": 0.8375,
+      "shape_auroc": 0.5782,
+      "kmeans_shape_ari": -0.0046,
+      "total_wall_sec": 19.5
+    },
+    "D_uncertainty:1002": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1002_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1002.pt",
+      "base_shape_ba": 0.75,
+      "base_knn_shape_ba": 0.7313,
+      "shape_auroc": 0.5686,
+      "kmeans_shape_ari": 0.0749,
+      "total_wall_sec": 19.418
+    },
+    "D_uncertainty:1003": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1003_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1003.pt",
+      "base_shape_ba": 0.725,
+      "base_knn_shape_ba": 0.8,
+      "shape_auroc": 0.5621,
+      "kmeans_shape_ari": -0.0097,
+      "total_wall_sec": 21.145
+    },
+    "D_uncertainty:1004": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1004_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1004.pt",
+      "base_shape_ba": 0.8125,
+      "base_knn_shape_ba": 0.8438,
+      "shape_auroc": 0.6686,
+      "kmeans_shape_ari": 0.2974,
+      "total_wall_sec": 21.895
+    },
+    "D_uncertainty:1005": {
+      "metrics_path": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1005_metrics.json",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\MDL\\runs\\q1_r2_3\\dev\\D_uncertainty\\seed-1005.pt",
+      "base_shape_ba": 0.8313,
+      "base_knn_shape_ba": 0.8187,
+      "shape_auroc": 0.5624,
+      "kmeans_shape_ari": -0.0054,
+      "total_wall_sec": 23.42
+    }
+  },
+  "elapsed_sec": 347.049
+}

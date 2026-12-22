@@ -8,3 +8,12 @@ runs/phase0c/_*/
 runs/phase0c/seed-*/data/
 runs/phase0/*/visible/
 runs/phase0/*/oracle/
+
+# Q1-R2.3 pre-freeze engineering pilots: keep summaries in pilot_audit, not their checkpoints.
+runs/q1_r2_3/pilot/
+runs/q1_r2_3/pilot2/
+runs/q1_r2_3/pilot3/
+runs/q1_r2_3/pilot4/
+runs/q1_r2_3/pilot5/
+runs/q1_r2_3/pilot6/
+runs/q1_r2_3/pilot7/

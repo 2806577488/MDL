@@ -1,0 +1,2802 @@
+{
+  "format": "mdl-q1-r2.3-summary-v1",
+  "protocol": "mdl-q1-r2.3-v1.0",
+  "stage": "dev",
+  "primary_eval_view": {
+    "mode": "oracle_centered_fixed_zoom",
+    "zoom": 0.75,
+    "shape_independent": true
+  },
+  "budget_per_model_replicate": {
+    "train_episodes": 300,
+    "train_camera_action_slots": 2400,
+    "train_observations": 2700,
+    "val_episodes": 100,
+    "val_camera_action_slots": 800,
+    "val_observations": 900,
+    "test_episodes": 0,
+    "test_observations": 0,
+    "human_semantic_labels_training": 0,
+    "external_pretrained_weights": 0,
+    "simulated_experiences": 0,
+    "gpu_augmented_observations": 0,
+    "replay_samples_per_model": 57600
+  },
+  "policies": {
+    "A_fixed": {
+      "n_model_seeds": 5,
+      "per_seed_base_shape_ba_primary": {
+        "1001": 0.625,
+        "1002": 0.6875,
+        "1003": 0.6562,
+        "1004": 0.5938,
+        "1005": 0.525
+      },
+      "aggregate_primary": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.6175,
+            "color_ba": 0.725,
+            "both_ba": 0.4488,
+            "roll_ba": 0.6175,
+            "knn_shape_ba": 0.5712,
+            "knn_color_ba": 0.6188,
+            "retrieval_combo_top1": 0.7713
+          },
+          "background": {
+            "shape_ba": 0.6025,
+            "color_ba": 0.5925,
+            "both_ba": 0.3575,
+            "roll_ba": 0.6025,
+            "knn_shape_ba": 0.5137,
+            "knn_color_ba": 0.3087,
+            "retrieval_combo_top1": 0.1488
+          },
+          "size": {
+            "shape_ba": 0.5163,
+            "color_ba": 0.7,
+            "both_ba": 0.3662,
+            "roll_ba": 0.5162,
+            "knn_shape_ba": 0.4187,
+            "knn_color_ba": 0.5687,
+            "retrieval_combo_top1": 0.2825
+          },
+          "position": {
+            "shape_ba": 0.59,
+            "color_ba": 0.7462,
+            "both_ba": 0.4463,
+            "roll_ba": 0.59,
+            "knn_shape_ba": 0.5388,
+            "knn_color_ba": 0.645,
+            "retrieval_combo_top1": 0.7025
+          },
+          "rotation": {
+            "shape_ba": 0.4675,
+            "color_ba": 0.705,
+            "both_ba": 0.3062,
+            "roll_ba": 0.4675,
+            "knn_shape_ba": 0.485,
+            "knn_color_ba": 0.71,
+            "retrieval_combo_top1": 0.4575
+          },
+          "background_unseen": {
+            "shape_ba": 0.4975,
+            "color_ba": 0.5375,
+            "both_ba": 0.3037,
+            "roll_ba": 0.4975,
+            "knn_shape_ba": 0.4163,
+            "knn_color_ba": 0.38,
+            "retrieval_combo_top1": 0.1587
+          },
+          "noise": {
+            "shape_ba": 0.595,
+            "color_ba": 0.7875,
+            "both_ba": 0.4812,
+            "roll_ba": 0.595,
+            "knn_shape_ba": 0.5725,
+            "knn_color_ba": 0.7013,
+            "retrieval_combo_top1": 0.7075
+          },
+          "occlusion": {
+            "shape_ba": 0.3912,
+            "color_ba": 0.3575,
+            "both_ba": 0.1537,
+            "roll_ba": 0.3912,
+            "knn_shape_ba": 0.3912,
+            "knn_color_ba": 0.4125,
+            "retrieval_combo_top1": 0.1925
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.5522,
+          "color_auroc_score_-cos": 0.5521,
+          "kmeans4_shape_ari": 0.089,
+          "kmeans4_shape_nmi": 0.1465,
+          "kmeans4_color_ari": 0.0479,
+          "kmeans4_color_nmi": 0.1366,
+          "effective_rank": 2.5772
+        }
+      },
+      "aggregate_default_view": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.2225,
+            "color_ba": 0.3175,
+            "both_ba": 0.0688,
+            "roll_ba": 0.2225,
+            "knn_shape_ba": 0.2238,
+            "knn_color_ba": 0.3625,
+            "retrieval_combo_top1": 0.1162
+          },
+          "background": {
+            "shape_ba": 0.28,
+            "color_ba": 0.3025,
+            "both_ba": 0.0788,
+            "roll_ba": 0.28,
+            "knn_shape_ba": 0.28,
+            "knn_color_ba": 0.2712,
+            "retrieval_combo_top1": 0.08
+          },
+          "size": {
+            "shape_ba": 0.245,
+            "color_ba": 0.37,
+            "both_ba": 0.09,
+            "roll_ba": 0.245,
+            "knn_shape_ba": 0.2412,
+            "knn_color_ba": 0.3688,
+            "retrieval_combo_top1": 0.0638
+          },
+          "position": {
+            "shape_ba": 0.2025,
+            "color_ba": 0.3175,
+            "both_ba": 0.065,
+            "roll_ba": 0.2025,
+            "knn_shape_ba": 0.2225,
+            "knn_color_ba": 0.3312,
+            "retrieval_combo_top1": 0.0813
+          },
+          "rotation": {
+            "shape_ba": 0.2425,
+            "color_ba": 0.3225,
+            "both_ba": 0.0763,
+            "roll_ba": 0.2425,
+            "knn_shape_ba": 0.2575,
+            "knn_color_ba": 0.3513,
+            "retrieval_combo_top1": 0.095
+          },
+          "background_unseen": {
+            "shape_ba": 0.275,
+            "color_ba": 0.32,
+            "both_ba": 0.0963,
+            "roll_ba": 0.275,
+            "knn_shape_ba": 0.2763,
+            "knn_color_ba": 0.2713,
+            "retrieval_combo_top1": 0.0613
+          },
+          "noise": {
+            "shape_ba": 0.3088,
+            "color_ba": 0.3675,
+            "both_ba": 0.1238,
+            "roll_ba": 0.3088,
+            "knn_shape_ba": 0.2887,
+            "knn_color_ba": 0.3312,
+            "retrieval_combo_top1": 0.1013
+          },
+          "occlusion": {
+            "shape_ba": 0.2312,
+            "color_ba": 0.33,
+            "both_ba": 0.08,
+            "roll_ba": 0.2312,
+            "knn_shape_ba": 0.2012,
+            "knn_color_ba": 0.33,
+            "retrieval_combo_top1": 0.08
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.4974,
+          "color_auroc_score_-cos": 0.4999,
+          "kmeans4_shape_ari": -0.0065,
+          "kmeans4_shape_nmi": 0.0137,
+          "kmeans4_color_ari": 0.0163,
+          "kmeans4_color_nmi": 0.0433,
+          "effective_rank": 7.5554
+        }
+      },
+      "train_observation_summary_mean": null,
+      "per_seed": [
+        {
+          "seed": 1001,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 2400,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 300
+            },
+            "actions_that_change_camera": {
+              "stop": 2400
+            },
+            "outcomes": {
+              "stopped": 2400
+            },
+            "frames_with_object_in_view": 2700,
+            "frames_without_object_in_view": 0,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "object_pixels_in_view": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 800,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 800
+            },
+            "outcomes": {
+              "stopped": 800
+            },
+            "frames_with_object_in_view": 900,
+            "frames_without_object_in_view": 0,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "object_pixels_in_view": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1002,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 2400,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 300
+            },
+            "actions_that_change_camera": {
+              "stop": 2400
+            },
+            "outcomes": {
+              "stopped": 2400
+            },
+            "frames_with_object_in_view": 2700,
+            "frames_without_object_in_view": 0,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "object_pixels_in_view": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 800,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 800
+            },
+            "outcomes": {
+              "stopped": 800
+            },
+            "frames_with_object_in_view": 900,
+            "frames_without_object_in_view": 0,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "object_pixels_in_view": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1003,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 2400,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 300
+            },
+            "actions_that_change_camera": {
+              "stop": 2400
+            },
+            "outcomes": {
+              "stopped": 2400
+            },
+            "frames_with_object_in_view": 2700,
+            "frames_without_object_in_view": 0,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "object_pixels_in_view": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 800,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 800
+            },
+            "outcomes": {
+              "stopped": 800
+            },
+            "frames_with_object_in_view": 900,
+            "frames_without_object_in_view": 0,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "object_pixels_in_view": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1004,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 2400,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 300
+            },
+            "actions_that_change_camera": {
+              "stop": 2400
+            },
+            "outcomes": {
+              "stopped": 2400
+            },
+            "frames_with_object_in_view": 2700,
+            "frames_without_object_in_view": 0,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "object_pixels_in_view": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 800,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 800
+            },
+            "outcomes": {
+              "stopped": 800
+            },
+            "frames_with_object_in_view": 900,
+            "frames_without_object_in_view": 0,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "object_pixels_in_view": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1005,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 2400,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 300
+            },
+            "actions_that_change_camera": {
+              "stop": 2400
+            },
+            "outcomes": {
+              "stopped": 2400
+            },
+            "frames_with_object_in_view": 2700,
+            "frames_without_object_in_view": 0,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "object_pixels_in_view": {
+              "mean": 154.45,
+              "median": 144.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02413
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 800,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "A_fixed": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 800
+            },
+            "outcomes": {
+              "stopped": 800
+            },
+            "frames_with_object_in_view": 900,
+            "frames_without_object_in_view": 0,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "object_pixels_in_view": {
+              "mean": 144.91,
+              "median": 136.0,
+              "min": 63,
+              "max": 256,
+              "mean_fraction_of_view": 0.02264
+            },
+            "D_stop_first_step_counts": {}
+          }
+        }
+      ]
+    },
+    "B_preset": {
+      "n_model_seeds": 5,
+      "per_seed_base_shape_ba_primary": {
+        "1001": 0.6375,
+        "1002": 0.6,
+        "1003": 0.6562,
+        "1004": 0.65,
+        "1005": 0.625
+      },
+      "aggregate_primary": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.6337,
+            "color_ba": 0.5913,
+            "both_ba": 0.3738,
+            "roll_ba": 0.6337,
+            "knn_shape_ba": 0.6662,
+            "knn_color_ba": 0.4937,
+            "retrieval_combo_top1": 0.765
+          },
+          "background": {
+            "shape_ba": 0.6312,
+            "color_ba": 0.5387,
+            "both_ba": 0.3362,
+            "roll_ba": 0.6312,
+            "knn_shape_ba": 0.5387,
+            "knn_color_ba": 0.25,
+            "retrieval_combo_top1": 0.1475
+          },
+          "size": {
+            "shape_ba": 0.5188,
+            "color_ba": 0.665,
+            "both_ba": 0.3475,
+            "roll_ba": 0.5188,
+            "knn_shape_ba": 0.4,
+            "knn_color_ba": 0.435,
+            "retrieval_combo_top1": 0.2
+          },
+          "position": {
+            "shape_ba": 0.6,
+            "color_ba": 0.6487,
+            "both_ba": 0.4012,
+            "roll_ba": 0.6,
+            "knn_shape_ba": 0.6125,
+            "knn_color_ba": 0.5338,
+            "retrieval_combo_top1": 0.6963
+          },
+          "rotation": {
+            "shape_ba": 0.4562,
+            "color_ba": 0.6113,
+            "both_ba": 0.2788,
+            "roll_ba": 0.4563,
+            "knn_shape_ba": 0.5563,
+            "knn_color_ba": 0.595,
+            "retrieval_combo_top1": 0.4813
+          },
+          "background_unseen": {
+            "shape_ba": 0.565,
+            "color_ba": 0.5025,
+            "both_ba": 0.2837,
+            "roll_ba": 0.565,
+            "knn_shape_ba": 0.4575,
+            "knn_color_ba": 0.4462,
+            "retrieval_combo_top1": 0.195
+          },
+          "noise": {
+            "shape_ba": 0.6262,
+            "color_ba": 0.7025,
+            "both_ba": 0.4425,
+            "roll_ba": 0.6263,
+            "knn_shape_ba": 0.6037,
+            "knn_color_ba": 0.6025,
+            "retrieval_combo_top1": 0.7062
+          },
+          "occlusion": {
+            "shape_ba": 0.3388,
+            "color_ba": 0.32,
+            "both_ba": 0.1075,
+            "roll_ba": 0.3387,
+            "knn_shape_ba": 0.3038,
+            "knn_color_ba": 0.37,
+            "retrieval_combo_top1": 0.1425
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.5216,
+          "color_auroc_score_-cos": 0.527,
+          "kmeans4_shape_ari": -0.0082,
+          "kmeans4_shape_nmi": 0.0167,
+          "kmeans4_color_ari": 0.0454,
+          "kmeans4_color_nmi": 0.0919,
+          "effective_rank": 3.26
+        }
+      },
+      "aggregate_default_view": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.23,
+            "color_ba": 0.3988,
+            "both_ba": 0.0888,
+            "roll_ba": 0.23,
+            "knn_shape_ba": 0.1962,
+            "knn_color_ba": 0.3925,
+            "retrieval_combo_top1": 0.1312
+          },
+          "background": {
+            "shape_ba": 0.2875,
+            "color_ba": 0.2987,
+            "both_ba": 0.0738,
+            "roll_ba": 0.2875,
+            "knn_shape_ba": 0.2737,
+            "knn_color_ba": 0.2475,
+            "retrieval_combo_top1": 0.0713
+          },
+          "size": {
+            "shape_ba": 0.205,
+            "color_ba": 0.405,
+            "both_ba": 0.0775,
+            "roll_ba": 0.205,
+            "knn_shape_ba": 0.23,
+            "knn_color_ba": 0.3875,
+            "retrieval_combo_top1": 0.0825
+          },
+          "position": {
+            "shape_ba": 0.1962,
+            "color_ba": 0.3312,
+            "both_ba": 0.04,
+            "roll_ba": 0.1962,
+            "knn_shape_ba": 0.2362,
+            "knn_color_ba": 0.3513,
+            "retrieval_combo_top1": 0.1038
+          },
+          "rotation": {
+            "shape_ba": 0.255,
+            "color_ba": 0.3625,
+            "both_ba": 0.0813,
+            "roll_ba": 0.255,
+            "knn_shape_ba": 0.265,
+            "knn_color_ba": 0.4075,
+            "retrieval_combo_top1": 0.1037
+          },
+          "background_unseen": {
+            "shape_ba": 0.2825,
+            "color_ba": 0.2887,
+            "both_ba": 0.0913,
+            "roll_ba": 0.2825,
+            "knn_shape_ba": 0.29,
+            "knn_color_ba": 0.285,
+            "retrieval_combo_top1": 0.0588
+          },
+          "noise": {
+            "shape_ba": 0.2888,
+            "color_ba": 0.4175,
+            "both_ba": 0.1088,
+            "roll_ba": 0.2887,
+            "knn_shape_ba": 0.3225,
+            "knn_color_ba": 0.3687,
+            "retrieval_combo_top1": 0.105
+          },
+          "occlusion": {
+            "shape_ba": 0.2512,
+            "color_ba": 0.3163,
+            "both_ba": 0.0863,
+            "roll_ba": 0.2513,
+            "knn_shape_ba": 0.1862,
+            "knn_color_ba": 0.3275,
+            "retrieval_combo_top1": 0.08
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.4979,
+          "color_auroc_score_-cos": 0.4993,
+          "kmeans4_shape_ari": -0.003,
+          "kmeans4_shape_nmi": 0.0198,
+          "kmeans4_color_ari": 0.0239,
+          "kmeans4_color_nmi": 0.0486,
+          "effective_rank": 7.0792
+        }
+      },
+      "train_observation_summary_mean": null,
+      "per_seed": [
+        {
+          "seed": 1001,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 600,
+              "pan_x": 1200,
+              "pan_y": 600
+            },
+            "outcomes": {
+              "moved": 2400
+            },
+            "frames_with_object_in_view": 1543,
+            "frames_without_object_in_view": 1157,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "object_pixels_in_view": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 100
+            },
+            "actions_that_change_camera": {
+              "zoom": 200,
+              "pan_x": 400,
+              "pan_y": 200
+            },
+            "outcomes": {
+              "moved": 800
+            },
+            "frames_with_object_in_view": 516,
+            "frames_without_object_in_view": 384,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "object_pixels_in_view": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1002,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 600,
+              "pan_x": 1200,
+              "pan_y": 600
+            },
+            "outcomes": {
+              "moved": 2400
+            },
+            "frames_with_object_in_view": 1543,
+            "frames_without_object_in_view": 1157,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "object_pixels_in_view": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 100
+            },
+            "actions_that_change_camera": {
+              "zoom": 200,
+              "pan_x": 400,
+              "pan_y": 200
+            },
+            "outcomes": {
+              "moved": 800
+            },
+            "frames_with_object_in_view": 516,
+            "frames_without_object_in_view": 384,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "object_pixels_in_view": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1003,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 600,
+              "pan_x": 1200,
+              "pan_y": 600
+            },
+            "outcomes": {
+              "moved": 2400
+            },
+            "frames_with_object_in_view": 1543,
+            "frames_without_object_in_view": 1157,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "object_pixels_in_view": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 100
+            },
+            "actions_that_change_camera": {
+              "zoom": 200,
+              "pan_x": 400,
+              "pan_y": 200
+            },
+            "outcomes": {
+              "moved": 800
+            },
+            "frames_with_object_in_view": 516,
+            "frames_without_object_in_view": 384,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "object_pixels_in_view": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1004,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 600,
+              "pan_x": 1200,
+              "pan_y": 600
+            },
+            "outcomes": {
+              "moved": 2400
+            },
+            "frames_with_object_in_view": 1543,
+            "frames_without_object_in_view": 1157,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "object_pixels_in_view": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 100
+            },
+            "actions_that_change_camera": {
+              "zoom": 200,
+              "pan_x": 400,
+              "pan_y": 200
+            },
+            "outcomes": {
+              "moved": 800
+            },
+            "frames_with_object_in_view": 516,
+            "frames_without_object_in_view": 384,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "object_pixels_in_view": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1005,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 600,
+              "pan_x": 1200,
+              "pan_y": 600
+            },
+            "outcomes": {
+              "moved": 2400
+            },
+            "frames_with_object_in_view": 1543,
+            "frames_without_object_in_view": 1157,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "object_pixels_in_view": {
+              "mean": 214.0919,
+              "median": 66.0,
+              "min": 0,
+              "max": 4096,
+              "mean_fraction_of_view": 0.03345
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 0,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "B_preset": 100
+            },
+            "actions_that_change_camera": {
+              "zoom": 200,
+              "pan_x": 400,
+              "pan_y": 200
+            },
+            "outcomes": {
+              "moved": 800
+            },
+            "frames_with_object_in_view": 516,
+            "frames_without_object_in_view": 384,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "object_pixels_in_view": {
+              "mean": 200.7611,
+              "median": 69.5,
+              "min": 0,
+              "max": 3704,
+              "mean_fraction_of_view": 0.03137
+            },
+            "D_stop_first_step_counts": {}
+          }
+        }
+      ]
+    },
+    "C_random": {
+      "n_model_seeds": 5,
+      "per_seed_base_shape_ba_primary": {
+        "1001": 0.4875,
+        "1002": 0.6062,
+        "1003": 0.475,
+        "1004": 0.6312,
+        "1005": 0.5437
+      },
+      "aggregate_primary": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.5487,
+            "color_ba": 0.6,
+            "both_ba": 0.34,
+            "roll_ba": 0.5487,
+            "knn_shape_ba": 0.575,
+            "knn_color_ba": 0.6112,
+            "retrieval_combo_top1": 0.7738
+          },
+          "background": {
+            "shape_ba": 0.5237,
+            "color_ba": 0.5275,
+            "both_ba": 0.2813,
+            "roll_ba": 0.5238,
+            "knn_shape_ba": 0.5212,
+            "knn_color_ba": 0.3837,
+            "retrieval_combo_top1": 0.1887
+          },
+          "size": {
+            "shape_ba": 0.4887,
+            "color_ba": 0.6512,
+            "both_ba": 0.3237,
+            "roll_ba": 0.4887,
+            "knn_shape_ba": 0.445,
+            "knn_color_ba": 0.5212,
+            "retrieval_combo_top1": 0.27
+          },
+          "position": {
+            "shape_ba": 0.5225,
+            "color_ba": 0.6063,
+            "both_ba": 0.3275,
+            "roll_ba": 0.5225,
+            "knn_shape_ba": 0.5187,
+            "knn_color_ba": 0.6175,
+            "retrieval_combo_top1": 0.6975
+          },
+          "rotation": {
+            "shape_ba": 0.45,
+            "color_ba": 0.5613,
+            "both_ba": 0.2287,
+            "roll_ba": 0.45,
+            "knn_shape_ba": 0.4925,
+            "knn_color_ba": 0.69,
+            "retrieval_combo_top1": 0.475
+          },
+          "background_unseen": {
+            "shape_ba": 0.45,
+            "color_ba": 0.49,
+            "both_ba": 0.225,
+            "roll_ba": 0.45,
+            "knn_shape_ba": 0.475,
+            "knn_color_ba": 0.41,
+            "retrieval_combo_top1": 0.2538
+          },
+          "noise": {
+            "shape_ba": 0.5587,
+            "color_ba": 0.6425,
+            "both_ba": 0.3675,
+            "roll_ba": 0.5588,
+            "knn_shape_ba": 0.5438,
+            "knn_color_ba": 0.6737,
+            "retrieval_combo_top1": 0.6525
+          },
+          "occlusion": {
+            "shape_ba": 0.335,
+            "color_ba": 0.3012,
+            "both_ba": 0.1125,
+            "roll_ba": 0.335,
+            "knn_shape_ba": 0.38,
+            "knn_color_ba": 0.3425,
+            "retrieval_combo_top1": 0.17
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.5721,
+          "color_auroc_score_-cos": 0.5408,
+          "kmeans4_shape_ari": 0.0719,
+          "kmeans4_shape_nmi": 0.1914,
+          "kmeans4_color_ari": 0.018,
+          "kmeans4_color_nmi": 0.0608,
+          "effective_rank": 1.9224
+        }
+      },
+      "aggregate_default_view": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.2563,
+            "color_ba": 0.3525,
+            "both_ba": 0.0813,
+            "roll_ba": 0.2563,
+            "knn_shape_ba": 0.2088,
+            "knn_color_ba": 0.3038,
+            "retrieval_combo_top1": 0.0963
+          },
+          "background": {
+            "shape_ba": 0.2737,
+            "color_ba": 0.2987,
+            "both_ba": 0.0788,
+            "roll_ba": 0.2737,
+            "knn_shape_ba": 0.26,
+            "knn_color_ba": 0.24,
+            "retrieval_combo_top1": 0.0663
+          },
+          "size": {
+            "shape_ba": 0.225,
+            "color_ba": 0.36,
+            "both_ba": 0.0625,
+            "roll_ba": 0.225,
+            "knn_shape_ba": 0.2287,
+            "knn_color_ba": 0.2937,
+            "retrieval_combo_top1": 0.0613
+          },
+          "position": {
+            "shape_ba": 0.2125,
+            "color_ba": 0.3587,
+            "both_ba": 0.075,
+            "roll_ba": 0.2125,
+            "knn_shape_ba": 0.2262,
+            "knn_color_ba": 0.2663,
+            "retrieval_combo_top1": 0.0613
+          },
+          "rotation": {
+            "shape_ba": 0.2625,
+            "color_ba": 0.3538,
+            "both_ba": 0.0913,
+            "roll_ba": 0.2625,
+            "knn_shape_ba": 0.2575,
+            "knn_color_ba": 0.3,
+            "retrieval_combo_top1": 0.0763
+          },
+          "background_unseen": {
+            "shape_ba": 0.255,
+            "color_ba": 0.2938,
+            "both_ba": 0.0613,
+            "roll_ba": 0.255,
+            "knn_shape_ba": 0.2675,
+            "knn_color_ba": 0.2812,
+            "retrieval_combo_top1": 0.0738
+          },
+          "noise": {
+            "shape_ba": 0.2725,
+            "color_ba": 0.4112,
+            "both_ba": 0.1225,
+            "roll_ba": 0.2725,
+            "knn_shape_ba": 0.2687,
+            "knn_color_ba": 0.32,
+            "retrieval_combo_top1": 0.0825
+          },
+          "occlusion": {
+            "shape_ba": 0.2575,
+            "color_ba": 0.3537,
+            "both_ba": 0.1025,
+            "roll_ba": 0.2575,
+            "knn_shape_ba": 0.2275,
+            "knn_color_ba": 0.275,
+            "retrieval_combo_top1": 0.07
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.4973,
+          "color_auroc_score_-cos": 0.5019,
+          "kmeans4_shape_ari": -0.0048,
+          "kmeans4_shape_nmi": 0.0157,
+          "kmeans4_color_ari": 0.002,
+          "kmeans4_color_nmi": 0.0222,
+          "effective_rank": 4.6366
+        }
+      },
+      "train_observation_summary_mean": null,
+      "per_seed": [
+        {
+          "seed": 1001,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 613,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 611,
+              "stop": 613,
+              "pan_x": 563,
+              "pan_y": 613
+            },
+            "outcomes": {
+              "moved": 1443,
+              "stopped": 613,
+              "blocked": 344
+            },
+            "frames_with_object_in_view": 1890,
+            "frames_without_object_in_view": 810,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "object_pixels_in_view": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 203,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 203,
+              "pan_y": 214,
+              "zoom": 192,
+              "pan_x": 191
+            },
+            "outcomes": {
+              "stopped": 203,
+              "moved": 560,
+              "blocked": 37
+            },
+            "frames_with_object_in_view": 713,
+            "frames_without_object_in_view": 187,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "object_pixels_in_view": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1002,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 613,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 611,
+              "stop": 613,
+              "pan_x": 563,
+              "pan_y": 613
+            },
+            "outcomes": {
+              "moved": 1443,
+              "stopped": 613,
+              "blocked": 344
+            },
+            "frames_with_object_in_view": 1890,
+            "frames_without_object_in_view": 810,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "object_pixels_in_view": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 203,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 203,
+              "pan_y": 214,
+              "zoom": 192,
+              "pan_x": 191
+            },
+            "outcomes": {
+              "stopped": 203,
+              "moved": 560,
+              "blocked": 37
+            },
+            "frames_with_object_in_view": 713,
+            "frames_without_object_in_view": 187,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "object_pixels_in_view": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1003,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 613,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 611,
+              "stop": 613,
+              "pan_x": 563,
+              "pan_y": 613
+            },
+            "outcomes": {
+              "moved": 1443,
+              "stopped": 613,
+              "blocked": 344
+            },
+            "frames_with_object_in_view": 1890,
+            "frames_without_object_in_view": 810,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "object_pixels_in_view": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 203,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 203,
+              "pan_y": 214,
+              "zoom": 192,
+              "pan_x": 191
+            },
+            "outcomes": {
+              "stopped": 203,
+              "moved": 560,
+              "blocked": 37
+            },
+            "frames_with_object_in_view": 713,
+            "frames_without_object_in_view": 187,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "object_pixels_in_view": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1004,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 613,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 611,
+              "stop": 613,
+              "pan_x": 563,
+              "pan_y": 613
+            },
+            "outcomes": {
+              "moved": 1443,
+              "stopped": 613,
+              "blocked": 344
+            },
+            "frames_with_object_in_view": 1890,
+            "frames_without_object_in_view": 810,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "object_pixels_in_view": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 203,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 203,
+              "pan_y": 214,
+              "zoom": 192,
+              "pan_x": 191
+            },
+            "outcomes": {
+              "stopped": 203,
+              "moved": 560,
+              "blocked": 37
+            },
+            "frames_with_object_in_view": 713,
+            "frames_without_object_in_view": 187,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "object_pixels_in_view": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "D_stop_first_step_counts": {}
+          }
+        },
+        {
+          "seed": 1005,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 613,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 300
+            },
+            "actions_that_change_camera": {
+              "zoom": 611,
+              "stop": 613,
+              "pan_x": 563,
+              "pan_y": 613
+            },
+            "outcomes": {
+              "moved": 1443,
+              "stopped": 613,
+              "blocked": 344
+            },
+            "frames_with_object_in_view": 1890,
+            "frames_without_object_in_view": 810,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "object_pixels_in_view": {
+              "mean": 104.0096,
+              "median": 64.0,
+              "min": 0,
+              "max": 2728,
+              "mean_fraction_of_view": 0.01625
+            },
+            "D_stop_first_step_counts": {}
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 203,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "C_random": 100
+            },
+            "actions_that_change_camera": {
+              "stop": 203,
+              "pan_y": 214,
+              "zoom": 192,
+              "pan_x": 191
+            },
+            "outcomes": {
+              "stopped": 203,
+              "moved": 560,
+              "blocked": 37
+            },
+            "frames_with_object_in_view": 713,
+            "frames_without_object_in_view": 187,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "object_pixels_in_view": {
+              "mean": 110.4267,
+              "median": 72.0,
+              "min": 0,
+              "max": 1254,
+              "mean_fraction_of_view": 0.01725
+            },
+            "D_stop_first_step_counts": {}
+          }
+        }
+      ]
+    },
+    "D_uncertainty": {
+      "n_model_seeds": 5,
+      "per_seed_base_shape_ba_primary": {
+        "1001": 0.775,
+        "1002": 0.75,
+        "1003": 0.725,
+        "1004": 0.8125,
+        "1005": 0.8313
+      },
+      "aggregate_primary": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.7788,
+            "color_ba": 0.7613,
+            "both_ba": 0.58,
+            "roll_ba": 0.7788,
+            "knn_shape_ba": 0.8063,
+            "knn_color_ba": 0.475,
+            "retrieval_combo_top1": 0.77
+          },
+          "background": {
+            "shape_ba": 0.72,
+            "color_ba": 0.5925,
+            "both_ba": 0.4325,
+            "roll_ba": 0.72,
+            "knn_shape_ba": 0.7437,
+            "knn_color_ba": 0.3062,
+            "retrieval_combo_top1": 0.2863
+          },
+          "size": {
+            "shape_ba": 0.67,
+            "color_ba": 0.7163,
+            "both_ba": 0.48,
+            "roll_ba": 0.67,
+            "knn_shape_ba": 0.56,
+            "knn_color_ba": 0.5187,
+            "retrieval_combo_top1": 0.3738
+          },
+          "position": {
+            "shape_ba": 0.745,
+            "color_ba": 0.7787,
+            "both_ba": 0.5725,
+            "roll_ba": 0.745,
+            "knn_shape_ba": 0.7713,
+            "knn_color_ba": 0.4962,
+            "retrieval_combo_top1": 0.71
+          },
+          "rotation": {
+            "shape_ba": 0.44,
+            "color_ba": 0.6963,
+            "both_ba": 0.2962,
+            "roll_ba": 0.44,
+            "knn_shape_ba": 0.5312,
+            "knn_color_ba": 0.5825,
+            "retrieval_combo_top1": 0.4025
+          },
+          "background_unseen": {
+            "shape_ba": 0.6625,
+            "color_ba": 0.7062,
+            "both_ba": 0.4688,
+            "roll_ba": 0.6625,
+            "knn_shape_ba": 0.6762,
+            "knn_color_ba": 0.5413,
+            "retrieval_combo_top1": 0.3887
+          },
+          "noise": {
+            "shape_ba": 0.7775,
+            "color_ba": 0.825,
+            "both_ba": 0.625,
+            "roll_ba": 0.7775,
+            "knn_shape_ba": 0.7587,
+            "knn_color_ba": 0.5725,
+            "retrieval_combo_top1": 0.7462
+          },
+          "occlusion": {
+            "shape_ba": 0.3375,
+            "color_ba": 0.3837,
+            "both_ba": 0.1337,
+            "roll_ba": 0.3375,
+            "knn_shape_ba": 0.4238,
+            "knn_color_ba": 0.4037,
+            "retrieval_combo_top1": 0.19
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.588,
+          "color_auroc_score_-cos": 0.536,
+          "kmeans4_shape_ari": 0.0705,
+          "kmeans4_shape_nmi": 0.1192,
+          "kmeans4_color_ari": 0.0551,
+          "kmeans4_color_nmi": 0.1296,
+          "effective_rank": 5.6366
+        }
+      },
+      "aggregate_default_view": {
+        "suites": {
+          "base": {
+            "shape_ba": 0.2413,
+            "color_ba": 0.3962,
+            "both_ba": 0.0788,
+            "roll_ba": 0.2412,
+            "knn_shape_ba": 0.1925,
+            "knn_color_ba": 0.3525,
+            "retrieval_combo_top1": 0.1137
+          },
+          "background": {
+            "shape_ba": 0.27,
+            "color_ba": 0.3125,
+            "both_ba": 0.075,
+            "roll_ba": 0.27,
+            "knn_shape_ba": 0.255,
+            "knn_color_ba": 0.2637,
+            "retrieval_combo_top1": 0.0512
+          },
+          "size": {
+            "shape_ba": 0.2138,
+            "color_ba": 0.3975,
+            "both_ba": 0.0738,
+            "roll_ba": 0.2137,
+            "knn_shape_ba": 0.2537,
+            "knn_color_ba": 0.3663,
+            "retrieval_combo_top1": 0.0687
+          },
+          "position": {
+            "shape_ba": 0.24,
+            "color_ba": 0.37,
+            "both_ba": 0.0838,
+            "roll_ba": 0.24,
+            "knn_shape_ba": 0.2087,
+            "knn_color_ba": 0.3175,
+            "retrieval_combo_top1": 0.0813
+          },
+          "rotation": {
+            "shape_ba": 0.2737,
+            "color_ba": 0.405,
+            "both_ba": 0.095,
+            "roll_ba": 0.2738,
+            "knn_shape_ba": 0.2537,
+            "knn_color_ba": 0.3575,
+            "retrieval_combo_top1": 0.0775
+          },
+          "background_unseen": {
+            "shape_ba": 0.2537,
+            "color_ba": 0.3763,
+            "both_ba": 0.1037,
+            "roll_ba": 0.2538,
+            "knn_shape_ba": 0.2687,
+            "knn_color_ba": 0.3075,
+            "retrieval_combo_top1": 0.0738
+          },
+          "noise": {
+            "shape_ba": 0.3038,
+            "color_ba": 0.435,
+            "both_ba": 0.1275,
+            "roll_ba": 0.3038,
+            "knn_shape_ba": 0.2825,
+            "knn_color_ba": 0.3737,
+            "retrieval_combo_top1": 0.1138
+          },
+          "occlusion": {
+            "shape_ba": 0.2325,
+            "color_ba": 0.3775,
+            "both_ba": 0.0925,
+            "roll_ba": 0.2325,
+            "knn_shape_ba": 0.2188,
+            "knn_color_ba": 0.3225,
+            "retrieval_combo_top1": 0.0638
+          }
+        },
+        "geometry": {
+          "shape_auroc_score_-cos": 0.4988,
+          "color_auroc_score_-cos": 0.4997,
+          "kmeans4_shape_ari": -0.005,
+          "kmeans4_shape_nmi": 0.0176,
+          "kmeans4_color_ari": 0.0098,
+          "kmeans4_color_nmi": 0.0339,
+          "effective_rank": 5.4628
+        }
+      },
+      "train_observation_summary_mean": null,
+      "per_seed": [
+        {
+          "seed": 1001,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 1383,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 300
+            },
+            "actions_that_change_camera": {
+              "pan_x": 484,
+              "zoom": 533,
+              "stop": 1383
+            },
+            "outcomes": {
+              "moved": 1004,
+              "stopped": 1383,
+              "blocked": 13
+            },
+            "frames_with_object_in_view": 2620,
+            "frames_without_object_in_view": 80,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 1239.9444,
+              "median": 1112.0,
+              "min": 0,
+              "max": 4068,
+              "mean_fraction_of_view": 0.19374
+            },
+            "object_pixels_in_view": {
+              "mean": 1239.9444,
+              "median": 1112.0,
+              "min": 0,
+              "max": 4068,
+              "mean_fraction_of_view": 0.19374
+            },
+            "D_stop_first_step_counts": {
+              "3": 239,
+              "1": 2,
+              "2": 15,
+              "4": 19,
+              "5": 2,
+              "6": 1
+            }
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 436,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 100
+            },
+            "actions_that_change_camera": {
+              "pan_x": 176,
+              "zoom": 188,
+              "stop": 436
+            },
+            "outcomes": {
+              "moved": 364,
+              "stopped": 436
+            },
+            "frames_with_object_in_view": 893,
+            "frames_without_object_in_view": 7,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 951.6544,
+              "median": 714.0,
+              "min": 0,
+              "max": 3264,
+              "mean_fraction_of_view": 0.1487
+            },
+            "object_pixels_in_view": {
+              "mean": 951.6544,
+              "median": 714.0,
+              "min": 0,
+              "max": 3264,
+              "mean_fraction_of_view": 0.1487
+            },
+            "D_stop_first_step_counts": {
+              "3": 60,
+              "4": 26,
+              "2": 3,
+              "5": 4,
+              "6": 1
+            }
+          }
+        },
+        {
+          "seed": 1002,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 1376,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 300
+            },
+            "actions_that_change_camera": {
+              "pan_x": 526,
+              "zoom": 498,
+              "stop": 1376
+            },
+            "outcomes": {
+              "moved": 1019,
+              "stopped": 1376,
+              "blocked": 5
+            },
+            "frames_with_object_in_view": 2578,
+            "frames_without_object_in_view": 122,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 1096.85,
+              "median": 899.0,
+              "min": 0,
+              "max": 3041,
+              "mean_fraction_of_view": 0.17138
+            },
+            "object_pixels_in_view": {
+              "mean": 1096.85,
+              "median": 899.0,
+              "min": 0,
+              "max": 3041,
+              "mean_fraction_of_view": 0.17138
+            },
+            "D_stop_first_step_counts": {
+              "3": 232,
+              "1": 4,
+              "4": 9,
+              "2": 24,
+              "5": 2,
+              "6": 1
+            }
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 435,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 100
+            },
+            "actions_that_change_camera": {
+              "pan_x": 234,
+              "zoom": 131,
+              "stop": 435
+            },
+            "outcomes": {
+              "moved": 361,
+              "stopped": 435,
+              "blocked": 4
+            },
+            "frames_with_object_in_view": 824,
+            "frames_without_object_in_view": 76,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 568.0089,
+              "median": 254.0,
+              "min": 0,
+              "max": 2969,
+              "mean_fraction_of_view": 0.08875
+            },
+            "object_pixels_in_view": {
+              "mean": 568.0089,
+              "median": 254.0,
+              "min": 0,
+              "max": 2969,
+              "mean_fraction_of_view": 0.08875
+            },
+            "D_stop_first_step_counts": {
+              "2": 19,
+              "3": 53,
+              "5": 4,
+              "4": 7,
+              "6": 3,
+              "7": 3,
+              "1": 1
+            }
+          }
+        },
+        {
+          "seed": 1003,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 1261,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 300
+            },
+            "actions_that_change_camera": {
+              "pan_x": 666,
+              "zoom": 473,
+              "stop": 1261
+            },
+            "outcomes": {
+              "moved": 1123,
+              "stopped": 1261,
+              "blocked": 16
+            },
+            "frames_with_object_in_view": 2592,
+            "frames_without_object_in_view": 108,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 903.0041,
+              "median": 547.0,
+              "min": 0,
+              "max": 3782,
+              "mean_fraction_of_view": 0.14109
+            },
+            "object_pixels_in_view": {
+              "mean": 903.0041,
+              "median": 547.0,
+              "min": 0,
+              "max": 3782,
+              "mean_fraction_of_view": 0.14109
+            },
+            "D_stop_first_step_counts": {
+              "3": 183,
+              "1": 3,
+              "4": 41,
+              "2": 22,
+              "7": 1,
+              "5": 8,
+              "6": 2
+            }
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 488,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 100
+            },
+            "actions_that_change_camera": {
+              "pan_x": 114,
+              "zoom": 198,
+              "stop": 488
+            },
+            "outcomes": {
+              "moved": 312,
+              "stopped": 488
+            },
+            "frames_with_object_in_view": 892,
+            "frames_without_object_in_view": 8,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 1194.8689,
+              "median": 1114.0,
+              "min": 0,
+              "max": 3591,
+              "mean_fraction_of_view": 0.1867
+            },
+            "object_pixels_in_view": {
+              "mean": 1194.8689,
+              "median": 1114.0,
+              "min": 0,
+              "max": 3591,
+              "mean_fraction_of_view": 0.1867
+            },
+            "D_stop_first_step_counts": {
+              "3": 80,
+              "4": 15,
+              "1": 1,
+              "5": 1,
+              "2": 3
+            }
+          }
+        },
+        {
+          "seed": 1004,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 1463,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 300
+            },
+            "actions_that_change_camera": {
+              "pan_x": 357,
+              "zoom": 580,
+              "stop": 1463
+            },
+            "outcomes": {
+              "moved": 936,
+              "stopped": 1463,
+              "blocked": 1
+            },
+            "frames_with_object_in_view": 2687,
+            "frames_without_object_in_view": 13,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 1444.1289,
+              "median": 1257.0,
+              "min": 0,
+              "max": 3102,
+              "mean_fraction_of_view": 0.22565
+            },
+            "object_pixels_in_view": {
+              "mean": 1444.1289,
+              "median": 1257.0,
+              "min": 0,
+              "max": 3102,
+              "mean_fraction_of_view": 0.22565
+            },
+            "D_stop_first_step_counts": {
+              "3": 285,
+              "1": 2,
+              "2": 4
+            }
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 502,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 100
+            },
+            "actions_that_change_camera": {
+              "pan_x": 98,
+              "zoom": 200,
+              "stop": 502
+            },
+            "outcomes": {
+              "moved": 298,
+              "stopped": 502
+            },
+            "frames_with_object_in_view": 900,
+            "frames_without_object_in_view": 0,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 1414.5033,
+              "median": 1257.0,
+              "min": 60,
+              "max": 2866,
+              "mean_fraction_of_view": 0.22102
+            },
+            "object_pixels_in_view": {
+              "mean": 1414.5033,
+              "median": 1257.0,
+              "min": 60,
+              "max": 2866,
+              "mean_fraction_of_view": 0.22102
+            },
+            "D_stop_first_step_counts": {
+              "3": 98,
+              "2": 2
+            }
+          }
+        },
+        {
+          "seed": 1005,
+          "train_observation_summary": {
+            "budget": {
+              "episodes": 300,
+              "camera_action_slots": 2400,
+              "real_camera_actions_executed": 2400,
+              "initial_observations": 300,
+              "followup_observations": 2400,
+              "total_observations": 2700,
+              "stop_actions": 1413,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 300
+            },
+            "actions_that_change_camera": {
+              "pan_x": 480,
+              "zoom": 505,
+              "stop": 1413,
+              "pan_y": 2
+            },
+            "outcomes": {
+              "moved": 978,
+              "stopped": 1413,
+              "blocked": 9
+            },
+            "frames_with_object_in_view": 2634,
+            "frames_without_object_in_view": 66,
+            "total_frames": 2700,
+            "object_visible_pixels": {
+              "mean": 1106.7059,
+              "median": 804.0,
+              "min": 0,
+              "max": 2965,
+              "mean_fraction_of_view": 0.17292
+            },
+            "object_pixels_in_view": {
+              "mean": 1106.7059,
+              "median": 804.0,
+              "min": 0,
+              "max": 2965,
+              "mean_fraction_of_view": 0.17292
+            },
+            "D_stop_first_step_counts": {
+              "3": 230,
+              "4": 9,
+              "1": 2,
+              "5": 2,
+              "2": 33,
+              "6": 4,
+              "7": 1
+            }
+          },
+          "episode_eval_summary": {
+            "budget": {
+              "episodes": 100,
+              "camera_action_slots": 800,
+              "real_camera_actions_executed": 800,
+              "initial_observations": 100,
+              "followup_observations": 800,
+              "total_observations": 900,
+              "stop_actions": 473,
+              "actions_per_episode": [
+                8
+              ],
+              "observations_per_episode": [
+                9
+              ]
+            },
+            "policies": {
+              "D_uncertainty": 100
+            },
+            "actions_that_change_camera": {
+              "pan_x": 194,
+              "zoom": 133,
+              "stop": 473
+            },
+            "outcomes": {
+              "moved": 327,
+              "stopped": 473
+            },
+            "frames_with_object_in_view": 874,
+            "frames_without_object_in_view": 26,
+            "total_frames": 900,
+            "object_visible_pixels": {
+              "mean": 526.6411,
+              "median": 255.0,
+              "min": 0,
+              "max": 3025,
+              "mean_fraction_of_view": 0.08229
+            },
+            "object_pixels_in_view": {
+              "mean": 526.6411,
+              "median": 255.0,
+              "min": 0,
+              "max": 3025,
+              "mean_fraction_of_view": 0.08229
+            },
+            "D_stop_first_step_counts": {
+              "2": 31,
+              "3": 43,
+              "4": 15,
+              "6": 1,
+              "1": 1,
+              "5": 1
+            }
+          }
+        }
+      ]
+    }
+  },
+  "gate_task2": {
+    "passed": false,
+    "checks": {
+      "shape_ba_base_mean": true,
+      "seed_base_ge_50_count": true,
+      "shape_ba_base_ci_low": true,
+      "knn_shape_base_mean": true,
+      "shape_pair_auroc_mean": false,
+      "kmeans_shape_ari_mean": false,
+      "background_shape_ba_mean": true,
+      "size_shape_ba_mean": true,
+      "position_shape_ba_mean": true,
+      "retrieval_four_mean": true,
+      "d_minus_a_pp": true,
+      "d_minus_best_nonactive_pp": true
+    },
+    "values": {
+      "base_shape_ba": 0.7788,
+      "base_ci95_low": 0.7245,
+      "base_seed_values": [
+        0.775,
+        0.75,
+        0.725,
+        0.8125,
+        0.8313
+      ],
+      "a_base_shape_ba": 0.6175,
+      "best_bc_base_shape_ba": 0.6337,
+      "retrieval_four_mean": 0.4431
+    },
+    "gate": "Task2_dev",
+    "protocol": "mdl-q1-r2.3-v1.0",
+    "seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
+    ],
+    "policy": "D_uncertainty",
+    "primary_eval_view": {
+      "mode": "oracle_centered_fixed_zoom",
+      "zoom": 0.75,
+      "shape_independent": true
+    },
+    "baselines_base_shape_ba": {
+      "A_fixed": 0.6175,
+      "B_preset": 0.6337,
+      "C_random": 0.5487,
+      "D_uncertainty": 0.7788
+    }
+  }
+}
