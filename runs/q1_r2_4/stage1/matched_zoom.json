@@ -1,0 +1,223 @@
+{
+  "format": "mdl-q1-r2.4-matched-zoom-v1",
+  "protocol": "mdl-q1-r2.4-v1.0",
+  "selection_seed_set": "stage1 validation only (DIAG_SEEDS 2401,2402; val seed blocks)",
+  "selection_split": "val",
+  "test_used": false,
+  "metric": "median visible_object_pixels over frames with visible_object_pixels>0",
+  "d_visible_values": {
+    "median": 1113.0,
+    "mean": 1262.4749,
+    "visible_frames": 1752,
+    "total_frames": 1800,
+    "visible_rate": 0.9733,
+    "zoom_median": 0.8363,
+    "zoom_mean": 0.5928
+  },
+  "grid": [
+    {
+      "zoom": 0.0,
+      "e_median_visible_px": 143.5,
+      "e_mean_visible_px": 154.87,
+      "e_visible_frames": 1800,
+      "e_total_frames": 1800,
+      "e_visible_rate": 1.0,
+      "abs_diff_from_d_median": 969.5
+    },
+    {
+      "zoom": 0.05,
+      "e_median_visible_px": 162.5,
+      "e_mean_visible_px": 177.595,
+      "e_visible_frames": 1800,
+      "e_total_frames": 1800,
+      "e_visible_rate": 1.0,
+      "abs_diff_from_d_median": 950.5
+    },
+    {
+      "zoom": 0.1,
+      "e_median_visible_px": 185.5,
+      "e_mean_visible_px": 203.91,
+      "e_visible_frames": 1800,
+      "e_total_frames": 1800,
+      "e_visible_rate": 1.0,
+      "abs_diff_from_d_median": 927.5
+    },
+    {
+      "zoom": 0.15,
+      "e_median_visible_px": 210.0,
+      "e_mean_visible_px": 231.25,
+      "e_visible_frames": 1800,
+      "e_total_frames": 1800,
+      "e_visible_rate": 1.0,
+      "abs_diff_from_d_median": 903.0
+    },
+    {
+      "zoom": 0.2,
+      "e_median_visible_px": 237.5,
+      "e_mean_visible_px": 255.57,
+      "e_visible_frames": 1800,
+      "e_total_frames": 1800,
+      "e_visible_rate": 1.0,
+      "abs_diff_from_d_median": 875.5
+    },
+    {
+      "zoom": 0.25,
+      "e_median_visible_px": 265.5,
+      "e_mean_visible_px": 275.545,
+      "e_visible_frames": 1800,
+      "e_total_frames": 1800,
+      "e_visible_rate": 1.0,
+      "abs_diff_from_d_median": 847.5
+    },
+    {
+      "zoom": 0.3,
+      "e_median_visible_px": 294.0,
+      "e_mean_visible_px": 291.9397,
+      "e_visible_frames": 1791,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.995,
+      "abs_diff_from_d_median": 819.0
+    },
+    {
+      "zoom": 0.35,
+      "e_median_visible_px": 298.0,
+      "e_mean_visible_px": 313.6667,
+      "e_visible_frames": 1728,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.96,
+      "abs_diff_from_d_median": 815.0
+    },
+    {
+      "zoom": 0.4,
+      "e_median_visible_px": 260.0,
+      "e_mean_visible_px": 325.6349,
+      "e_visible_frames": 1701,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.945,
+      "abs_diff_from_d_median": 853.0
+    },
+    {
+      "zoom": 0.45,
+      "e_median_visible_px": 274.0,
+      "e_mean_visible_px": 342.9669,
+      "e_visible_frames": 1629,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.905,
+      "abs_diff_from_d_median": 839.0
+    },
+    {
+      "zoom": 0.5,
+      "e_median_visible_px": 308.0,
+      "e_mean_visible_px": 370.7619,
+      "e_visible_frames": 1512,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.84,
+      "abs_diff_from_d_median": 805.0
+    },
+    {
+      "zoom": 0.55,
+      "e_median_visible_px": 329.5,
+      "e_mean_visible_px": 398.0577,
+      "e_visible_frames": 1404,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.78,
+      "abs_diff_from_d_median": 783.5
+    },
+    {
+      "zoom": 0.6,
+      "e_median_visible_px": 358.0,
+      "e_mean_visible_px": 432.8042,
+      "e_visible_frames": 1287,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.715,
+      "abs_diff_from_d_median": 755.0
+    },
+    {
+      "zoom": 0.65,
+      "e_median_visible_px": 404.0,
+      "e_mean_visible_px": 474.0462,
+      "e_visible_frames": 1170,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.65,
+      "abs_diff_from_d_median": 709.0
+    },
+    {
+      "zoom": 0.7,
+      "e_median_visible_px": 455.0,
+      "e_mean_visible_px": 508.2727,
+      "e_visible_frames": 1089,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.605,
+      "abs_diff_from_d_median": 658.0
+    },
+    {
+      "zoom": 0.75,
+      "e_median_visible_px": 487.5,
+      "e_mean_visible_px": 581.4057,
+      "e_visible_frames": 954,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.53,
+      "abs_diff_from_d_median": 625.5
+    },
+    {
+      "zoom": 0.8,
+      "e_median_visible_px": 484.0,
+      "e_mean_visible_px": 637.2784,
+      "e_visible_frames": 873,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.485,
+      "abs_diff_from_d_median": 629.0
+    },
+    {
+      "zoom": 0.85,
+      "e_median_visible_px": 543.0,
+      "e_mean_visible_px": 700.4944,
+      "e_visible_frames": 801,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.445,
+      "abs_diff_from_d_median": 570.0
+    },
+    {
+      "zoom": 0.9,
+      "e_median_visible_px": 560.0,
+      "e_mean_visible_px": 778.2099,
+      "e_visible_frames": 729,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.405,
+      "abs_diff_from_d_median": 553.0
+    },
+    {
+      "zoom": 0.95,
+      "e_median_visible_px": 589.0,
+      "e_mean_visible_px": 826.1818,
+      "e_visible_frames": 693,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.385,
+      "abs_diff_from_d_median": 524.0
+    },
+    {
+      "zoom": 1.0,
+      "e_median_visible_px": 591.0,
+      "e_mean_visible_px": 866.7162,
+      "e_visible_frames": 666,
+      "e_total_frames": 1800,
+      "e_visible_rate": 0.37,
+      "abs_diff_from_d_median": 522.0
+    }
+  ],
+  "matched_zoom": 1.0,
+  "best": {
+    "zoom": 1.0,
+    "e_median_visible_px": 591.0,
+    "e_mean_visible_px": 866.7162,
+    "e_visible_frames": 666,
+    "e_total_frames": 1800,
+    "e_visible_rate": 0.37,
+    "abs_diff_from_d_median": 522.0
+  },
+  "selection_cost_observations": {
+    "d_validation_observations_for_selection": 1800,
+    "e_candidate_validation_renders": 37800,
+    "note": "Extra validation-only renders for selecting E; never used for training or Test and counted separately."
+  }
+}

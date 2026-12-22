@@ -1,0 +1,333 @@
+{
+  "format": "mdl-q1-r2.4-verdicts-v1",
+  "protocol": "mdl-q1-r2.4-v1.0",
+  "frozen_matched_zoom": 1.0,
+  "primary_metric": "Canonical Object View base shape balanced accuracy",
+  "policy_base_shape_ba": {
+    "A_fixed": {
+      "canonical": 0.7531,
+      "full": 0.2656
+    },
+    "B_zoom_only": {
+      "canonical": 0.7125,
+      "full": 0.2781
+    },
+    "C_pan_only": {
+      "canonical": 0.7843,
+      "full": 0.2719
+    },
+    "D_combo": {
+      "canonical": 0.8968,
+      "full": 0.2938
+    },
+    "E_matched_zoom": {
+      "canonical": 0.7156,
+      "full": 0.2812
+    }
+  },
+  "canonical_pairs": {
+    "B_zoom_only_minus_E_matched_zoom": {
+      "n": 2,
+      "mean": -0.0031,
+      "std": 0.084,
+      "ci95_low": -0.7578,
+      "ci95_high": 0.7516,
+      "min": -0.0625,
+      "max": 0.0563,
+      "values": [
+        0.0563,
+        -0.0625
+      ],
+      "mean_pp": -0.31,
+      "ci95_low_pp": -75.78,
+      "ci95_high_pp": 75.16
+    },
+    "B_zoom_only_minus_A_fixed": {
+      "n": 2,
+      "mean": -0.0406,
+      "std": 0.0044,
+      "ci95_low": -0.08,
+      "ci95_high": -0.0012,
+      "min": -0.0437,
+      "max": -0.0375,
+      "values": [
+        -0.0437,
+        -0.0375
+      ],
+      "mean_pp": -4.06,
+      "ci95_low_pp": -8.0,
+      "ci95_high_pp": -0.12
+    },
+    "D_combo_minus_B_zoom_only": {
+      "n": 2,
+      "mean": 0.1844,
+      "std": 0.0486,
+      "ci95_low": -0.2521,
+      "ci95_high": 0.6208,
+      "min": 0.15,
+      "max": 0.2187,
+      "values": [
+        0.15,
+        0.2187
+      ],
+      "mean_pp": 18.44,
+      "ci95_low_pp": -25.21,
+      "ci95_high_pp": 62.08
+    },
+    "D_combo_minus_C_pan_only": {
+      "n": 2,
+      "mean": 0.1125,
+      "std": 0.0354,
+      "ci95_low": -0.2052,
+      "ci95_high": 0.4302,
+      "min": 0.0875,
+      "max": 0.1375,
+      "values": [
+        0.0875,
+        0.1375
+      ],
+      "mean_pp": 11.25,
+      "ci95_low_pp": -20.52,
+      "ci95_high_pp": 43.02
+    },
+    "D_combo_minus_E_matched_zoom": {
+      "n": 2,
+      "mean": 0.1813,
+      "std": 0.0354,
+      "ci95_low": -0.137,
+      "ci95_high": 0.4995,
+      "min": 0.1562,
+      "max": 0.2063,
+      "values": [
+        0.2063,
+        0.1562
+      ],
+      "mean_pp": 18.13,
+      "ci95_low_pp": -13.7,
+      "ci95_high_pp": 49.95
+    },
+    "C_pan_only_minus_A_fixed": {
+      "n": 2,
+      "mean": 0.0312,
+      "std": 0.0176,
+      "ci95_low": -0.1269,
+      "ci95_high": 0.1894,
+      "min": 0.0188,
+      "max": 0.0437,
+      "values": [
+        0.0188,
+        0.0437
+      ],
+      "mean_pp": 3.12,
+      "ci95_low_pp": -12.69,
+      "ci95_high_pp": 18.94
+    },
+    "D_combo_minus_A_fixed": {
+      "n": 2,
+      "mean": 0.1437,
+      "std": 0.053,
+      "ci95_low": -0.3321,
+      "ci95_high": 0.6196,
+      "min": 0.1063,
+      "max": 0.1812,
+      "values": [
+        0.1063,
+        0.1812
+      ],
+      "mean_pp": 14.37,
+      "ci95_low_pp": -33.21,
+      "ci95_high_pp": 61.96
+    }
+  },
+  "full_pairs": {
+    "B_zoom_only_minus_E_matched_zoom": {
+      "n": 2,
+      "mean": -0.0031,
+      "std": 0.084,
+      "ci95_low": -0.7578,
+      "ci95_high": 0.7516,
+      "min": -0.0625,
+      "max": 0.0563,
+      "values": [
+        -0.0625,
+        0.0563
+      ],
+      "mean_pp": -0.31,
+      "ci95_low_pp": -75.78,
+      "ci95_high_pp": 75.16
+    },
+    "B_zoom_only_minus_A_fixed": {
+      "n": 2,
+      "mean": 0.0125,
+      "std": 0.0354,
+      "ci95_low": -0.3052,
+      "ci95_high": 0.3302,
+      "min": -0.0125,
+      "max": 0.0375,
+      "values": [
+        -0.0125,
+        0.0375
+      ],
+      "mean_pp": 1.25,
+      "ci95_low_pp": -30.52,
+      "ci95_high_pp": 33.02
+    },
+    "D_combo_minus_B_zoom_only": {
+      "n": 2,
+      "mean": 0.0157,
+      "std": 0.0575,
+      "ci95_low": -0.5009,
+      "ci95_high": 0.5322,
+      "min": -0.025,
+      "max": 0.0563,
+      "values": [
+        0.0563,
+        -0.025
+      ],
+      "mean_pp": 1.57,
+      "ci95_low_pp": -50.09,
+      "ci95_high_pp": 53.22
+    },
+    "D_combo_minus_C_pan_only": {
+      "n": 2,
+      "mean": 0.0219,
+      "std": 0.0398,
+      "ci95_low": -0.3358,
+      "ci95_high": 0.3795,
+      "min": -0.0063,
+      "max": 0.05,
+      "values": [
+        0.05,
+        -0.0063
+      ],
+      "mean_pp": 2.19,
+      "ci95_low_pp": -33.58,
+      "ci95_high_pp": 37.95
+    },
+    "D_combo_minus_E_matched_zoom": {
+      "n": 2,
+      "mean": 0.0126,
+      "std": 0.0265,
+      "ci95_low": -0.2257,
+      "ci95_high": 0.2508,
+      "min": -0.0062,
+      "max": 0.0313,
+      "values": [
+        -0.0062,
+        0.0313
+      ],
+      "mean_pp": 1.26,
+      "ci95_low_pp": -22.57,
+      "ci95_high_pp": 25.08
+    },
+    "C_pan_only_minus_A_fixed": {
+      "n": 2,
+      "mean": 0.0063,
+      "std": 0.0177,
+      "ci95_low": -0.1525,
+      "ci95_high": 0.1651,
+      "min": -0.0062,
+      "max": 0.0188,
+      "values": [
+        -0.0062,
+        0.0188
+      ],
+      "mean_pp": 0.63,
+      "ci95_low_pp": -15.25,
+      "ci95_high_pp": 16.51
+    },
+    "D_combo_minus_A_fixed": {
+      "n": 2,
+      "mean": 0.0282,
+      "std": 0.0221,
+      "ci95_low": -0.1707,
+      "ci95_high": 0.227,
+      "min": 0.0125,
+      "max": 0.0438,
+      "values": [
+        0.0438,
+        0.0125
+      ],
+      "mean_pp": 2.82,
+      "ci95_low_pp": -17.07,
+      "ci95_high_pp": 22.7
+    }
+  },
+  "D_vs_best_nonactive": {
+    "canonical": {
+      "best": "C_pan_only",
+      "diff": {
+        "n": 2,
+        "mean": 0.1125,
+        "std": 0.0354,
+        "ci95_low": -0.2052,
+        "ci95_high": 0.4302,
+        "min": 0.0875,
+        "max": 0.1375,
+        "values": [
+          0.0875,
+          0.1375
+        ],
+        "mean_pp": 11.25,
+        "ci95_low_pp": -20.52
+      }
+    },
+    "full": {
+      "best": "E_matched_zoom",
+      "diff": {
+        "n": 2,
+        "mean": 0.0126,
+        "std": 0.0265,
+        "ci95_low": -0.2257,
+        "ci95_high": 0.2508,
+        "min": -0.0062,
+        "max": 0.0313,
+        "values": [
+          -0.0062,
+          0.0313
+        ],
+        "mean_pp": 1.26,
+        "ci95_low_pp": -22.57
+      }
+    }
+  },
+  "answers": {
+    "Q1_zoom_sufficiency": {
+      "dynamic_zoom_only_suffices": false,
+      "fixed_matched_zoom_close_to_D": false,
+      "B_minus_E_sig_ge_5pp": false,
+      "interpretation": "见 CAMERA-ABLATION-REPORT；以冻结 5pp+CI 规则判定。"
+    },
+    "Q2_pan_independent_value": false,
+    "Q3_combination_value": false,
+    "Q4_dynamic_controller_value_beyond_fixed_zoom": false,
+    "representation_geometry_supported": false,
+    "functional_reuse_supported": false,
+    "end_to_end_full_frame_advantage": false
+  },
+  "checks": {
+    "geometry": {
+      "shape_pair_auroc_min": false,
+      "kmeans_shape_ari_min": true,
+      "four_suite_retrieval_min": true,
+      "knn_shape_base_min": true
+    },
+    "functional": {
+      "mean_min": false,
+      "ci95_low_gt_chance": false
+    },
+    "end_to_end": {
+      "full_frame_shape_ba_mean_min": false,
+      "full_frame_D_minus_best_nonactive_pp_min": false
+    }
+  },
+  "stop_triggers": {
+    "Q1_E_explains_most_D": false,
+    "Q2_pan_no_clear_contribution": true,
+    "advantage_only_in_canonical_view_not_full_frame": true,
+    "D_geometry_or_retrieval_unsupported": true,
+    "functional_reuse_not_supported": true
+  },
+  "recommend_stop_active_observation_route": true,
+  "note": "Rules and thresholds pre-frozen in FROZEN.json; no Test values used to choose them."
+}

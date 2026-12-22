@@ -60,6 +60,15 @@
 - **Task 3（已实现/已运行 dev/失败）**：`SensorimotorNet` 623,395 参数，用 C_random 训练可见经验+未见幅度验证；next-frame MSE 0.00740 比 copy-current 0.00247 差约 3×（改善 −1.9999），相机状态 MAE 0.06761，变化幅度相关 0.07918 → 0/3 门槛通过；正式 Test 未运行。EIG lookahead 尚未实现；Task 4 标“阶段门未过/尚未实现”。
 - 固定种子重生成一致、阶段门工具拒绝 Test；自动测试（新增 18 项 torch-free + 2 项 torch sensorimotor）与 GitHub 干净克隆记录见 [Q1-R2.3 索引](docs/q1_r2_3/README.md)、[最终报告](docs/q1_r2_3/Q1-R2.3-REPORT.md)、[干净克隆验收](docs/q1_r2_3/CLEAN-CLONE-VERIFICATION.md)。结果/checkpoint/数据：`runs/q1_r2_3/`。
 
+### Q1-R2.4（V1.0）主动观察贡献分解与感知信息效率（2026-12-22）
+
+- **最终判定**：五策略 A/B/C/D/E、两验证种子 Stage1 与五个正式种子 Test 均已执行；控制器审查/拆分、预算/接口审计、全量测试与干净克隆验证通过。**按预注册规则：固定匹配缩放 E 未复现 D；动态仅缩放 B 在 Canonical 视图接近 D；Pan-only 与组合收益未达标准；Full Frame≈随机、几何/功能/连续性不支持 → 建议停止当前主动观察路线。** 旧 Q1-R2.3 及以前产物保持未改。
+- **Task 1**：原 D 调用链只读当前可见帧、camera_state_sensor 与当前模型重建输出，不读 Oracle；ZoomController/PanController/组合仲裁拆分后与原 D 在 48 次决策上最大动作差 **1.085×10⁻⁸**、stop 不一致 0、像素差 0；B 无 pan、C 无 zoom。D 仍是人工工程先验控制器，不是学得策略。
+- **五种等预算策略**（正式 Test 5 seeds 2501–2505；每 run train 300 episodes/2400 动作位/2700 观察，val 100/800/900，test 120/960/1080）：A 固定、B 仅缩放、C 仅移动、D 原组合、E 固定匹配缩放（Stage1 validation 选定 **z*=1.0**，达接口上限；D 可见帧像素中位 1113 vs E 591，E test 可见率仅 35.33%、裁切 87.47%，故 E 是受限的最近固定候选而非完美等尺度对照）。
+- **结果（正式 Test 五种子均值；Canonical Object 形状 BA / Full Frame 形状 BA）**：A 72.87% / 28.87%；B 78.50% / 27.75%；C 81.13% / 27.75%；**D 82.75% / 28.37%**；E 73.12% / 29.00%。Canonical 下 D−E **+9.63pp CI [2.33,16.92]**、D−B +4.25pp CI [−3.46,11.96]、D−C +1.62pp CI [0.33,2.92]、B−E +5.38pp CI [0.36,10.39]、C−A +8.25pp CI [−1.45,17.95]。**按冻结规则动态仅缩放 B 接近 D（≤5pp）且显著优于 E；E 未解释 D；Pan-only 与 ≥5pp 组合收益未认定；D>E 的比较通过但 E 覆盖/尺度饱和混杂、D−最佳非主动 C 仅 +1.62pp，不能称动态时机有干净独立优势或学会主动观察。**
+- **观察效率**：D train 可见像素均值 1325.5、test 1168.3（A 153.5/152.3）；D test 可见率 98.05%、裁切 2.84%；B 56.07%/67.73%；E 35.33%/87.47%。覆盖显著提高是正面结果，但未转化为稳定表示：D Canonical AUROC .5930<.65、ARI .1119<.15（5NN .8087/检索 .4853 过）；Full Frame 几何≈随机；functional roll BA 22.75% [19.34,26.16]≈chance；补充对象实例连续性 top1 1.77%≈chance。**命中停止条件“仅 Oracle 视图有效/几何未过/功能未过”，下一步先解决表示几何、跨视角/全帧泛化与功能重用，不继续投入学习如何观察。**
+- 全量测试 **252 项 OK**（torch skipped=1；bundled skipped=10）；固定种子两代重生成/重放逐字节一致；预算/接口/隔离审计全部通过。详见 [Q1-R2.4 索引](docs/q1_r2_4/README.md)、[最终报告](docs/q1_r2_4/Q1-R2.4-REPORT.md)、[Q1-R2.4-FREEZE](docs/q1_r2_4/Q1-R2.4-FREEZE.md)、[D-CONTROLLER-AUDIT](docs/q1_r2_4/D-CONTROLLER-AUDIT.md)、[CAMERA-ABLATION](docs/q1_r2_4/CAMERA-ABLATION-REPORT.md)、[REPRESENTATION-COMPARISON](docs/q1_r2_4/REPRESENTATION-COMPARISON.md)、[OBSERVATION-EFFICIENCY](docs/q1_r2_4/OBSERVATION-EFFICIENCY.md)、[CLEAN-CLONE-VERIFICATION](docs/q1_r2_4/CLEAN-CLONE-VERIFICATION.md)。结果/checkpoint：`runs/q1_r2_4/`。
+
 完整细节见 [Phase 0C 任务书](docs/PHASE0C-TASKBOOK.md)（判据在正式训练前冻结）与 [Phase 0C 第一轮实验报告](docs/PHASE0C-REPORT.md)（含逐项通过/失败与失败分析）。
 
 ## 文档地图
@@ -73,6 +82,7 @@
 - **干净克隆验收**：[Q1-R2.1 CLEAN-CLONE-VERIFICATION](docs/q1_r2_1/CLEAN-CLONE-VERIFICATION.md)：全新克隆 Q1/Q2/Q3 测试 59 项 OK；全量 210 项 OK（skipped=6 = 5 旧 torch + 1 依赖未上传 Phase0C 生成数据的 R1 registry 测试）。
 - **Q1-R2.2（2026-12-22）**：[总索引](docs/q1_r2_2/README.md) · [最终报告](docs/q1_r2_2/Q1-R2.2-REPORT.md) · [基线审计](docs/q1_r2_2/Q1-R2.2-BASELINE-AUDIT.md) · [冻结协议](docs/q1_r2_2/Q1-R2.2-PROTOCOL.md) · [可辨识性 A/B 报告](docs/q1_r2_2/OBJECT-IDENTIFIABILITY-REPORT.md) · [D1 撤销](docs/q1_r2_2/Q1-R2.2-PROTOCOL-AMENDMENT-02-D1-REVOKED.md) · [干净克隆验收](docs/q1_r2_2/CLEAN-CLONE-VERIFICATION.md)。**B 冻结门失败，C 未授权，正式 Test 未运行。**
 - **Q1-R2.3（2026-12-22）**：[总索引](docs/q1_r2_3/README.md) · [最终报告](docs/q1_r2_3/Q1-R2.3-REPORT.md) · [冻结协议](docs/q1_r2_3/Q1-R2.3-PROTOCOL.md) · [CAMERA-CONTROL](docs/q1_r2_3/CAMERA-CONTROL.md) · [ACTIVE-OBSERVATION](docs/q1_r2_3/ACTIVE-OBSERVATION-REPORT.md) · [SENSORIMOTOR-CALIBRATION](docs/q1_r2_3/SENSORIMOTOR-CALIBRATION.md) · [CROSS-VIEW-OBJECT（未进入）](docs/q1_r2_3/CROSS-VIEW-OBJECT-REPORT.md) · [ACTIVE-PERCEPTION-POLICY](docs/q1_r2_3/ACTIVE-PERCEPTION-POLICY.md) · [干净克隆验收](docs/q1_r2_3/CLEAN-CLONE-VERIFICATION.md)。**Task 2 门失败（AUROC/ARI 未过），Task 3 失败，正式 Test 未运行。**
+- **Q1-R2.4（2026-12-22）**：[总索引](docs/q1_r2_4/README.md) · [最终报告](docs/q1_r2_4/Q1-R2.4-REPORT.md) · [协议](docs/q1_r2_4/Q1-R2.4-PROTOCOL.md) · [冻结](docs/q1_r2_4/Q1-R2.4-FREEZE.md) · [D-CONTROLLER-AUDIT](docs/q1_r2_4/D-CONTROLLER-AUDIT.md) · [CAMERA-ABLATION](docs/q1_r2_4/CAMERA-ABLATION-REPORT.md) · [REPRESENTATION-COMPARISON](docs/q1_r2_4/REPRESENTATION-COMPARISON.md) · [OBSERVATION-EFFICIENCY](docs/q1_r2_4/OBSERVATION-EFFICIENCY.md) · [干净克隆验收](docs/q1_r2_4/CLEAN-CLONE-VERIFICATION.md)。**E 未复现 D；B 动态仅缩放接近 D；Pan/组合/几何/功能未达预注册标准，建议停止当前主动观察路线。**
 - [独立工程评审](docs/REVIEW-spec-v0.1.md)：两份初始文档的 P0/P1 缺口、可执行建议、需项目方拍板清单（Phase 0A/0B 阶段）。
 - [工程契约与架构（v0.1）](docs/ARCHITECTURE.md)：Phase 0A/0B 的世界规则、动作语义、数据格式、切分、指标口径与隔离边界。
 - [Phase 0A/0B 实验报告](docs/PHASE0-REPORT.md)：手工特征基线的两个种子结果与敏感性观察。

@@ -1,0 +1,117 @@
+{
+  "format": "mdl-q1-r2.4-interface-audit-v1",
+  "protocol": "mdl-q1-r2.4-v1.0",
+  "provisional_e_zoom_for_interface_audit_only": 0.5,
+  "note": "E is run here with temporary zoom 0.5 solely to validate zero-action interface; actual frozen z* comes from Stage1 validation selection.",
+  "cases": [
+    {
+      "split": "train",
+      "index": 0,
+      "seed": 2401000,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "train",
+      "index": 1,
+      "seed": 2401001,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "train",
+      "index": 2,
+      "seed": 2401002,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "val",
+      "index": 0,
+      "seed": 2401300,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "val",
+      "index": 1,
+      "seed": 2401301,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "val",
+      "index": 2,
+      "seed": 2401302,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "test",
+      "index": 0,
+      "seed": 2401400,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "test",
+      "index": 1,
+      "seed": 2401401,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    },
+    {
+      "split": "test",
+      "index": 2,
+      "seed": 2401402,
+      "shared_scene": true,
+      "initial_frames_A_to_D_identical": true,
+      "equal_budget": true,
+      "traceability_and_replay": true,
+      "learner_observation_refs": true,
+      "oracle_isolation": true,
+      "ablation_action_invariants": true
+    }
+  ],
+  "all_ok": true
+}

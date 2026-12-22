@@ -1,0 +1,2 @@
+[d-audit] all_checks_ok= True max_action_diff= 1.0851448628557137e-08 stop_mismatch= 0 max_cam_diff= 1.2270091720445464e-08 max_pixel_diff= 0
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\MDL\runs\q1_r2_4\stage1\controller_audit.json

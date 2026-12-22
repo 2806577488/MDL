@@ -1,0 +1,184 @@
+{
+  "format": "mdl-q1-r2.4-regeneration-v1",
+  "protocol": "mdl-q1-r2.4-v1.0",
+  "matched_zoom": 1.0,
+  "seed_set": [
+    2401,
+    2402
+  ],
+  "split": "val",
+  "cases": [
+    {
+      "strategy": "A_fixed",
+      "seed": 2402300,
+      "index": 0,
+      "digest": "8b3a4dc5302937fffcf82ee136dc96b7ac83501bf824d7ee92d2ed69e0a061be",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "A_fixed",
+      "seed": 2402301,
+      "index": 1,
+      "digest": "591622330578fcb2abbb178de93e1f47fc3388f69038cc15261dd4d5914b8680",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "B_zoom_only",
+      "seed": 2402300,
+      "index": 0,
+      "digest": "ecc6ddf312c042b81fc7de2f2d10cd3d3d6a9e186cedac935ca6a6cf192f6d17",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "B_zoom_only",
+      "seed": 2402301,
+      "index": 1,
+      "digest": "e92c7fdc214987c1d6348d771c6c5a60644457fa66ffcb6d254d33e7970ca9a2",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "C_pan_only",
+      "seed": 2402300,
+      "index": 0,
+      "digest": "4bab8d9ee7d87fae94141dc9c14bbca4971ff2563276746d4656a9e366291b7c",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "C_pan_only",
+      "seed": 2402301,
+      "index": 1,
+      "digest": "4477a9e54160693f1e7c10791d0dbd3f56a2340165de86bf579206072aa11382",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "D_combo",
+      "seed": 2402300,
+      "index": 0,
+      "digest": "9b4e28a2ce1eb250784e561e7b21e5076e3c10b3bb94822024214204201e8ce6",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "D_combo",
+      "seed": 2402301,
+      "index": 1,
+      "digest": "aac15a939d9ace87d3a948fa429d77b87d1de0ba6a2a437ec0b97bb654b0202e",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "E_matched_zoom",
+      "seed": 2402300,
+      "index": 0,
+      "digest": "cbd1260b53a49a536db41f450089b1a74a1acfc17062279f0bf0639c2f6e0ab2",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    },
+    {
+      "strategy": "E_matched_zoom",
+      "seed": 2402301,
+      "index": 1,
+      "digest": "7c9e496c2473e27cb18156d258c9cfd26a606cb1f0a294422b15e3899e8cde68",
+      "two_generations_equal": true,
+      "replay_equal": true,
+      "arrays_exact_equal": true,
+      "budget": {
+        "actions": 8,
+        "observations": 9
+      },
+      "same_scene_as_A": true
+    }
+  ],
+  "two_generations_equal": true,
+  "replay_all_equal": true,
+  "arrays_all_exact_equal": true,
+  "same_scene_as_A_all": true,
+  "regeneration_run_not_for_learning": {
+    "episodes_per_invocation": 10,
+    "actions_per_episode": 8,
+    "observations_per_episode": 9,
+    "note": "Each strategy/index is regenerated twice plus replay: verification renders only; never used for training."
+  },
+  "formal_test_record_check": {
+    "test_summary_exists": true,
+    "test_seeds": [
+      2501,
+      2502,
+      2503,
+      2504,
+      2505
+    ],
+    "all_strategy_seed_records": 25,
+    "expected": 25,
+    "summary_seeds": [
+      2501,
+      2502,
+      2503,
+      2504,
+      2505
+    ],
+    "summary_has_all_five": true
+  },
+  "generated_digest": "69b7f0396b8bd82e3865df66b4f75d1180399c2cb2b72009144789d7afc8d96e",
+  "matches_previous_record": true
+}

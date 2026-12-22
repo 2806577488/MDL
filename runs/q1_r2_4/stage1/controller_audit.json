@@ -1,0 +1,167 @@
+{
+  "format": "mdl-q1-r2.4-d-controller-audit-v1",
+  "protocol": "mdl-q1-r2.4-v1.0",
+  "original_controller_class": "mdl.q1_r2_3.policies.UncertaintyActivePolicy",
+  "decision_signature": "(self, frame: 'np.ndarray', camera_state: 'Mapping[str, float]', model: 'Any', decoder: 'Any') -> 'ActiveDecision'",
+  "decision_call_chain": {
+    "UncertaintyActivePolicy.decide": [
+      "reconstruction_error_map",
+      "saliency_from_error"
+    ],
+    "reconstruction_error_map": [
+      "ExperienceEncoder.encode",
+      "S3 decoder",
+      "frames_to_tensor"
+    ],
+    "saliency_from_error": [
+      "border-median novelty map",
+      "model reconstruction-error map"
+    ]
+  },
+  "module_classes": {
+    "ActiveDecision": [],
+    "UncertaintyActivePolicy": [
+      "__init__",
+      "decide"
+    ]
+  },
+  "module_functions": [
+    "fixed_actions",
+    "preset_actions",
+    "random_actions",
+    "_box_smooth",
+    "_novelty_map",
+    "saliency_from_error",
+    "reconstruction_error_map"
+  ],
+  "static_answers": {
+    "uses_object_area_estimate": true,
+    "object_area_estimate_is_saliency_area_not_oracle_truth": true,
+    "uses_apparent_diameter_estimate": true,
+    "uses_visual_novelty": true,
+    "uses_history": "episode-local target_zoom from the first observation + stopped flag; no prior-frame/feature memory",
+    "reads_oracle_object_center": false,
+    "reads_truth_object_center": false,
+    "uses_any_oracle_information": false,
+    "reads_object_identity_shape_color_track_id": false,
+    "zoom_and_pan_decisions_coupled": "yes: zoom is only emitted when zoom==0 is centred (or already zoom>0); pan only allowed at zoom<=1e-6; target_zoom is chosen from the initial saliency area",
+    "stop_condition": "zoom >= target_zoom - 1e-6; then zero action is repeated for remaining slots",
+    "allowed_inputs": [
+      "current 80x80 RGB frame",
+      "camera_state_sensor (pan_x,pan_y,zoom)",
+      "current encoder/decoder outputs"
+    ],
+    "uses_future_frames": false,
+    "uses_external_pretrained_weights": false
+  },
+  "source_check": {
+    "mentions_oracle_token_in_policies_source": true,
+    "oracle_token_context": "docstrings/comments only; no attribute/key access in decide call chain"
+  },
+  "dynamic_equivalence": {
+    "n_decisions_compared": 26,
+    "max_abs_action_difference": 1.0851448628557137e-08,
+    "stop_flag_mismatches": 0,
+    "max_abs_camera_state_difference": 1.2270091720445464e-08,
+    "max_pixel_difference": 0,
+    "note": "float 1e-8 differences come from CUDA nondeterministic kernels between repeated identical forwards; behavior is numerically identical.",
+    "example_actions": [
+      {
+        "seed": 34000,
+        "actions": [
+          {
+            "pan_x": -0.3265911983825105,
+            "pan_y": -0.08751511131776687,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.5
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.204177833586055
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          }
+        ]
+      },
+      {
+        "seed": 34005,
+        "actions": [
+          {
+            "pan_x": 0.6620326106636566,
+            "pan_y": 0.1545876760927955,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.09282843838963935,
+            "pan_y": 0.26771614118058495,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.43726815436721417
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          },
+          {
+            "pan_x": 0.0,
+            "pan_y": 0.0,
+            "zoom": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "ablation_invariants": {
+    "zoom_only_pan_violations": 0,
+    "pan_only_zoom_violations": 0,
+    "checked_steps": 96
+  },
+  "all_checks_ok": true
+}
